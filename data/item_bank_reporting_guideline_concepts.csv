@@ -1002,7 +1002,6 @@ harvranek_2020,harvranek_2020,harvranek_2020_item17,Methodology,Data Items,Repor
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Effect Measures,Report the name of the effect size measure used
 harvranek_2020,harvranek_2020,harvranek_2020_item22,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-harvranek_2020,harvranek_2020,harvranek_2020_item23,Methodology,"Availability of data, code and other materials",Report the description associated with each data extraction variable
 harvranek_2020,harvranek_2020,harvranek_2020_item24,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 harvranek_2020,harvranek_2020,harvranek_2020_item25,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 harvranek_2020,harvranek_2020,harvranek_2020_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure between effect size measures accounted for in the meta-analysis
@@ -2262,12 +2261,12 @@ stanley_2013,stanley_2013,stanley_2013_item11,Methodology,Effect Measures,Report
 stanley_2013,stanley_2013,stanley_2013_item12,Methodology,Results of Individual Studies,Report a measure of precision around the effect size point estimate for each study included in the meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item2,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 stanley_2013,stanley_2013,stanley_2013_item2,Methodology,Effect Measures,Report the name of the effect size measure used
-stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Results of Syntheses (results of statistical syntheses),Report a visualisation of the pooled effect size point estimate
+stanley_2013,stanley_2013,stanley_2013_item20,Results,Results of Syntheses (results of statistical syntheses),Report a visualisation of the pooled effect size point estimate
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item22,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 stanley_2013,stanley_2013,stanley_2013_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the method used to account for heteroscedasticity in effect size measures
 stanley_2013,stanley_2013,stanley_2013_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
-stanley_2013,stanley_2013,stanley_2013_item24,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
+stanley_2013,stanley_2013,stanley_2013_item24,Results,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 stanley_2013,stanley_2013,stanley_2013_item3,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 stanley_2013,stanley_2013,stanley_2013_item3,Methodology,Effect Measures,Report the name of the effect size measure used
 stanley_2013,stanley_2013,stanley_2013_item4,Methodology,Search Strategy,Report the search terms used in each scientific literature database
@@ -4222,11 +4221,11 @@ stanley_2013,stanley_2013,stanley_2013_item16,Methodology,Data Items,Report each
 stanley_2013,stanley_2013,stanley_2013_item17,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 stanley_2013,stanley_2013,stanley_2013_item18,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 stanley_2013,stanley_2013,stanley_2013_item19,Methodology,Data Collection Process,Report the source of the data extracted
-stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Results of Syntheses (characteristics of contributing studies),Report the data characteristics of studies included in the meta-analysis
+stanley_2013,stanley_2013,stanley_2013_item20,Results,Results of Syntheses (characteristics of contributing studies),Report the data characteristics of studies included in the meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the process used to select among candidate models
-stanley_2013,stanley_2013,stanley_2013_item24,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+stanley_2013,stanley_2013,stanley_2013_item24,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 stanley_2013,stanley_2013,stanley_2013_item3,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item4,Methodology,Search Strategy,Report the strategy to perform the literature search
 stanley_2013,stanley_2013,stanley_2013_item5,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
@@ -4727,7 +4726,7 @@ mcgrath_2017,mcgrath_2017,mcgrath_2017_item61,Results,Discussion,Report the gene
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item5,Abstract,Abstract,Report the methods used to assess concerns regarding the applicability of the included studies
 odea_2020,odea_2020,odea_2020_item55,Methodology,Synthesis Methods (Sensitivity Analysis),Report any alternative effect measures used as part of a sensitivity analysis
 odea_2020,odea_2020,odea_2020_item77,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Reporting Biases,Report the graphical output used to assess risk of bias due to missing results
+stanley_2013,stanley_2013,stanley_2013_item20,Results,Reporting Biases,Report the graphical output used to assess risk of bias due to missing results
 stewart_2015,stewart_2015,stewart_2015_item38,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
