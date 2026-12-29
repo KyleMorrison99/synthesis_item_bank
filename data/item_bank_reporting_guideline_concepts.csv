@@ -781,9 +781,6 @@ haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item5,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item7,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item8,Introduction,Objectives,Report the framework used to formulate the evidence synthesis question
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Information Sources,Report the institutional subscriptions used to access the scientific literature databases
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Information Sources,Report the strategy to retrieve grey literature
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item1,Title,Title,Report the version number of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item10,Methodology,Registration and Protocol,Report any deviations from the registered protocol
@@ -3553,9 +3550,8 @@ haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item4,Abstract,Abstract,Report the objectives of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item5,Introduction,Rationale,Report background information on the topic of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item6,Introduction,Objectives,Report the role of stakeholders in formulating the objectives of the evidence synthesis
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Search Strategy,Report the bibliographic fields that were searched in each scientific literature database
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Search Strategy,Report the strategy to perform the literature search
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item9,Methodology,Search Strategy,Report the strategy used to estimate the comprehensiveness of the literature search
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item11,Methodology,Information Sources,Report the dates that the scientific literature database searches were conducted
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item11,Methodology,Search Strategy,Report the bibliographic fields that were searched in each scientific literature database
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item11,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
