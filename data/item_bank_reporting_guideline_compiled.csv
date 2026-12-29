@@ -1001,7 +1001,7 @@ kable_2012,kable_2012,kable_2012_item1,NA,NA,1,Provide a purpose statement,Metho
 kable_2012,kable_2012,kable_2012_item10,NA,NA,10,Conduct quality appraisal of retrieved literature,Methodology,english,km
 kable_2012,kable_2012,kable_2012_item2,NA,NA,2,Document the databases or search engines used,Methodology,english,km
 kable_2012,kable_2012,kable_2012_item3,NA,NA,3,Specify the limits applied to the search,Methodology,english,km
-kable_2012,kable_2012,kable_2012_item4,NA,NA,4,List the inclusion and exclusion criteria,Methodology,english,km
+kable_2012,kable_2012,kable_2012_item4,NA,NA,4,List the inclusion criteria and exclusion criteria,Methodology,english,km
 kable_2012,kable_2012,kable_2012_item5,NA,NA,5,List the search terms used,Methodology,english,km
 kable_2012,kable_2012,kable_2012_item6,NA,NA,6,Document the search process,Methodology,english,km
 kable_2012,kable_2012,kable_2012_item7,NA,NA,7,Assess retrieved articles for relevance,Methodology,english,km
@@ -1964,7 +1964,7 @@ hutton_2015,hutton_2015,hutton_2015_item26,RESULTS,exploration for inconsistency
 hutton_2015,hutton_2015,hutton_2015_item27,RESULTS,risk of bias across studies,22,Present results of any assessment of risk of bias across studies for the evidence base being studied.,Results,english,km
 hutton_2015,hutton_2015,hutton_2015_item28,RESULTS,results of additional analyses,23,"Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression analyses, alternative network geometries studied, alternative choice of prior distributions for Bayesian analyses, and so forth).",Results,english,km
 kable_2012,kable_2012,kable_2012_item8,NA,NA,8,Document a summary table of included articles,Results,english,km
-kable_2012,kable_2012,kable_2012_item9,NA,NA,9,Provide a statement on number of retrieved articles,Results,english,km
+kable_2012,kable_2012,kable_2012_item9,NA,NA,9,Provide a statement specifying the number of retrieved articles,Results,english,km
 lakens_2016,lakens_2016,lakens_2016_item1,Facilitate cumulative science by future-proofing meta-Analyses,,NA,"Disclose all meta-analytic data (effect sizes, sample sizes for each condition, test statistics and degrees of freedom, means, standard deviations, and correlations between dependent observations) for each data point.",Results,english,km
 levitt_2018,levitt_2018,levitt_2018_item44,Findings/Results subsections,,,Describe the research findings and the meaning and understandings that the researcher has derived from the analysis of the studies.,Results,english,km
 levitt_2018,levitt_2018,levitt_2018_item45,Findings/Results subsections,,,"Provide quotations from the primary studies to illustrate and ground the themes or codes identified, when relevant.",Results,english,km
