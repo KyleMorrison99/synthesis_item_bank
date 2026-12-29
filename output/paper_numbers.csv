@@ -1,0 +1,257 @@
+section,quantity,value
+Reporting guidelines,publications included,82
+Reporting guidelines,unique guidelines,58
+Reporting guidelines,unique checklists,67
+Reporting guidelines,first and last year,1999 to 2025
+Reporting guidelines,guidelines published in 2021,7
+Reporting guidelines,guidelines published in 2018,6
+Reporting guidelines,guidelines published in 2013,5
+Reporting guidelines,guidelines published in 2020,5
+Reporting guidelines,guidelines published in 2022,5
+Reporting guidelines,guidelines published in 2012,4
+Reporting guidelines,guidelines published in 2015,4
+Reporting guidelines,guidelines published in 2016,3
+Reporting guidelines,guidelines published in 2017,3
+Reporting guidelines,guidelines published in 2010,2
+Reporting guidelines,guidelines published in 2014,2
+Reporting guidelines,guidelines published in 2019,2
+Reporting guidelines,guidelines published in 2023,2
+Reporting guidelines,guidelines published in 2024,2
+Reporting guidelines,guidelines published in 1999,1
+Reporting guidelines,guidelines published in 2000,1
+Reporting guidelines,guidelines published in 2006,1
+Reporting guidelines,guidelines published in 2009,1
+Reporting guidelines,guidelines published in 2011,1
+Reporting guidelines,guidelines published in 2025,1
+Reporting guidelines,guideline type: Original,27
+Reporting guidelines,guideline type: Extension,25
+Reporting guidelines,guideline type: Translation,3
+Reporting guidelines,guideline type: Update,3
+Reporting guidelines,discipline: medicine,43
+Reporting guidelines,discipline: environmental science,4
+Reporting guidelines,discipline: psychology,4
+Reporting guidelines,discipline: economics,2
+Reporting guidelines,discipline: pharmacy,2
+Reporting guidelines,discipline: education,1
+Reporting guidelines,discipline: interdisciplinary,1
+Reporting guidelines,discipline: sports science,1
+Reporting guidelines,discipline group in Figure 1b: Medicine,43
+Reporting guidelines,discipline group in Figure 1b: Other,7
+Reporting guidelines,discipline group in Figure 1b: Environmental science,4
+Reporting guidelines,discipline group in Figure 1b: Psychology,4
+Reporting guidelines,methodology: systematic reviews and meta-analyses,44
+Reporting guidelines,methodology: qualitative review,5
+Reporting guidelines,methodology: scoping reviews,2
+Reporting guidelines,methodology: search strategies,2
+Reporting guidelines,methodology: bibliometrics,1
+Reporting guidelines,methodology: meta-epidemiology,1
+Reporting guidelines,methodology: meta-ethnography,1
+Reporting guidelines,methodology: rapid review,1
+Reporting guidelines,methodology: systematic reviews and meta-analyses; scoping reviews,1
+Reporting guidelines,methodology group in Figure 1c: Systematic reviews,45
+Reporting guidelines,methodology group in Figure 1c: Qualitative reviews,7
+Reporting guidelines,methodology group in Figure 1c: Scoping reviews,3
+Reporting guidelines,methodology group in Figure 1c: Literature Search,2
+Reporting guidelines,methodology group in Figure 1c: Bibliometrics,1
+Reporting items,"items, all languages",2318
+Reporting items,items in english,2183
+Reporting items,items in portuguese,81
+Reporting items,items in spanish,54
+Reporting items,non-English guidelines,3
+Reporting items,non-English checklists,5
+Reporting items,English-language guidelines,55
+Reporting items,English-language checklists,62
+Reporting items,English items,2183
+Reporting items,"items per checklist, mean (SD), range","35.2 (28.3), 6 to 196"
+Reporting items,English items in section: Methodology,1040
+Reporting items,English items in section: Results,419
+Reporting items,English items in section: Discussion,186
+Reporting items,English items in section: Other Information,164
+Reporting items,English items in section: Introduction,157
+Reporting items,English items in section: Abstract,151
+Reporting items,English items in section: Title,66
+Reporting items,"English items, methodology: systematic reviews and meta-analyses",1682
+Reporting items,"English items, methodology: systematic reviews and meta-analyses; scoping reviews",173
+Reporting items,"English items, methodology: qualitative review",144
+Reporting items,"English items, methodology: search strategies",67
+Reporting items,"English items, methodology: scoping reviews",48
+Reporting items,"English items, methodology: meta-epidemiology",24
+Reporting items,"English items, methodology: bibliometrics",20
+Reporting items,"English items, methodology: meta-ethnography",19
+Reporting items,"English items, methodology: rapid review",6
+Reporting items,"English items, methodology group in Figure 1c: Systematic reviews",1688
+Reporting items,"English items, methodology group in Figure 1c: Scoping reviews",221
+Reporting items,"English items, methodology group in Figure 1c: Qualitative reviews",187
+Reporting items,"English items, methodology group in Figure 1c: Literature Search",67
+Reporting items,"English items, methodology group in Figure 1c: Bibliometrics",20
+Reporting items,"English items, every methodology category that includes systematic reviews",1855
+Reporting items,"English items, discipline: medicine",1501
+Reporting items,"English items, discipline: environmental science",302
+Reporting items,"English items, discipline: psychology",180
+Reporting items,"English items, discipline: economics",55
+Reporting items,"English items, discipline: interdisciplinary",55
+Reporting items,"English items, discipline: sports science",42
+Reporting items,"English items, discipline: education",25
+Reporting items,"English items, discipline: pharmacy",23
+Linguistic characteristics,items after counting identical wording within a guideline once,2061
+Linguistic characteristics,items and guidelines in the GAMMs,"2061 items, 55 guidelines"
+Linguistic characteristics,"words per item, mean (SD), n items","20.6 (15.1), n = 2061"
+Linguistic characteristics,"words per item, median, range","17, 1 to 259"
+Linguistic characteristics,MATTR highest observed annual mean,"0.994 (2011; guidelines = 1, checklists = 1)"
+Linguistic characteristics,MATTR lowest observed annual mean,"0.945 (2022; guidelines = 4, checklists = 4)"
+Linguistic characteristics,MATTR highest model estimate,0.972 (1999)
+Linguistic characteristics,MATTR lowest model estimate,0.951 (2025)
+Linguistic characteristics,MATTR intercept-based mean (95% CrI),0.958 (0.953 to 0.963)
+Linguistic characteristics,MATTR average change per year (95% CrI),-0.0008 (-0.0016 to -0.0000)
+Linguistic characteristics,MATTR Bayesian R2 (95% CrI),0.073 (0.055 to 0.092)
+Linguistic characteristics,lexical density highest observed annual mean,"0.715 (2014; guidelines = 2, checklists = 2)"
+Linguistic characteristics,lexical density lowest observed annual mean,"0.517 (2025; guidelines = 1, checklists = 1)"
+Linguistic characteristics,lexical density highest model estimate,0.721 (1999)
+Linguistic characteristics,lexical density lowest model estimate,0.574 (2025)
+Linguistic characteristics,lexical density intercept-based mean (95% CrI),0.628 (0.603 to 0.653)
+Linguistic characteristics,lexical density average change per year (95% CrI),-0.0057 (-0.0099 to -0.0008)
+Linguistic characteristics,lexical density Bayesian R2 (95% CrI),0.358 (0.335 to 0.379)
+Linguistic characteristics,lexical density change per year before 2020 (95% CrI),-0.0052 (-0.0096 to -0.0001)
+Linguistic characteristics,lexical density change per year after 2020 (95% CrI),-0.0075 (-0.0200 to 0.0030)
+Linguistic characteristics,"concepts per item, mean (SD)",2.13 (1.82)
+Linguistic characteristics,"concepts per item, median, range, n items","2, 1 to 19, n = 2169"
+Linguistic characteristics,items and guidelines in the negative binomial models,"2048 items, 55 guidelines"
+Linguistic characteristics,"IRR per SD of lexdens (Lexical density model, 95% CrI)",1.28 (1.23 to 1.33)
+Linguistic characteristics,"IRR per SD of log_tokens (Lexical density model, 95% CrI)",1.58 (1.52 to 1.63)
+Linguistic characteristics,"IRR per SD of log_tokens (MATTR model, 95% CrI)",1.50 (1.45 to 1.56)
+Linguistic characteristics,"IRR per SD of mattr (MATTR model, 95% CrI)",1.05 (1.01 to 1.08)
+Directive verbs,English items with a directive verb,1679 of 2183 (77%)
+Directive verbs,distinct directive verbs,60
+Directive verbs,items opening with: describe,467 (28%)
+Directive verbs,items opening with: provide,205 (12%)
+Directive verbs,items opening with: present,179 (11%)
+Directive verbs,items opening with: specify,134 (8%)
+Directive verbs,items opening with: report,119 (7%)
+Directive verbs,items opening with: state,94 (6%)
+Directive verbs,items opening with: indicate,61 (4%)
+Directive verbs,items opening with: list,59 (4%)
+Directive verbs,items opening with: discuss,56 (3%)
+Directive verbs,items opening with: identify,56 (3%)
+Directive verbs,items opening with: summarize,40 (2%)
+Directive verbs,items opening with: give,33 (2%)
+Directive verbs,items opening with: include,28 (2%)
+Directive verbs,items opening with: consider,18 (1%)
+Directive verbs,items opening with: cite,15 (1%)
+Directive verbs,n checklists: all / English / with >= 1 directive verb (analysed),67 / 62 / 56
+Directive verbs,n items with a verb per checklist,25 (IQR 12-40)
+Directive verbs,n distinct verbs per checklist,10 (IQR 6-12)
+Directive verbs,Shannon H,1.95 (IQR 1.40-2.15)
+Directive verbs,Pielou J (NA when S = 1),0.86 (IQR 0.80-0.90)
+Directive verbs,proportion of items using the modal verb,0.34 (IQR 0.26-0.46)
+Directive verbs,% checklists with >= 2 distinct verbs,92.9% (52/56)
+Directive verbs,% checklists with >= 3 distinct verbs,89.3% (50/56)
+Directive verbs,Spearman rho: n items vs n distinct verbs,"rho = 0.86, p = 4.3e-17"
+Directive verbs,rarefied distinct verbs per 10 items (n = 46 checklists with >= 10 items),6.02 (IQR 5.08-6.60)
+Directive verbs,n concepts: all / with >= 1 verb-bearing item / with >= 2 (analysed),488 / 423 / 270
+Directive verbs,n items per concept,7 (IQR 3-21)
+Directive verbs,n checklists per concept,6 (IQR 3-20)
+Directive verbs,n distinct verbs per concept,3 (IQR 2-4)
+Directive verbs,% concepts requested with >= 2 distinct verbs,86.3% (233/270)
+Directive verbs,% concepts requested with >= 3 distinct verbs,56.3% (152/270)
+Directive verbs,"risk of bias method: distinct verbs, checklists","8, 35"
+Concepts,concept instances,4621
+Concepts,"unique concepts, counted within sections",488
+Concepts,"unique concepts, pooled across sections",362
+Concepts,"instances, unique concepts: Title","86, 8"
+Concepts,"instances, unique concepts: Abstract","541, 69"
+Concepts,"instances, unique concepts: Introduction","284, 28"
+Concepts,"instances, unique concepts: Methodology","2181, 243"
+Concepts,"instances, unique concepts: Results","817, 89"
+Concepts,"instances, unique concepts: Discussion","391, 26"
+Concepts,"instances, unique concepts: Other Information","321, 25"
+Concepts,Title: Report the methodology used to conduct the evidence synthesis,49
+Concepts,Title: Report the version number of the evidence synthesis,12
+Concepts,Title: Report the interventions used in each study included in the evidence synthesis,7
+Concepts,Title: Report the populations used in each study included in the evidence synthesis,6
+Concepts,Title: Report the objectives of the evidence synthesis,5
+Concepts,Title: Report the outcomes used in each study included in the evidence synthesis,5
+Concepts,Abstract: Report the eligibility criteria for the evidence synthesis,32
+Concepts,Abstract: Report an interpretation of the results,29
+Concepts,Abstract: Report the objectives of the evidence synthesis,29
+Concepts,Abstract: Report the implications of the evidence synthesis results,28
+Concepts,Abstract: Report the method used to assess the risk of bias,28
+Concepts,Introduction: Report the rationale for conducting the evidence synthesis,53
+Concepts,Introduction: Report background information on the topic of the evidence synthesis,50
+Concepts,Introduction: Report the questions the authors sought to address in the evidence synthesis,43
+Concepts,Introduction: Report the objectives of the evidence synthesis,35
+Concepts,Introduction: Report the framework used to formulate the evidence synthesis question,24
+Concepts,Methodology: Report each of the data extraction variables extracted,72
+Concepts,Methodology: Report the eligibility criteria for the evidence synthesis,62
+Concepts,Methodology: Report the method used to assess the risk of bias,61
+Concepts,Methodology: Report the scientific literature databases used to conduct the literature search,56
+Concepts,Methodology: Report the search terms used in each scientific literature database,53
+Concepts,Results: Report the characteristics extracted from each of the studies included in the evidence synthesis,75
+Concepts,Results: Report the results of the study selection process,67
+Concepts,Results: Report the results of the risk of bias assessment,45
+Concepts,Results: Report a flow diagram summarising the outcomes of the study selection process,38
+Concepts,Results: Report the reason for exclusion for each study rejected at full-text screening,37
+Concepts,Results: Report the results of any analyses used to explore sources of heterogeneity,37
+Concepts,Discussion: Report an interpretation of the results,76
+Concepts,Discussion: Report any limitations in the conducted evidence synthesis,44
+Concepts,Discussion: Report a summary of the evidence included in the evidence synthesis,37
+Concepts,Discussion: Report the implications of the evidence synthesis results,37
+Concepts,Discussion: Report the implications of the evidence synthesis results for future research,37
+Concepts,Other Information: Report the sources of support received for conducting the evidence synthesis,46
+Concepts,Other Information: Report whether there is a publicly available protocol for the evidence synthesis,41
+Concepts,Other Information: Report the name of the registry holding the protocol,37
+Concepts,Other Information: Report the registration number of the protocol,36
+Concepts,Other Information: Report the role of the funders or sponsors in the evidence synthesis,29
+Overlap,"Jaccard between guideline pairs, median (IQR), n pairs","0.208 (0.100 to 0.331), n = 1485"
+Overlap,"Jaccard between discipline pairs, median (IQR), n pairs","0.150 (0.109 to 0.281), n = 28"
+Overlap,"Jaccard between methodology pairs, median (IQR), n pairs","0.196 (0.094 to 0.264), n = 36"
+Overlap,"Jaccard between guideline type pairs, median (IQR), n pairs","0.518 (0.508 to 0.532), n = 3"
+Overlap,guidelines in the overlap analysis,55
+Overlap,concepts in at least 50% of guidelines (Table 1),37
+Overlap,Table 1 concepts present in at least half of the methodologies,27
+Overlap,Table 1 concepts present in at least half of the disciplines,36
+Table 1,Report the scientific literature databases used to conduct the literature search,83.64%
+Table 1,Report the eligibility criteria for the evidence synthesis,80.00%
+Table 1,Report the search terms used in each scientific literature database,78.18%
+Table 1,Report an interpretation of the results,76.36%
+Table 1,Report the method used to assess the risk of bias,76.36%
+Table 1,Report the characteristics extracted from each of the studies included in the evidence synthesis,74.55%
+Table 1,Report background information on the topic of the evidence synthesis,72.73%
+Table 1,Report the methodology used to conduct the evidence synthesis,72.73%
+Table 1,Report the questions the authors sought to address in the evidence synthesis,70.91%
+Table 1,Report the sources of support received for conducting the evidence synthesis,69.09%
+Table 1,Report any limitations in the conducted evidence synthesis,67.27%
+Table 1,Report the method used to assess study eligibility for inclusion in the evidence synthesis,67.27%
+Table 1,Report the dates that the scientific literature database searches were conducted,65.45%
+Table 1,Report the results of the study selection process,65.45%
+Table 1,Report the strategy used to perform the meta-analysis,65.45%
+Table 1,Report the implications of the evidence synthesis results,63.64%
+Table 1,Report the rationale for conducting the evidence synthesis,63.64%
+Table 1,Report the strategy used to collect data from the studies included in the evidence synthesis,63.64%
+Table 1,Report each of the data extraction variables extracted,61.82%
+Table 1,Report the method used in sensitivity analysis to test the robustness of the meta-analysis results,61.82%
+Table 1,Report the number of reviewers who conducted the data collection process,61.82%
+Table 1,Report the objectives of the evidence synthesis,61.82%
+Table 1,Report the reason for exclusion for each study rejected at full-text screening,60.00%
+Table 1,Report a flow diagram summarising the outcomes of the study selection process,58.18%
+Table 1,Report the implications of the evidence synthesis results for future research,58.18%
+Table 1,Report a summary of the evidence included in the evidence synthesis,56.36%
+Table 1,Report any limitations applied to the search strategy,56.36%
+Table 1,Report the method used to explore potential sources of heterogeneity,56.36%
+Table 1,Report the name of the effect size measure used,56.36%
+Table 1,Report the results of the risk of bias assessment,56.36%
+Table 1,Report the pooled effect size point estimate,54.55%
+Table 1,Report the total number of studies included in the evidence synthesis,54.55%
+Table 1,Report whether there is a publicly available protocol for the evidence synthesis,54.55%
+Table 1,Report a measure of precision around the pooled effect size point estimate,52.73%
+Table 1,Report the results of any analyses used to explore sources of heterogeneity,52.73%
+Table 1,Report the name of the registry holding the protocol,50.91%
+Table 1,Report the results from each of the sensitivity analyses,50.91%
+Model diagnostics,Beta GAMM: MATTR,"max Rhat 1.001, min bulk ESS 1814, min tail ESS 2133, divergent transitions 3"
+Model diagnostics,Beta GAMM: lexical density,"max Rhat 1.006, min bulk ESS 983, min tail ESS 1828, divergent transitions 4"
+Model diagnostics,Negative binomial: MATTR,"max Rhat 1.002, min bulk ESS 3945, min tail ESS 6430, divergent transitions 0"
+Model diagnostics,Negative binomial: lexical density,"max Rhat 1.001, min bulk ESS 4401, min tail ESS 7117, divergent transitions 0"
+Software,R,4.6.1
+Software,ggplot2,4.0.3
+Software,tidytext,0.4.3
+Software,udpipe,0.8.16
+Software,brms,2.23.0

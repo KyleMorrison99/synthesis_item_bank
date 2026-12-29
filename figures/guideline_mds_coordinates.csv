@@ -1,57 +1,56 @@
 MDS1,MDS2,guideline,study_id,discipline,methodology,guideline_type
--0.06081817252253275,0.05826328547434482,APA_2018,APA_2018,psychology,systematic reviews and meta-analyses,Original
--0.2016769345893969,0.07541160561430196,akl_2024,akl_2024,medicine,systematic reviews and meta-analyses,Extension
--0.23927624580291726,0.060963606386435026,ardern_2021,ardern_2021,sports science,systematic reviews and meta-analyses,Extension
-0.24173344335675134,0.15742536510140118,atkinson_2014,atkinson_2014,interdisciplinary,search strategies,Original
-0.1944826145542315,-0.019801874201301285,beller_2013,beller_2013,medicine,systematic reviews and meta-analyses,Original
-0.2204493182598362,0.30919392467691237,bonetti_2022,bonetti_2022,pharmacy,systematic reviews and meta-analyses,Original
--0.09274544301630068,0.02120179159785838,bougioukas_2018,bougioukas_2018,medicine,systematic reviews and meta-analyses,Extension
-0.061412256260252956,0.13846840930064017,brooke_2021,brooke_2021,medicine,systematic reviews and meta-analyses,Original
-0.26695047316740916,0.190424588536295,campbell_2020,campbell_2020,medicine,systematic reviews and meta-analyses,Extension
-0.17772668664075789,-0.03237620446378112,cohen_2018,cohen_2018,medicine,systematic reviews and meta-analyses,Extension
-0.14715181159391805,-0.14893784474365288,eden_2011,eden_2011,medicine,systematic reviews and meta-analyses,Original
--0.14549601220659317,-0.008736819242911005,elsman_2024,elsman_2024,medicine,systematic reviews and meta-analyses,Extension
-0.32946185358981456,-0.3031477278650601,france_2019,france_2019,medicine,meta-ethnography,Original
--0.15237189458403103,-0.03696055908144462,gates_2022,gates_2022,medicine,systematic reviews and meta-analyses,Extension
-0.17225822688210576,-0.3012484459401608,gordon_2014,gordon_2014,education,systematic reviews and meta-analyses,Original
--0.3162486656657795,-0.030066079134251814,guise_2017,guise_2017,medicine,systematic reviews and meta-analyses,Extension
--0.06853594809301289,-0.05108086588946366,haddaway_2018,haddaway_2018,environmental science,systematic reviews and meta-analyses; scoping reviews,Original
-0.11423057624490478,0.24969100124709004,harvranek_2020,harvranek_2020,economics,systematic reviews and meta-analyses,Update
--0.29191286513761355,-0.039546524822771975,hutton_2015,hutton_2015,medicine,systematic reviews and meta-analyses,Extension
-0.32415048170713634,0.005730557133207365,kable_2012,kable_2012,medicine,search strategies,Original
-0.27913947878748047,0.3640680306029452,lakens_2016,lakens_2016,psychology,systematic reviews and meta-analyses,Original
-0.17127145037778727,-0.2875512734904339,levitt_2018,levitt_2018,psychology,systematic reviews and meta-analyses,Original
--0.16038854057363536,0.037809726455060096,mcgrath_2017,mcgrath_2017,medicine,systematic reviews and meta-analyses,Extension
--0.2532766226626757,-0.015191753187884093,mcinnes_2018,mcinnes_2018,medicine,systematic reviews and meta-analyses,Extension
--0.08427051052728914,0.023060761344747282,moher_1999,moher_1999,medicine,systematic reviews and meta-analyses,Original
--0.30891510989933185,-0.05345845035768254,moher_2009,moher_2009,medicine,systematic reviews and meta-analyses,Update
--0.09004285900635228,0.05011910362274547,moher_2015,moher_2015,medicine,systematic reviews and meta-analyses,Extension
-0.15876319871633998,-0.19273866521915675,montazeri_2023,montazeri_2023,medicine,bibliometrics,Original
-0.2677258706230876,0.2214766276582387,muller_2018,muller_2018,medicine,systematic reviews and meta-analyses,Original
--0.19570457381017606,-0.04160049050594903,murad_2017,murad_2017,medicine,meta-epidemiology,Original
-0.2791763065513918,-0.24177437342784397,obrien_2014,obrien_2014,medicine,qualitative review,Original
--0.06549032797073034,0.10387646242996268,odea_2020,odea_2020,environmental science,systematic reviews and meta-analyses,Extension
-0.2195656649873346,0.10827110315668242,ohlssen_2013,ohlssen_2013,pharmacy,systematic reviews and meta-analyses,Original
--0.16377859866481762,0.14461941619026278,page_2021,page_2021,medicine,systematic reviews and meta-analyses,Update
--0.1198211731522745,0.028645663578129473,peters_2006,peters_2006,environmental science,systematic reviews and meta-analyses,Original
--0.09474847234263015,0.060956909127570784,peters_2022,peters_2022,medicine,scoping reviews,Original
-0.29108282782527034,0.18128543516011736,rethlefsen_2021,rethlefsen_2021,medicine,systematic reviews and meta-analyses,Extension
-0.23315854512993356,0.26477464016160496,riley_2010,riley_2010,medicine,systematic reviews and meta-analyses,Original
--0.08214965548755242,0.09753311545453285,sanchezmeca_2021,sanchezmeca_2021,psychology,systematic reviews and meta-analyses,Original
--0.19805809147747988,0.02284984273177275,snell_2023,snell_2023,medicine,systematic reviews and meta-analyses,Original
-0.12871356021101552,0.24190621443819801,stanley_2013,stanley_2013,economics,systematic reviews and meta-analyses,Original
-0.34291455838693363,0.11583203648654737,stevens_2025,stevens_2025,medicine,rapid review,Extension
--0.28693484366972016,0.026654701269789062,stewart_2015,stewart_2015,medicine,systematic reviews and meta-analyses,Extension
-0.04971015102705812,0.14489021471232913,stroup_2000,stroup_2000,medicine,systematic reviews and meta-analyses,Original
-0.11659928560228901,-0.02204888108551163,tong_2012,tong_2012,medicine,systematic reviews and meta-analyses,Original
--0.06714244895698475,-0.21192534053595802,tricco_2018,tricco_2018,medicine,scoping reviews,Extension
--0.31195614204400596,-0.03244233975745491,wang_2019,wang_2019,medicine,systematic reviews and meta-analyses,Extension
--0.29177092875129246,-0.053937233225113436,welch_2012,welch_2012,medicine,systematic reviews and meta-analyses,Extension
-0.15715974164314508,-0.38240810377187034,wong_2013,wong_2013,medicine,qualitative review,Original
-0.182913618349325,-0.37148132914255044,wong_2013a,wong_2013a,medicine,qualitative review,Original
-0.2218284209707548,-0.31820990053126474,wong_2016,wong_2016,medicine,qualitative review,Extension
--0.31851999024865946,-0.029538905310021523,zhang_2020,zhang_2020,medicine,systematic reviews and meta-analyses,Extension
--0.323274976985557,-0.03176126488976454,zhang_2020a,zhang_2020a,medicine,systematic reviews and meta-analyses,Extension
--0.32253302802234673,-0.02941291834207271,zhao_2022,zhao_2022,medicine,systematic reviews and meta-analyses,Extension
--0.2769164641542127,0.022664485914559683,zorzela_2016,zorzela_2016,medicine,systematic reviews and meta-analyses,Extension
-0.235045118579634,-0.24068445739894934,zumsteg_2012,zumsteg_2012,medicine,systematic reviews and meta-analyses,Original
+-0.04839608069055119,0.0763426483079009,APA_2010,APA_2010,psychology,systematic reviews and meta-analyses,Original
+-0.1868776784455764,0.08429465989475589,akl_2024,akl_2024,medicine,systematic reviews and meta-analyses,Extension
+-0.22429899799130007,0.07297782003463582,ardern_2021,ardern_2021,sports science,systematic reviews and meta-analyses,Extension
+0.2808732588234668,0.12712363971548166,atkinson_2014,atkinson_2014,interdisciplinary,search strategies,Original
+0.20188460954530557,-0.0733157467036019,beller_2013,beller_2013,medicine,systematic reviews and meta-analyses,Extension
+0.25114687692397547,0.3382568089996196,bonetti_2022,bonetti_2022,pharmacy,systematic reviews and meta-analyses,Original
+-0.21791787451274064,0.0016079974898803716,bougioukas_2018,bougioukas_2018,medicine,systematic reviews and meta-analyses,Extension
+0.0771969995271729,0.15221349549513266,brooke_2021,brooke_2021,medicine,systematic reviews and meta-analyses,Original
+0.26332037895848753,0.17531741802645875,campbell_2020,campbell_2020,medicine,systematic reviews and meta-analyses,Extension
+0.17798304751883726,-0.06666812982659337,cohen_2018,cohen_2018,medicine,systematic reviews and meta-analyses,Extension
+0.1426773520537374,-0.15557631612434486,eden_2011,eden_2011,medicine,systematic reviews and meta-analyses,Original
+-0.1408463441759748,-0.02054062918976159,elsman_2024,elsman_2024,medicine,systematic reviews and meta-analyses,Extension
+0.3356354771963619,-0.319471864972778,france_2019,france_2019,medicine,meta-ethnography,Original
+-0.15942542464113008,-0.049665921548612095,gates_2022,gates_2022,medicine,systematic reviews and meta-analyses,Extension
+0.1586265743212012,-0.32902816728869394,gordon_2014,gordon_2014,education,systematic reviews and meta-analyses,Original
+-0.30655691970374643,-0.01664169035877841,guise_2017,guise_2017,medicine,systematic reviews and meta-analyses,Extension
+-0.0805022586343874,-0.06144349831991752,haddaway_2018,haddaway_2018,environmental science,systematic reviews and meta-analyses; scoping reviews,Original
+0.15522517114325998,0.24268296785343743,harvranek_2020,harvranek_2020,economics,systematic reviews and meta-analyses,Update
+-0.2807610475094407,-0.018245301772052764,hutton_2015,hutton_2015,medicine,systematic reviews and meta-analyses,Extension
+0.3504062425549226,-0.054894318341635516,kable_2012,kable_2012,medicine,search strategies,Original
+0.2934097221194627,0.33476993632916546,lakens_2016,lakens_2016,psychology,systematic reviews and meta-analyses,Original
+0.1366397802628432,-0.2581637931458606,levitt_2018,levitt_2018,psychology,qualitative review,Original
+-0.14352987804694473,0.060309519329406563,mcgrath_2017,mcgrath_2017,medicine,systematic reviews and meta-analyses,Extension
+-0.23227713345352652,0.00299093653781107,mcinnes_2018,mcinnes_2018,medicine,systematic reviews and meta-analyses,Extension
+-0.11269414034933006,0.05320553043766213,moher_1999,moher_1999,medicine,systematic reviews and meta-analyses,Original
+-0.2997146872127853,-0.03036276349028127,moher_2009,moher_2009,medicine,systematic reviews and meta-analyses,Update
+-0.08296212983229,0.05559705027281247,moher_2015,moher_2015,medicine,systematic reviews and meta-analyses,Extension
+0.16213891136480355,-0.2376210897161496,montazeri_2023,montazeri_2023,medicine,bibliometrics,Original
+0.30125591836675075,0.19338980740889944,muller_2018,muller_2018,medicine,systematic reviews and meta-analyses,Original
+-0.20129131277622597,-0.00725535042307679,murad_2017,murad_2017,medicine,meta-epidemiology,Original
+-0.06141276493166505,0.10168883014781359,odea_2020,odea_2020,environmental science,systematic reviews and meta-analyses,Extension
+0.23371383645267793,0.12862943977285318,ohlssen_2013,ohlssen_2013,pharmacy,systematic reviews and meta-analyses,Original
+-0.14832590480190652,0.1513746043140138,page_2021,page_2021,medicine,systematic reviews and meta-analyses,Update
+-0.12363759575898282,0.06410257282547904,peters_2006,peters_2006,environmental science,systematic reviews and meta-analyses,Original
+-0.015474542806021771,-0.015636565082108214,peters_2022,peters_2022,medicine,scoping reviews,Original
+0.3241978345059079,0.13822914820840368,rethlefsen_2021,rethlefsen_2021,medicine,systematic reviews and meta-analyses,Extension
+0.2661359104610816,0.23131635332964345,riley_2010,riley_2010,medicine,systematic reviews and meta-analyses,Original
+-0.06469931506735975,0.10570828143061024,sanchezmeca_2021,sanchezmeca_2021,psychology,systematic reviews and meta-analyses,Original
+-0.182329307611742,0.027363271501988525,snell_2023,snell_2023,medicine,systematic reviews and meta-analyses,Original
+0.17156898739885795,0.2314678174824911,stanley_2013,stanley_2013,economics,systematic reviews and meta-analyses,Original
+0.3592942595070209,0.0716627429873708,stevens_2025,stevens_2025,medicine,rapid review,Extension
+-0.26876898322067816,0.03933984963977542,stewart_2015,stewart_2015,medicine,systematic reviews and meta-analyses,Extension
+0.05355578316104751,0.17078639768888457,stroup_2000,stroup_2000,medicine,systematic reviews and meta-analyses,Original
+0.12628279154934627,-0.05417202676676164,tong_2012,tong_2012,medicine,qualitative review,Original
+-0.0681988679717735,-0.23804096455976098,tricco_2018,tricco_2018,medicine,scoping reviews,Extension
+-0.3006841516393303,-0.011450650995836548,wang_2019,wang_2019,medicine,systematic reviews and meta-analyses,Extension
+-0.2863454527037586,-0.02546946306785462,welch_2012,welch_2012,medicine,systematic reviews and meta-analyses,Extension
+0.12249550752242137,-0.41217618865580885,wong_2013,wong_2013,medicine,qualitative review,Original
+0.1377063913260789,-0.4119889415044476,wong_2013a,wong_2013a,medicine,qualitative review,Original
+0.18259654149966562,-0.32965320618733474,wong_2016,wong_2016,medicine,qualitative review,Extension
+-0.31177953079264914,0.004089461754473855,zhang_2020,zhang_2020,medicine,systematic reviews and meta-analyses,Extension
+-0.3144750544941655,-0.0038498127110693373,zhang_2020a,zhang_2020a,medicine,systematic reviews and meta-analyses,Extension
+-0.31350667327907095,-0.0049922652296426565,zhao_2022,zhao_2022,medicine,systematic reviews and meta-analyses,Extension
+-0.3075120048046251,0.014734392714431126,zorzela_2016,zorzela_2016,medicine,systematic reviews and meta-analyses,Extension
+0.21923389379498684,-0.24524873394852814,zumsteg_2012,zumsteg_2012,environmental science,systematic reviews and meta-analyses,Original
