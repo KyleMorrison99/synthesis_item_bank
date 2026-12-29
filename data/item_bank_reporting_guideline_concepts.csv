@@ -2177,9 +2177,9 @@ sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item6,Methodology,Search Stra
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item6,Methodology,Search Strategy,Report the search terms used in each scientific literature database
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item7,Methodology,Data Items,Report each of the data extraction variables extracted
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item9,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the methodology used to conduct the evidence synthesis
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the outcomes used in each study included in the evidence synthesis
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the populations used in each study included in the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Title,Report the methodology used to conduct the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Title,Report the outcomes used in each study included in the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Title,Report the populations used in each study included in the evidence synthesis
 snell_2023,snell_2023_abstract,snell_2023_abstract_item11,Abstract,Abstract,Report the sources of support received for conducting the evidence synthesis
 snell_2023,snell_2023_abstract,snell_2023_abstract_item12,Abstract,Abstract,Report the name of the registry holding the protocol
 snell_2023,snell_2023_abstract,snell_2023_abstract_item12,Abstract,Abstract,Report the registration number of the protocol
@@ -4673,6 +4673,39 @@ zhang_2020,zhang_2020,zhang_2020_item9,Introduction,Objectives,Report the object
 zhao_2022,zhao_2022,zhao_2022_item10,Introduction,Objectives,Report the objectives of the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item12,Methodology,Information Sources,Report the strategy to retrieve grey literature
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item4,Abstract,Abstract,Report any adverse events or harms observed in the included studies
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item36,Results,Study Selection,Report the results of the study selection process
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item36,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item36,Results,Study Selection,Report the total number of studies included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item37,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item38,Results,Study Selection,Report each of the studies excluded during full-text screening
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item38,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item39,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item39,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item40,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item41,Results,Study Characteristics,Report the extent of primary study overlap across the included systematic reviews
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item42,Results,Risk of bias in studies,Report the results of the risk of bias assessment
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item42,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item43,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item44,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item44,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item44,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item45,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item45,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item46,Results,Results of Syntheses (results of statistical syntheses),Report any adverse events or harms observed in the included studies
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item47,Discussion,Discussion,Report an interpretation of the results
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item47,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item47,Discussion,Certainty of evidence,Report the results from the certainty of the evidence assessment
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item48,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item48,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item49,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item50,Discussion,Discussion,Report an interpretation of the results
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item50,Discussion,Discussion,Report the implications of the evidence synthesis results for practice
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item51,Discussion,Discussion,Report the implications of the evidence synthesis results for future research
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item52,Other Information,Authors and roles,Report the contribution of each author to the review
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item53,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item54,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item55,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+bougioukas_2018,bougioukas_2018,bougioukas_2018_item56,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 cohen_2018,cohen_2018,cohen_2018_item5,Abstract,Abstract,Report the methods used to assess concerns regarding the applicability of the included studies
 eden_2011,eden_2011,eden_2011_item8,Methodology,Rationale,Report the logic model or analytic framework of the evidence synthesis
 gordon_2014,gordon_2014,gordon_2014_item21,Discussion,Certainty of evidence,Report the results from the certainty of the evidence assessment
