@@ -316,27 +316,20 @@ beller_2013,beller_2013,beller_2013_item7,Abstract,Abstract,Report the pooled ef
 beller_2013,beller_2013,beller_2013_item8,Abstract,Abstract,Report the direction of the pooled effect size point estimate
 beller_2013,beller_2013,beller_2013_item9,Abstract,Abstract,Report any limitations in the studies included in the evidence synthesis
 bonetti_2022,bonetti_2022,bonetti_2022_item1,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
-bonetti_2022,bonetti_2022,bonetti_2022_item10,Methodology,Effect Measures,Report the name of the effect size measure used
-bonetti_2022,bonetti_2022,bonetti_2022_item10,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item11,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report the p-value associated with the pooled effect size point estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item13,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the prediction interval for the pooled effect size estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the prediction interval for the pooled effect size estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item15,Methodology,Effect Measures,Report the number needed to treat (benefit or harm) derived from the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item16,Methodology,Effect Measures,Report the number needed to treat (benefit or harm) derived from the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item17,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the method used to calculate the fragility index for the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item18,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-bonetti_2022,bonetti_2022,bonetti_2022_item2,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
-bonetti_2022,bonetti_2022,bonetti_2022_item3,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report how missing data in the synthesis was handled in the statistical analyses
-bonetti_2022,bonetti_2022,bonetti_2022_item4,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report how missing data in the synthesis was handled in the statistical analyses
-bonetti_2022,bonetti_2022,bonetti_2022_item6,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
-bonetti_2022,bonetti_2022,bonetti_2022_item7,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-bonetti_2022,bonetti_2022,bonetti_2022_item8,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-bonetti_2022,bonetti_2022,bonetti_2022_item9,Methodology,Effect Measures,Report the name of the effect size measure used
-bonetti_2022,bonetti_2022,bonetti_2022_item9,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item5,Methodology,Effect Measures,Report the name of the effect size measure used
+bonetti_2022,bonetti_2022,bonetti_2022_item5,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item6,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item6,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
+bonetti_2022,bonetti_2022,bonetti_2022_item6,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
+bonetti_2022,bonetti_2022,bonetti_2022_item6,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
+bonetti_2022,bonetti_2022,bonetti_2022_item6,Results,Results of Syntheses (results of statistical syntheses),Report the p-value associated with the pooled effect size point estimate
+bonetti_2022,bonetti_2022,bonetti_2022_item7,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the prediction interval for the pooled effect size estimate
+bonetti_2022,bonetti_2022,bonetti_2022_item8,Methodology,Effect Measures,Report the number needed to treat (benefit or harm) derived from the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item9,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the method used to calculate the fragility index for the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item9,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
+bonetti_2022,bonetti_2022,bonetti_2022_item2,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report how missing data in the synthesis was handled in the statistical analyses
+bonetti_2022,bonetti_2022,bonetti_2022_item3,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
+bonetti_2022,bonetti_2022,bonetti_2022_item4,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item10,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item11,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
@@ -3366,13 +3359,9 @@ atkinson_2014,atkinson_2014,atkinson_2014_item55,Methodology,Selection Process,R
 atkinson_2014,atkinson_2014,atkinson_2014_item43,Methodology,Selection Process,Report the aspects of the studies examined for eligibility
 beller_2013,beller_2013,beller_2013_item7,Abstract,Abstract,Report a measure of precision around the pooled effect size point estimate
 beller_2013,beller_2013,beller_2013_item8,Abstract,Abstract,Report the magnitude of the pooled effect size point estimate
-bonetti_2022,bonetti_2022,bonetti_2022_item10,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item18,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the method used to calculate the fragility index for the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item4,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item5,Methodology,Data Collection Process,Report the source of the data extracted
-bonetti_2022,bonetti_2022,bonetti_2022_item6,Methodology,Data Collection Process,Report the source of the data extracted
-bonetti_2022,bonetti_2022,bonetti_2022_item9,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item5,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item2,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item3,Methodology,Data Collection Process,Report the source of the data extracted
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item11,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item11,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 bougioukas_2018,bougioukas_2018,bougioukas_2018_item11,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
