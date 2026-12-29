@@ -2882,6 +2882,7 @@ zhao_2022,zhao_2022,zhao_2022_item1,Title,Title,Report the methodology used to c
 zhao_2022,zhao_2022,zhao_2022_item10,Introduction,Objectives,Report the framework used to formulate the evidence synthesis question
 zhao_2022,zhao_2022,zhao_2022_item10,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item11,Introduction,Rationale,Report the interventions used in each study included in the evidence synthesis
+zhao_2022,zhao_2022,zhao_2022_item11,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item12,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item13,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
 zhao_2022,zhao_2022,zhao_2022_item13,Other Information,Registration and Protocol,Report the registration number of the protocol
@@ -2899,7 +2900,6 @@ zhao_2022,zhao_2022,zhao_2022_item18,Methodology,Eligibility Criteria,Report the
 zhao_2022,zhao_2022,zhao_2022_item19,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item2,Title,Title,Report the interventions used in each study included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item2,Title,Title,Report the methodology used to conduct the evidence synthesis
-zhao_2022,zhao_2022,zhao_2022_item2,Title,Title,Report the populations used in each study included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item21,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item22,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item23,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
@@ -2913,6 +2913,7 @@ zhao_2022,zhao_2022,zhao_2022_item27,Methodology,Data Collection Process,Report 
 zhao_2022,zhao_2022,zhao_2022_item28,Methodology,Data Items,Report each of the data extraction variables extracted
 zhao_2022,zhao_2022,zhao_2022_item29,Methodology,Data Items,Report each of the data extraction variables extracted
 zhao_2022,zhao_2022,zhao_2022_item3,Title,Title,Report the interventions used in each study included in the evidence synthesis
+zhao_2022,zhao_2022,zhao_2022_item3,Title,Title,Report the populations used in each study included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item30,Methodology,Data Items,Report each of the data extraction variables extracted
 zhao_2022,zhao_2022,zhao_2022_item31,Methodology,Data Items,Report each of the data extraction variables extracted
 zhao_2022,zhao_2022,zhao_2022_item32,Methodology,Data Items,Report each of the data extraction variables extracted
@@ -4570,13 +4571,13 @@ zhao_2022,zhao_2022,zhao_2022_item44,Results,Results of Syntheses (characteristi
 zhao_2022,zhao_2022,zhao_2022_item45,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item46,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item5,Abstract,Abstract,Report the populations used in each study included in the evidence synthesis
+zhao_2022,zhao_2022,zhao_2022_item5,Abstract,Abstract,Report the interventions used in each study included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item56,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 zhao_2022,zhao_2022,zhao_2022_item57,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 zhao_2022,zhao_2022,zhao_2022_item58,Discussion,Certainty of evidence,Report the results from the certainty of the evidence assessment
 zhao_2022,zhao_2022,zhao_2022_item59,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item59,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item6,Abstract,Abstract,Report the populations used in each study included in the evidence synthesis
-zhao_2022,zhao_2022,zhao_2022_item6,Abstract,Abstract,Report the interventions used in each study included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item62,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item62,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item63,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
