@@ -1502,29 +1502,6 @@ murad_2017,murad_2017,murad_2017_item8,Methodology,Search Strategy,Report any li
 murad_2017,murad_2017,murad_2017_item9,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
 murad_2017,murad_2017,murad_2017_item9,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
 murad_2017,murad_2017,murad_2017_item9,Methodology,Selection Process,Report whether the literature screening was conducted independently
-obrien_2014,obrien_2014,obrien_2014_item1,Abstract,Abstract,Report the objectives of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item1,Abstract,Abstract,Report the data extraction strategy used in the review
-obrien_2014,obrien_2014,obrien_2014_item1,Abstract,Abstract,Report the methodology used to conduct the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item11,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item12,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item13,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
-obrien_2014,obrien_2014,obrien_2014_item15,Methodology,Synthesis Methods (Qualitative Synthesis Methods),Report the techniques used to enhance the trustworthiness and credibility of the analysis
-obrien_2014,obrien_2014,obrien_2014_item16,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
-obrien_2014,obrien_2014,obrien_2014_item17,Results,Study Characteristics,Report quotations for each of the characteristics extracted from each of the studies included in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item18,Discussion,Discussion,Report an interpretation of the results
-obrien_2014,obrien_2014,obrien_2014_item19,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item2,Abstract,Abstract,Report the objectives of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item2,Abstract,Abstract,Report the methodology used to conduct the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item2,Abstract,Abstract,Report a discussion of the results
-obrien_2014,obrien_2014,obrien_2014_item2,Abstract,Abstract,Report the results of the overall statistical syntheses
-obrien_2014,obrien_2014,obrien_2014_item20,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item21,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item3,Introduction,Rationale,Report background information on the topic of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item4,Introduction,Objectives,Report the objectives of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item5,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
-obrien_2014,obrien_2014,obrien_2014_item7,Methodology,Eligibility Criteria,Report the relevant geographical locations in the eligibility criteria of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item8,Methodology,Eligibility Criteria,Report the rationale for the eligibility criteria in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item9,Methodology,Ethics,Report any ethics approval sought for the evidence synthesis
 odea_2020,odea_2020,odea_2020_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 odea_2020,odea_2020,odea_2020_item10,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
 odea_2020,odea_2020,odea_2020_item12,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
@@ -2305,7 +2282,7 @@ stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles
 stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles,Report the contact details for each author
 stevens_2025,stevens_2025,stevens_2025_item5,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
 stevens_2025,stevens_2025,stevens_2025_item6,Other Information,Support,Report whether the evidence synthesis report was peer reviewed and by whom
-stewart_2015,stewart_2015,stewart_2015_item1,Abstract,Title,Report the methodology used to conduct the evidence synthesis
+stewart_2015,stewart_2015,stewart_2015_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report the name of the registry holding the protocol
 stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report the registration number of the protocol
@@ -2459,10 +2436,7 @@ tricco_2018,tricco_2018,tricco_2018_item10,Methodology,Data Collection Process,R
 tricco_2018,tricco_2018,tricco_2018_item11,Methodology,Data Items,Report each of the data extraction variables extracted
 tricco_2018,tricco_2018,tricco_2018_item12,Methodology,Study Risk of Bias Assessment,Report how the risk of bias assessment was incorporated into the meta-analysis
 tricco_2018,tricco_2018,tricco_2018_item12,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
-tricco_2018,tricco_2018,tricco_2018_item13,NA,Non applicable items,NA
 tricco_2018,tricco_2018,tricco_2018_item14,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
-tricco_2018,tricco_2018,tricco_2018_item15,NA,Non applicable items,NA
-tricco_2018,tricco_2018,tricco_2018_item16,NA,Non applicable items,NA
 tricco_2018,tricco_2018,tricco_2018_item17,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
 tricco_2018,tricco_2018,tricco_2018_item17,Results,Study Selection,Report the total number of studies included in the evidence synthesis
 tricco_2018,tricco_2018,tricco_2018_item17,Results,Study Selection,Report the results of the study selection process
@@ -2476,8 +2450,6 @@ tricco_2018,tricco_2018,tricco_2018_item2,Abstract,Abstract,Report the implicati
 tricco_2018,tricco_2018,tricco_2018_item2,Abstract,Abstract,Report the objectives of the evidence synthesis
 tricco_2018,tricco_2018,tricco_2018_item20,Results,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
 tricco_2018,tricco_2018,tricco_2018_item21,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
-tricco_2018,tricco_2018,tricco_2018_item22,NA,Non applicable items,NA
-tricco_2018,tricco_2018,tricco_2018_item23,NA,Non applicable items,NA
 tricco_2018,tricco_2018,tricco_2018_item24,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 tricco_2018,tricco_2018,tricco_2018_item24,Discussion,Discussion,Report an interpretation of the results
 tricco_2018,tricco_2018,tricco_2018_item25,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
@@ -3274,18 +3246,18 @@ yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item39,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item40,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item41,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item42,Results,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item1,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item2,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item3,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item4,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item5,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item6,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item7,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item8,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item9,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item10,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item11,Abstract,NA,NA
-yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item12,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item1,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item2,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item3,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item4,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item5,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item6,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item7,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item8,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item9,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item10,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item11,Abstract,NA,NA
+yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item12,Abstract,NA,NA
 akl_2024,akl_2024,akl_2024_item14,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
 akl_2024,akl_2024,akl_2024_item15,Methodology,Information Sources,Report any contact with organisations to retrieve additional information relevant to the literature search strategy
 akl_2024,akl_2024,akl_2024_item15,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
@@ -3975,20 +3947,6 @@ murad_2017,murad_2017,murad_2017_item7,Methodology,Information Sources,Report th
 murad_2017,murad_2017,murad_2017_item7,Methodology,Information Sources,Report any contact with organisations to retrieve additional information relevant to the literature search strategy
 murad_2017,murad_2017,murad_2017_item7,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
 murad_2017,murad_2017,murad_2017_item8,Methodology,Search Strategy,Report the search terms used in each scientific literature database
-obrien_2014,obrien_2014,obrien_2014_item10,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item10,Methodology,Data Items,Report the type of data extracted from each of the included studies
-obrien_2014,obrien_2014,obrien_2014_item10,Methodology,Data Items,Report the timeframe in which data were extracted
-obrien_2014,obrien_2014,obrien_2014_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
-obrien_2014,obrien_2014,obrien_2014_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the people who conducted the meta-analysis
-obrien_2014,obrien_2014,obrien_2014_item16,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
-obrien_2014,obrien_2014,obrien_2014_item18,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item18,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item20,Other Information,Competing Interests,Report how any conflicts of interest were managed
-obrien_2014,obrien_2014,obrien_2014_item3,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item4,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item5,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to conduct the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item6,Methodology,Authors and roles,Report the qualifications of each author
-obrien_2014,obrien_2014,obrien_2014_item8,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
 odea_2020,odea_2020,odea_2020_item11,Introduction,Rationale,Report the study design of each study included in the evidence synthesis
 odea_2020,odea_2020,odea_2020_item15,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
 odea_2020,odea_2020,odea_2020_item21,Methodology,Selection Process,Report the software used to manage screening decisions during the study selection process
@@ -4656,7 +4614,6 @@ moher_2009,moher_2009,moher_2009_item27,Other Information,Support,Report the rol
 moher_2015,moher_2015,moher_2015_item12,Methodology,Eligibility Criteria,Report the relevant settings in the eligibility criteria of the evidence synthesis
 moher_2015,moher_2015,moher_2015_item9,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 murad_2017,murad_2017,murad_2017_item24,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item21,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item12,Introduction,Rationale,Report the logic model or analytic framework of the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item136,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
 page_2021,page_2021_extended,page_2021_extended_item137,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
@@ -4695,7 +4652,6 @@ zhao_2022,zhao_2022,zhao_2022_item65,Other Information,Support,Report the role o
 akl_2024,akl_2024,akl_2024_item68,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item46,Results,Results of Syntheses (results of statistical syntheses),Report the rating of the measurement property results against quality criteria
 moher_2015,moher_2015,moher_2015_item5,Other Information,Authors and roles,Report the guarantor of the evidence synthesis
-obrien_2014,obrien_2014,obrien_2014_item6,Methodology,Authors and roles,Report the reviewers' prior understandings of the phenomena under study and how these were managed (reflexivity)
 snell_2023,snell_2023,snell_2023_item26,Discussion,Discussion,Report any strengths in the studies included in the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item37,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
 wang_2019,wang_2019,wang_2019_item25,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
