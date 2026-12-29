@@ -964,7 +964,8 @@ anno_df <- as.data.frame(anno) %>%
     token = str_squish(as.character(token)),
     upos = as.character(upos)
   ) %>%
-  filter(!is.na(token), token != "", !is.na(upos))
+  # words only: punctuation marks and symbols are not counted
+  filter(!is.na(token), token != "", !is.na(upos), !upos %in% c("PUNCT", "SYM"))
 
 content_upos <- c("NOUN", "PROPN", "VERB", "ADJ", "ADV")
 
@@ -1242,12 +1243,12 @@ n_per_year <- data_en %>%
 
 obs_mattr <- model_dat %>%
   group_by(year) %>%
-  summarise(mean_obs = mean(mattr_beta, na.rm = TRUE), .groups = "drop") %>%
+  summarise(mean_obs = mean(mattr_10, na.rm = TRUE), .groups = "drop") %>%
   left_join(n_per_year, by = "year")
 
 obs_lexdens <- model_dat %>%
   group_by(year) %>%
-  summarise(mean_obs = mean(lexical_density_beta, na.rm = TRUE), .groups = "drop") %>%
+  summarise(mean_obs = mean(lexical_density, na.rm = TRUE), .groups = "drop") %>%
   left_join(n_per_year, by = "year")
 
 # prediction grid
@@ -3376,8 +3377,8 @@ fits <- list(
 )
 all_model_estimates <- imap_dfr(fits, model_estimates)
 all_model_priors <- imap_dfr(fits, ~ as_tibble(as.data.frame(prior_summary(.x))) %>%
-                               filter(prior != "") %>%
-                               transmute(model = .y, prior, class, coef, group))
+                               filter(prior != "" | (class == "b" & coef == "")) %>%
+                               transmute(model = .y, prior = if_else(prior == "", "(flat)", prior), class, coef, group))
 
 # ---- yearly values behind Figure 2b and 2c ---------------------------------
 yearly <- function(fitted_values, observed, metric) {
@@ -3425,7 +3426,7 @@ guideline_counts <- bind_rows(
   methodology_base %>% count(group = methodology_group, name = "n_guidelines", sort = TRUE) %>% mutate(grouping = "methodology group (Figure 1c)"),
   guide_type_year %>% filter(n > 0) %>%
     transmute(grouping = "guideline type by year (Figure 1a)", group = paste(guideline_extension, year), n_guidelines = n, cumulative = cum_n),
-  study %>% count(group = as.character(year), name = "n_guidelines") %>% mutate(grouping = "publications by guideline year")
+  study %>% count(group = as.character(year), name = "n_guidelines") %>% mutate(grouping = "publications by guideline year (counts publications, not guidelines)")
 ) %>%
   select(grouping, group, n_guidelines, cumulative)
 
@@ -3454,7 +3455,7 @@ result_sheets <- list(
   "Fig 2b-c values"     = list(figure_2bc_values, "Observed yearly means and model estimates with 95% CrI"),
   "Concepts by section" = list(concept_section_summary %>% mutate(standardised_section = as.character(standardised_section)),
                                "Figure 3a: concept instances and unique concepts"),
-  "Top concepts"        = list(concept_section_top5, "Five most frequent concepts in each section"),
+  "Top concepts"        = list(concept_section_top5, "Five most frequent concepts in each section (more where counts are tied)"),
   "Subsections"         = list(subsections, "Supplementary File 1, Table S4: sections and subsections in use"),
   "Overlap"             = list(all_overlap_stats, "Jaccard similarity by grouping"),
   "Overlap pairs"       = list(guideline_pairwise_overlap, "Jaccard similarity of every pair of guidelines"),
