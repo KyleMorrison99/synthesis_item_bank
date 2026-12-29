@@ -2114,22 +2114,22 @@ rethlefsen_2021,rethlefsen_2021,rethlefsen_2021_item9,Methodology,Search Strateg
 riley_2010,riley_2010,riley_2010_item1,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
 riley_2010,riley_2010,riley_2010_item1,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 riley_2010,riley_2010,riley_2010_item1,Other Information,Registration and Protocol,Report the registration number of the protocol
-riley_2010,riley_2010,riley_2010_item10,Methodology,IPD Data Items,Report the number of individual patient data items extracted
+riley_2010,riley_2010,riley_2010_item10,Results,IPD Data Items,Report the number of individual patient data items extracted
 riley_2010,riley_2010,riley_2010_item11,Methodology,Data Collection Process,Report the method used to handle missing data required for meta-analysis
 riley_2010,riley_2010,riley_2010_item12,Methodology,IPD Data Items,Report the reasons for including or excluding individual participants differently from the source studies
 riley_2010,riley_2010,riley_2010_item13,Methodology,Synthesis Methods (IPD Statistical Synthesis Methods),Report the strategy to perform the individual patient data meta-analysis
-riley_2010,riley_2010,riley_2010_item14,Methodology,IPD Data Items,Report the number of individual patient data items extracted
-riley_2010,riley_2010,riley_2010_item15,Methodology,NA,NA
+riley_2010,riley_2010,riley_2010_item14,Results,IPD Data Items,Report the number of individual patient data items extracted
+riley_2010,riley_2010,riley_2010_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether the assumptions of the statistical models were checked
 riley_2010,riley_2010,riley_2010_item17,Methodology,Synthesis Methods (IPD Statistical Synthesis Methods),Report the strategy to perform the individual patient data meta-analysis
-riley_2010,riley_2010,riley_2010_item18,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
+riley_2010,riley_2010,riley_2010_item18,Results,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 riley_2010,riley_2010,riley_2010_item2,Methodology,Ethics,Report any ethics approval sought for the evidence synthesis
 riley_2010,riley_2010,riley_2010_item3,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the rationale for selecting the strategy used to perform the meta-analysis
 riley_2010,riley_2010,riley_2010_item4,Methodology,Search Strategy,Report the strategy to perform the literature search
 riley_2010,riley_2010,riley_2010_item5,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
-riley_2010,riley_2010,riley_2010_item6,Methodology,Data Collection Process,Report the response rate of authors who were contacted for data collection
-riley_2010,riley_2010,riley_2010_item6,Methodology,Data Collection Process,Report the total number of authors who were contacted for information regarding the data collection process
-riley_2010,riley_2010,riley_2010_item8,Methodology,Data Collection Process,Report whether the contacted authors provided the data in its entirety or only a proportion
-riley_2010,riley_2010,riley_2010_item9,Methodology,Reporting Bias Assessment,Report any differences between studies that did and did not provide individual participant data
+riley_2010,riley_2010,riley_2010_item6,Results,Data Collection Process,Report the response rate of authors who were contacted for data collection
+riley_2010,riley_2010,riley_2010_item6,Results,Data Collection Process,Report the total number of authors who were contacted for information regarding the data collection process
+riley_2010,riley_2010,riley_2010_item8,Results,Data Collection Process,Report whether the contacted authors provided the data in its entirety or only a proportion
+riley_2010,riley_2010,riley_2010_item9,Results,Reporting Bias Assessment,Report any differences between studies that did and did not provide individual participant data
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item1,Title,Title,Report the outcomes used in each study included in the evidence synthesis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item11,Methodology,Data Collection Process,Report how disagreements between reviewers in the data collection process were resolved
@@ -4131,14 +4131,14 @@ peters_2006,peters_2006,peters_2006_item8,Methodology,Search Strategy,Report the
 peters_2006,peters_2006,peters_2006_item8,Methodology,Search Strategy,Report the strategy to perform the literature search
 rethlefsen_2021,rethlefsen_2021,rethlefsen_2021_item16,Methodology,Selection Process,Report the strategy used to deduplicate the search records during the scientific database search
 rethlefsen_2021,rethlefsen_2021,rethlefsen_2021_item5,Methodology,Information Sources,Report the studies which were used to conduct the citation search
-riley_2010,riley_2010,riley_2010_item10,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
-riley_2010,riley_2010,riley_2010_item10,Methodology,Results of Individual Studies,Report the counts of events and non-events in each study included in the meta-analysis
+riley_2010,riley_2010,riley_2010_item10,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+riley_2010,riley_2010,riley_2010_item10,Results,Results of Individual Studies,Report the counts of events and non-events in each study included in the meta-analysis
 riley_2010,riley_2010,riley_2010_item13,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
-riley_2010,riley_2010,riley_2010_item14,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
-riley_2010,riley_2010,riley_2010_item16,Methodology,Results of Syntheses (results of IPD statistical syntheses),Report any issues identified in the individual patient data
-riley_2010,riley_2010,riley_2010_item18,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
-riley_2010,riley_2010,riley_2010_item7,Methodology,Data Collection Process,Report the response rate of authors who were contacted for data collection
-riley_2010,riley_2010,riley_2010_item7,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+riley_2010,riley_2010,riley_2010_item14,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+riley_2010,riley_2010,riley_2010_item16,Results,Results of Syntheses (results of IPD statistical syntheses),Report any issues identified in the individual patient data
+riley_2010,riley_2010,riley_2010_item18,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+riley_2010,riley_2010,riley_2010_item7,Results,Data Collection Process,Report the response rate of authors who were contacted for data collection
+riley_2010,riley_2010,riley_2010_item7,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item10,Methodology,Data Items,Report each of the data extraction variables extracted
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item11,Methodology,Data Collection Process,Report the number of reviewers who conducted the data collection process
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item11,Methodology,Data Collection Process,Report the agreement rate between the reviewers who conducted the data collection process
