@@ -1124,10 +1124,11 @@ levitt_2018,levitt_2018,levitt_2018_item43,Methodology,Study Risk of Bias Assess
 levitt_2018,levitt_2018,levitt_2018_item44,Results,Discussion,Report an interpretation of the results
 levitt_2018,levitt_2018,levitt_2018_item45,Results,Study Characteristics,Report quotations for each of the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item46,Results,Discussion,Report an interpretation of the results
-levitt_2018,levitt_2018,levitt_2018_item48,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
+levitt_2018,levitt_2018,levitt_2018_item48,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
 levitt_2018,levitt_2018,levitt_2018_item49,Results,Study Characteristics,Report a visualisation of the characteristics from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item5,Abstract,Abstract,Report the objectives of the evidence synthesis
-levitt_2018,levitt_2018,levitt_2018_item50,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item50,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item60,Results,Study Characteristics,Report a table of the characteristics of each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item51,Discussion,Discussion,Report an interpretation of the results
 levitt_2018,levitt_2018,levitt_2018_item52,Discussion,Discussion,Report an interpretation of the results
 levitt_2018,levitt_2018,levitt_2018_item53,Discussion,Discussion,Report the implications of the evidence synthesis results
@@ -3745,8 +3746,10 @@ levitt_2018,levitt_2018,levitt_2018_item19,Methodology,Search Strategy,Report th
 levitt_2018,levitt_2018,levitt_2018_item19,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item19,Methodology,Eligibility Criteria,Report the rationale for the eligibility criteria in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item20,Methodology,Search Strategy,Report any limitations applied to the search strategy
-levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Search Strategy,Report the strategy used to develop the scientific literature database search string
-levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
+levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item59,Results,Study Selection,Report the total number of studies included in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item59,Results,Study Selection,Report the results of the study selection process
 levitt_2018,levitt_2018,levitt_2018_item22,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item23,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item24,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
@@ -3764,7 +3767,6 @@ levitt_2018,levitt_2018,levitt_2018_item39,Methodology,Data Collection Process,R
 levitt_2018,levitt_2018,levitt_2018_item40,Methodology,Study Risk of Bias Assessment,Report how the risk of bias assessment was incorporated into the meta-analysis
 levitt_2018,levitt_2018,levitt_2018_item44,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
 levitt_2018,levitt_2018,levitt_2018_item47,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
-levitt_2018,levitt_2018,levitt_2018_item48,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
 levitt_2018,levitt_2018,levitt_2018_item5,Abstract,Abstract,Report the questions the authors sought to address in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item56,Discussion,Discussion,Report any strengths in the conducted evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item57,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
