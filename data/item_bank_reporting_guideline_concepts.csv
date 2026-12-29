@@ -2039,52 +2039,75 @@ peters_2006,peters_2006,peters_2006_item2,Abstract,Abstract,Report the hypothesi
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the publication bias assessment results
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the risk of bias assessment results
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report the implications of the evidence synthesis results
-peters_2022,peters_2022,peters_2022_item21,Title,Title,Report the methodology used to conduct the evidence synthesis
-peters_2022,peters_2022,peters_2022_item22,Title,Title,Report the methodology used to conduct the evidence synthesis
-peters_2022,peters_2022,peters_2022_item23,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
-peters_2022,peters_2022,peters_2022_item23,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
-peters_2022,peters_2022,peters_2022_item23,Other Information,Registration and Protocol,Report the registration number of the protocol
-peters_2022,peters_2022,peters_2022_item24,Other Information,Authors and roles,Report the institutional affiliation of each author
-peters_2022,peters_2022,peters_2022_item24,Other Information,Authors and roles,Report the full name of each author
-peters_2022,peters_2022,peters_2022_item24,Other Information,Authors and roles,Report the contact details for each author
-peters_2022,peters_2022,peters_2022_item26,Other Information,Registration and Protocol,Report any deviations from the registered protocol
-peters_2022,peters_2022,peters_2022_item27,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
-peters_2022,peters_2022,peters_2022_item28,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
-peters_2022,peters_2022,peters_2022_item29,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+peters_2022,peters_2022,peters_2022_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
+peters_2022,peters_2022,peters_2022_item2,Title,Title,Report the methodology used to conduct the evidence synthesis
+peters_2022,peters_2022,peters_2022_item2,Title,Title,Report the version number of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item3,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
+peters_2022,peters_2022,peters_2022_item3,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+peters_2022,peters_2022,peters_2022_item3,Other Information,Registration and Protocol,Report the registration number of the protocol
+peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the institutional affiliation of each author
+peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the full name of each author
+peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the contact details for each author
+peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the contact details each corresponding author
+peters_2022,peters_2022,peters_2022_item5,Other Information,Authors and roles,Report the contribution of each author to the review
+peters_2022,peters_2022,peters_2022_item5,Other Information,Authors and roles,Report the guarantor of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item6,Other Information,Registration and Protocol,Report any deviations from the registered protocol
+peters_2022,peters_2022,peters_2022_item7,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+peters_2022,peters_2022,peters_2022_item8,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+peters_2022,peters_2022,peters_2022_item9,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+peters_2022,peters_2022,peters_2022_item9,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
+peters_2022,peters_2022,peters_2022_item10,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
+peters_2022,peters_2022,peters_2022_item10,Introduction,Rationale,Report background information on the topic of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item10,Introduction,Rationale,Report the rationale for selecting the methodology used to conduct the evidence synthesis
+peters_2022,peters_2022,peters_2022_item11,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant timeframe in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant languages in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant publication status in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item12,Methodology,Eligibility Criteria,Report the relevant settings in the eligibility criteria of the evidence synthesis
+peters_2022,peters_2022,peters_2022_item13,Methodology,Information Sources,Report any contact with study authors to retrieve additional information relevant to the literature search strategy
+peters_2022,peters_2022,peters_2022_item13,Methodology,Information Sources,Report the registries used to conduct the literature search
+peters_2022,peters_2022,peters_2022_item13,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
+peters_2022,peters_2022,peters_2022_item13,Methodology,Information Sources,Report the strategy to retrieve grey literature
+peters_2022,peters_2022,peters_2022_item13,Methodology,Search Strategy,Report any limitations applied to the search strategy
+peters_2022,peters_2022,peters_2022_item14,Methodology,Search Strategy,Report the search terms used in each scientific literature database
+peters_2022,peters_2022,peters_2022_item14,Methodology,Search Strategy,Report any limitations applied to the search strategy
+peters_2022,peters_2022,peters_2022_item15,Methodology,Selection Process,Report the software used to manage screening decisions during the study selection process
+peters_2022,peters_2022,peters_2022_item15,Methodology,Data Collection Process,Report the software used to conduct the data collection process
+peters_2022,peters_2022,peters_2022_item16,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
+peters_2022,peters_2022,peters_2022_item16,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
+peters_2022,peters_2022,peters_2022_item16,Methodology,Selection Process,Report whether the literature screening was conducted independently
+peters_2022,peters_2022,peters_2022_item17,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
+peters_2022,peters_2022,peters_2022_item17,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
+peters_2022,peters_2022,peters_2022_item17,Methodology,Data Collection Process,Report the number of reviewers who conducted the data collection process
+peters_2022,peters_2022,peters_2022_item17,Methodology,Data Collection Process,Report whether the data collection process was conducted independently
+peters_2022,peters_2022,peters_2022_item18,Methodology,Data Items,Report each of the data extraction variables extracted
+peters_2022,peters_2022,peters_2022_item18,Methodology,Data Items,Report the description for each of the data extraction variables
+peters_2022,peters_2022,peters_2022_item18,Methodology,Data Collection Process,Report any assumptions made during the data collection process
+peters_2022,peters_2022,peters_2022_item19,Methodology,Data Items,Report the outcomes for which data were extracted
+peters_2022,peters_2022,peters_2022_item19,Methodology,Data Items,Report the rationale for selecting each of the data extraction variables
+peters_2022,peters_2022,peters_2022_item19,Methodology,Data Items,Report the description for each of the data extraction variables
+peters_2022,peters_2022,peters_2022_item20,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
+peters_2022,peters_2022,peters_2022_item20,Methodology,Study Risk of Bias Assessment,Report how the risk of bias assessment was incorporated into the meta-analysis
+peters_2022,peters_2022,peters_2022_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+peters_2022,peters_2022,peters_2022_item22,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+peters_2022,peters_2022,peters_2022_item22,Methodology,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
+peters_2022,peters_2022,peters_2022_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+peters_2022,peters_2022,peters_2022_item24,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+peters_2022,peters_2022,peters_2022_item25,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
+peters_2022,peters_2022,peters_2022_item26,Methodology,Certainty Assessment,Report the method used to assess the certainty of the evidence
+peters_2022,peters_2022,peters_2022_item26,Methodology,Certainty Assessment,Report the tool(s) used to conduct the certainty of evidence assessment
 peters_2006,peters_2006,peters_2006_item3,Abstract,Abstract,Report the scientific literature databases used to conduct the literature search
-peters_2022,peters_2022,peters_2022_item31,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant timeframe in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item33,Methodology,Information Sources,Report any contact with study authors to retrieve additional information relevant to the literature search strategy
-peters_2022,peters_2022,peters_2022_item33,Methodology,Information Sources,Report the registries used to conduct the literature search
-peters_2022,peters_2022,peters_2022_item33,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
-peters_2022,peters_2022,peters_2022_item33,Methodology,Information Sources,Report the strategy to retrieve grey literature
-peters_2022,peters_2022,peters_2022_item33,Methodology,Search Strategy,Report any limitations applied to the search strategy
-peters_2022,peters_2022,peters_2022_item34,Methodology,Search Strategy,Report the search terms used in each scientific literature database
-peters_2022,peters_2022,peters_2022_item35,Methodology,Selection Process,Report the software used to manage screening decisions during the study selection process
-peters_2022,peters_2022,peters_2022_item36,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
-peters_2022,peters_2022,peters_2022_item36,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
-peters_2022,peters_2022,peters_2022_item36,Methodology,Selection Process,Report whether the literature screening was conducted independently
-peters_2022,peters_2022,peters_2022_item37,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
-peters_2022,peters_2022,peters_2022_item37,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
-peters_2022,peters_2022,peters_2022_item38,Methodology,Data Items,Report each of the data extraction variables extracted
-peters_2022,peters_2022,peters_2022_item39,Methodology,Data Items,Report the outcomes for which data were extracted
-peters_2022,peters_2022,peters_2022_item39,Methodology,Data Items,Report the rationale for selecting each of the data extraction variables
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the characteristics extracted from each of the included studies
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the eligibility criteria for the evidence synthesis
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the method used to assess the risk of bias
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report each of the data extraction variables extracted
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the strategy used to perform the meta-analysis
-peters_2022,peters_2022,peters_2022_item40,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
-peters_2022,peters_2022,peters_2022_item40,Methodology,Study Risk of Bias Assessment,Report how the risk of bias assessment was incorporated into the meta-analysis
-peters_2022,peters_2022,peters_2022_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure between effect size measures accounted for in the meta-analysis
-peters_2022,peters_2022,peters_2022_item42,Methodology,Effect Measures,Report the name of the effect size measure used
-peters_2022,peters_2022,peters_2022_item43,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
-peters_2022,peters_2022,peters_2022_item43,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-peters_2022,peters_2022,peters_2022_item46,Methodology,Certainty Assessment,Report the method used to assess the certainty of the evidence
 peters_2006,peters_2006,peters_2006_item5,Abstract,Abstract,Report the summary effect size point estimates
 peters_2006,peters_2006,peters_2006_item6,Abstract,Abstract,Report the implications of the evidence synthesis results
 peters_2006,peters_2006,peters_2006_item6,Abstract,Abstract,Report an interpretation of the results
@@ -4121,36 +4144,12 @@ peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report the gene
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the results
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report the implications of the evidence synthesis results for future research
-peters_2022,peters_2022,peters_2022_item22,Title,Title,Report the version number of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item24,Other Information,Authors and roles,Report the contact details each corresponding author
-peters_2022,peters_2022,peters_2022_item25,Other Information,Authors and roles,Report the contribution of each author to the review
 peters_2006,peters_2006,peters_2006_item3,Abstract,Abstract,Report any additional literature search strategies used in the evidence synthesis
-peters_2022,peters_2022,peters_2022_item30,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
-peters_2022,peters_2022,peters_2022_item30,Introduction,Rationale,Report background information on the topic of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item31,Introduction,Objectives,Report the framework used to formulate the evidence synthesis question
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant languages in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant publication status in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item34,Methodology,Search Strategy,Report any limitations applied to the search strategy
-peters_2022,peters_2022,peters_2022_item35,Methodology,Data Collection Process,Report the software used to conduct the data collection process
-peters_2022,peters_2022,peters_2022_item36,Methodology,Synthesis Methods (eligibility for synthesis),Report the method used to determine which eligible studies were included in each meta-analysis
-peters_2022,peters_2022,peters_2022_item37,Methodology,Data Collection Process,Report the number of reviewers who conducted the data collection process
-peters_2022,peters_2022,peters_2022_item37,Methodology,Data Collection Process,Report whether the data collection process was conducted independently
-peters_2022,peters_2022,peters_2022_item38,Methodology,Data Items,Report the description for each of the data extraction variables
-peters_2022,peters_2022,peters_2022_item38,Methodology,Data Collection Process,Report any assumptions made during the data collection process
-peters_2022,peters_2022,peters_2022_item39,Methodology,Data Items,Report the description for each of the data extraction variables
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the strategy for the data collection process
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the relevant populations in the eligibility criteria of the evidence synthesis
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
 peters_2006,peters_2006,peters_2006_item4,Abstract,Abstract,Report the relevant study designs in the eligibility criteria of the evidence synthesis
-peters_2022,peters_2022,peters_2022_item41,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
-peters_2022,peters_2022,peters_2022_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
-peters_2022,peters_2022,peters_2022_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
-peters_2022,peters_2022,peters_2022_item44,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
-peters_2022,peters_2022,peters_2022_item45,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
-peters_2022,peters_2022,peters_2022_item46,Methodology,Certainty Assessment,Report the tool(s) used to conduct the certainty of evidence assessment
 peters_2006,peters_2006,peters_2006_item5,Abstract,Abstract,Report the characteristics extracted from each of the included studies
 peters_2006,peters_2006,peters_2006_item5,Abstract,Abstract,Report the results of any analyses used to explore sources of heterogeneity
 peters_2006,peters_2006,peters_2006_item5,Abstract,Abstract,Report a measure of precision around the pooled effect size point estimate
@@ -4670,8 +4669,6 @@ page_2021,page_2021_extended,page_2021_extended_item93,Methodology,Synthesis Met
 page_2021,page_2021,page_2021_item26,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
 page_2021,page_2021,page_2021_item40,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 peters_2006,peters_2006,peters_2006_item19,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
-peters_2022,peters_2022,peters_2022_item29,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
-peters_2022,peters_2022,peters_2022_item32,Methodology,Eligibility Criteria,Report the relevant settings in the eligibility criteria of the evidence synthesis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the prediction interval for the pooled effect size estimate
 snell_2023,snell_2023_abstract,snell_2023_abstract_item5,Abstract,Abstract,Report the methods used to assess concerns regarding the applicability of the included studies
 snell_2023,snell_2023,snell_2023_item13,Methodology,Study Risk of Bias Assessment,Report the methods used to assess concerns regarding the applicability of the included studies
@@ -4698,7 +4695,6 @@ akl_2024,akl_2024,akl_2024_item68,Other Information,Support,Report the role of t
 elsman_2024,elsman_2024,elsman_2024_item46,Results,Results of Syntheses (results of statistical syntheses),Report the rating of the measurement property results against quality criteria
 moher_2015,moher_2015,moher_2015_item5,Other Information,Authors and roles,Report the guarantor of the evidence synthesis
 obrien_2014,obrien_2014,obrien_2014_item6,Methodology,Authors and roles,Report the reviewers' prior understandings of the phenomena under study and how these were managed (reflexivity)
-peters_2022,peters_2022,peters_2022_item25,Other Information,Authors and roles,Report the guarantor of the evidence synthesis
 snell_2023,snell_2023,snell_2023_item26,Discussion,Discussion,Report any strengths in the studies included in the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item37,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
 wang_2019,wang_2019,wang_2019_item25,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
