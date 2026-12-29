@@ -1231,6 +1231,7 @@ mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item8,Abstract,Abstra
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item8,Abstract,Abstract,Report the pooled effect size point estimate
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item9,Abstract,Abstract,Report any limitations in the studies included in the evidence synthesis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
+mcinnes_2018,mcinnes_2018,mcinnes_2018_item27,Abstract,Abstract,NA
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item10,Methodology,Data Collection Process,Report the number of reviewers who conducted the data collection process
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item10,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item10,Methodology,Data Collection Process,Report whether the data collection process was conducted independently
@@ -1254,9 +1255,6 @@ mcinnes_2018,mcinnes_2018,mcinnes_2018_item21,Results,Results of Syntheses (resu
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item22,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item22,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report an interpretation of the results
-mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report the implications of the evidence synthesis results
-mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
-mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report the implications of the evidence synthesis results for practice
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item24,Discussion,Discussion,Report any limitations in the studies included in the evidence synthesis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item24,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
@@ -2389,6 +2387,9 @@ stroup_2000,stroup_2000,stroup_2000_item21,Methodology,Study Risk of Bias Assess
 stroup_2000,stroup_2000,stroup_2000_item22,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 stroup_2000,stroup_2000,stroup_2000_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the rationale for selecting the models used to perform the meta-analysis
 stroup_2000,stroup_2000,stroup_2000_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
+stroup_2000,stroup_2000,stroup_2000_item35,Results,Results of Syntheses (results of statistical syntheses),Report a visualisation of the pooled effect size point estimate
+stroup_2000,stroup_2000,stroup_2000_item35,Results,Results of Individual Studies,Report the effect size point estimates for each study included in the meta-analysis
+stroup_2000,stroup_2000,stroup_2000_item35,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 stroup_2000,stroup_2000,stroup_2000_item25,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 stroup_2000,stroup_2000,stroup_2000_item26,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 stroup_2000,stroup_2000,stroup_2000_item28,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
@@ -3849,6 +3850,7 @@ moher_1999,moher_1999,moher_1999_item17,Results,Results of Individual Studies,Re
 moher_1999,moher_1999,moher_1999_item18,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 moher_1999,moher_1999,moher_1999_item18,Discussion,Discussion,Report the implications of the evidence synthesis results
 moher_1999,moher_1999,moher_1999_item18,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
+moher_1999,moher_1999,moher_1999_item18,Discussion,Discussion,Report the implications of the evidence synthesis results for future research
 moher_1999,moher_1999,moher_1999_item4,Abstract,Abstract,Report any additional literature search strategies used in the evidence synthesis
 moher_1999,moher_1999,moher_1999_item5,Abstract,Abstract,Report the strategy for the data collection process
 moher_1999,moher_1999,moher_1999_item5,Abstract,Abstract,Report the relevant populations in the eligibility criteria of the evidence synthesis
@@ -4414,6 +4416,7 @@ welch_2012,welch_2012,welch_2012_item5,Abstract,Abstract,Report the generalisabi
 wong_2013,wong_2013,wong_2013_item11,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
 wong_2013,wong_2013,wong_2013_item12,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 wong_2013,wong_2013,wong_2013_item12,Results,Study Selection,Report the total number of studies included in the evidence synthesis
+wong_2013,wong_2013,wong_2013_item12,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
 wong_2013,wong_2013,wong_2013_item14,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
 wong_2013,wong_2013,wong_2013_item18,Discussion,Discussion,Report the implications of the evidence synthesis results
 wong_2013,wong_2013,wong_2013_item19,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
