@@ -2013,7 +2013,7 @@ peters_2006,peters_2006,peters_2006_item19,Results,Results of Syntheses (charact
 peters_2006,peters_2006,peters_2006_item19,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 peters_2006,peters_2006,peters_2006_item19,Results,Risk of bias in studies,Report the results of the risk of bias assessment
 peters_2006,peters_2006,peters_2006_item19,Results,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
-peters_2006,peters_2006,peters_2006_item2,Abstract,Abstract,Report the hypothesis addressed by the evidence synthesis
+peters_2006,peters_2006,peters_2006_item2,Abstract,Abstract,Report the abstract in a structured format
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the publication bias assessment results
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the risk of bias assessment results
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report the implications of the evidence synthesis results
@@ -4106,8 +4106,8 @@ peters_2006,peters_2006,peters_2006_item17,Results,Study Selection,Report the to
 peters_2006,peters_2006,peters_2006_item18,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 peters_2006,peters_2006,peters_2006_item19,Results,Study Selection,Report the consistency of study selection process outcomes between reviewers
 peters_2006,peters_2006,peters_2006_item19,Results,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
-peters_2006,peters_2006,peters_2006_item2,Abstract,Abstract,Report the abstract in a structured format
-peters_2006,peters_2006,peters_2006_item2,Abstract,Abstract,Report the questions the authors sought to address in the evidence synthesis
+peters_2006,peters_2006,peters_2006_item21,Abstract,Abstract,Report the hypothesis addressed by the evidence synthesis
+peters_2006,peters_2006,peters_2006_item21,Abstract,Abstract,Report the questions the authors sought to address in the evidence synthesis
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
 peters_2006,peters_2006,peters_2006_item20,Discussion,Discussion,Report an interpretation of the results
