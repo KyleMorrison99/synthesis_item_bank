@@ -1,19 +1,19 @@
 word,class,n_items_opening_with_word,n_items_extracted_as_verb
-number,ambiguous noun/verb (needs object-like context),13,0
-search,ambiguous noun/verb (needs object-like context),10,1
+number,ambiguous noun/verb (needs object-like context),12,0
+search,ambiguous noun/verb (needs object-like context),10,2
 method,ambiguous noun/verb (needs object-like context),7,0
 study,ambiguous noun/verb (needs object-like context),6,0
 type,ambiguous noun/verb (needs object-like context),6,0
 data,ambiguous noun/verb (needs object-like context),4,0
 abstract,ambiguous noun/verb (needs object-like context),3,0
 effect,ambiguous noun/verb (needs object-like context),3,0
-process,ambiguous noun/verb (needs object-like context),3,0
-purpose,ambiguous noun/verb (needs object-like context),3,0
 reference,ambiguous noun/verb (needs object-like context),3,2
-summary,ambiguous noun/verb (needs object-like context),3,0
 table,ambiguous noun/verb (needs object-like context),3,0
 year,ambiguous noun/verb (needs object-like context),3,0
+process,ambiguous noun/verb (needs object-like context),2,0
+purpose,ambiguous noun/verb (needs object-like context),2,0
 research,ambiguous noun/verb (needs object-like context),2,0
+summary,ambiguous noun/verb (needs object-like context),2,0
 time,ambiguous noun/verb (needs object-like context),2,0
 date,ambiguous noun/verb (needs object-like context),1,0
 group,ambiguous noun/verb (needs object-like context),1,0
@@ -59,39 +59,41 @@ support,ambiguous noun/verb (needs object-like context),0,0
 test,ambiguous noun/verb (needs object-like context),0,0
 value,ambiguous noun/verb (needs object-like context),0,0
 weight,ambiguous noun/verb (needs object-like context),0,0
-describe,strong directive verb,440,466
-provide,strong directive verb,190,207
-present,strong directive verb,133,171
-specify,strong directive verb,120,130
-report,strong directive verb,88,122
-state,strong directive verb,85,98
-list,strong directive verb,61,58
-discuss,strong directive verb,55,55
-indicate,strong directive verb,55,59
-identify,strong directive verb,44,53
-give,strong directive verb,32,35
+describe,strong directive verb,440,467
+provide,strong directive verb,190,205
+present,strong directive verb,137,179
+specify,strong directive verb,117,134
+report,strong directive verb,88,119
+state,strong directive verb,84,94
+list,strong directive verb,63,59
+discuss,strong directive verb,56,56
+indicate,strong directive verb,55,61
+identify,strong directive verb,44,56
+give,strong directive verb,33,33
+summarize,strong directive verb,21,21
 include,strong directive verb,20,28
-summarize,strong directive verb,20,20
-cite,strong directive verb,15,17
+cite,strong directive verb,14,15
 summarise,strong directive verb,14,19
-explain,strong directive verb,12,13
-consider,strong directive verb,9,14
+consider,strong directive verb,11,18
+explain,strong directive verb,11,12
 declare,strong directive verb,8,8
 use,strong directive verb,7,5
 inform,strong directive verb,6,6
 justify,strong directive verb,6,6
-detail,strong directive verb,5,5
+see,strong directive verb,6,6
 document,strong directive verb,5,5
-see,strong directive verb,5,5
+define,strong directive verb,4,5
+detail,strong directive verb,4,4
 select,strong directive verb,4,4
 share,strong directive verb,4,4
-define,strong directive verb,3,4
 disclose,strong directive verb,3,3
 acknowledge,strong directive verb,2,2
 break,strong directive verb,2,2
 make,strong directive verb,2,3
-mention,strong directive verb,2,2
+mention,strong directive verb,2,3
+reflect,strong directive verb,2,2
 account,strong directive verb,1,1
+add,strong directive verb,1,1
 allow,strong directive verb,1,1
 articulate,strong directive verb,1,1
 assess,strong directive verb,1,1
@@ -101,15 +103,13 @@ compare,strong directive verb,1,4
 conduct,strong directive verb,1,1
 draw,strong directive verb,1,1
 explore,strong directive verb,1,1
-integrate,strong directive verb,1,1
-name,strong directive verb,1,2
+name,strong directive verb,1,1
 perform,strong directive verb,1,1
 quote,strong directive verb,1,1
-reflect,strong directive verb,1,1
-register,strong directive verb,1,1
+recognise,strong directive verb,1,1
+register,strong directive verb,1,2
 synthesize,strong directive verb,1,1
 tabulate,strong directive verb,1,1
-add,strong directive verb,0,0
 address,strong directive verb,0,0
 append,strong directive verb,0,0
 apply,strong directive verb,0,0
@@ -121,7 +121,7 @@ clarify,strong directive verb,0,0
 comment,strong directive verb,0,0
 contrast,strong directive verb,0,0
 determine,strong directive verb,0,0
-display,strong directive verb,0,1
+display,strong directive verb,0,2
 distinguish,strong directive verb,0,0
 elaborate,strong directive verb,0,0
 ensure,strong directive verb,0,0
@@ -132,6 +132,7 @@ explicate,strong directive verb,0,0
 follow,strong directive verb,0,0
 highlight,strong directive verb,0,0
 illustrate,strong directive verb,0,0
+integrate,strong directive verb,0,0
 interpret,strong directive verb,0,0
 map,strong directive verb,0,0
 narrate,strong directive verb,0,0
@@ -144,6 +145,7 @@ preregister,strong directive verb,0,0
 quantify,strong directive verb,0,0
 rank,strong directive verb,0,0
 rate,strong directive verb,0,0
+recognize,strong directive verb,0,0
 record,strong directive verb,0,0
 refer,strong directive verb,0,0
 relate,strong directive verb,0,0
