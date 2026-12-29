@@ -758,7 +758,6 @@ haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item19,Methodology,Selection Process,Report the number of studies screened by more than one reviewer
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item2,Title,Title,Report the methodology used to conduct the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item2,Title,Title,Report the version number of the evidence synthesis
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant geographical locations in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant timeframe in the eligibility criteria of the evidence synthesis
@@ -767,10 +766,9 @@ haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item23,Methodology,Study Risk of Bias Assessment,Report how the risk of bias assessment was incorporated into the meta-analysis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item24,Methodology,Study Risk of Bias Assessment,Report how agreement between reviewers for the risk of bias assessment outcomes was calculated
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item25,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item27,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item28,Methodology,Synthesis Methods (Qualitative Synthesis Methods),Report the methodology used to identify key knowledge gaps among the included data characteristics
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item29,Methodology,Selection Process,Report how articles authored by the screening team were handled during the selection process
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item27,Methodology,Synthesis Methods (Qualitative Synthesis Methods),Report the methodology used to identify key knowledge gaps among the included data characteristics
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item28,Methodology,Selection Process,Report how articles authored by the screening team were handled during the selection process
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item3,Other Information,Authors and roles,Report the institutional affiliation of each author
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item3,Other Information,Authors and roles,Report the contact details for each author
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item3,Other Information,Authors and roles,Report the full name of each author
@@ -894,7 +892,10 @@ haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Effect Measures,Report the name of the effect size measure used
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item33,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item33,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item33,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item34,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item34,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the rationale for selecting the strategy used to perform the meta-analysis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item35,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item36,Methodology,Synthesis Methods (Qualitative Synthesis Methods),Report the methodology used to identify key knowledge gaps among the included data characteristics
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item37,Methodology,Selection Process,Report how articles authored by the screening team were handled during the selection process
@@ -3547,7 +3548,6 @@ haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item21,Results,Study Selection,Report each of the studies excluded during full-text screening
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item22,Methodology,Certainty Assessment,Report the method used to assess the certainty of the evidence
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item25,Methodology,Data Items,Report each of the data extraction variables extracted
-haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item4,Abstract,Abstract,Report the abstract in a structured format
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item4,Abstract,Abstract,Report the strategy used to perform the meta-analysis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item4,Abstract,Abstract,Report the objectives of the evidence synthesis
@@ -3591,6 +3591,8 @@ haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item5,In
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item6,Introduction,Objectives,Report the role of stakeholders in formulating the objectives of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map,haddaway_2018_systematic.map_item9,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item20,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item20,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item20,Methodology,Eligibility Criteria,Report the relevant languages in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item21,Results,Study Selection,Report each of the studies excluded during full-text screening
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item22,Methodology,Certainty Assessment,Report the method used to assess the certainty of the evidence
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item25,Methodology,Data Items,Report each of the data extraction variables extracted
@@ -3600,6 +3602,8 @@ haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item30,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure between effect size measures accounted for in the meta-analysis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item32,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item4,Abstract,Abstract,Report the abstract in a structured format
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item4,Abstract,Abstract,Report the strategy used to perform the meta-analysis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item4,Abstract,Abstract,Report the objectives of the evidence synthesis
@@ -4727,4 +4731,7 @@ stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Reporting Biases,Repor
 stewart_2015,stewart_2015,stewart_2015_item38,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
-haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item20,Methodology,Eligibility Criteria,Report the relevant geographical locations in the eligibility criteria of the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant languages in the eligibility criteria of the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item29,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
+haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item38,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
