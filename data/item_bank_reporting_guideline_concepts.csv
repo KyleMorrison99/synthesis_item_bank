@@ -60,7 +60,7 @@ akl_2024,akl_2024,akl_2024_item46,Results,Results of Syntheses (results of stati
 akl_2024,akl_2024,akl_2024_item46,Results,Results of Syntheses (results of statistical syntheses),Report the direction of the pooled effect size point estimate
 akl_2024,akl_2024,akl_2024_item46,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 akl_2024,akl_2024,akl_2024_item47,Results,Living Mode Characteristics results,Report the results of any analysis conducted due to the living mode
-akl_2024,akl_2024,akl_2024_item49,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+akl_2024,akl_2024,akl_2024_item49,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 akl_2024,akl_2024,akl_2024_item5,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
 akl_2024,akl_2024,akl_2024_item51,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 akl_2024,akl_2024,akl_2024_item52,Results,Living Mode Characteristics results,Report any changes to the results during the update of the review
@@ -209,7 +209,7 @@ ardern_2021,ardern_2021,ardern_2021_item28,Results,Results of Syntheses (results
 ardern_2021,ardern_2021,ardern_2021_item28,Results,Results of Syntheses (results of statistical syntheses),Report the direction of the pooled effect size point estimate
 ardern_2021,ardern_2021,ardern_2021_item28,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 ardern_2021,ardern_2021,ardern_2021_item3,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
-ardern_2021,ardern_2021,ardern_2021_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+ardern_2021,ardern_2021,ardern_2021_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 ardern_2021,ardern_2021,ardern_2021_item31,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 ardern_2021,ardern_2021,ardern_2021_item32,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 ardern_2021,ardern_2021,ardern_2021_item33,Discussion,Discussion,Report an interpretation of the results
@@ -247,7 +247,7 @@ ardern_2021,ardern_2021,ardern_2021_item9,Methodology,Data Collection Process,Re
 ardern_2021,ardern_2021,ardern_2021_item9,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
 ardern_2021,ardern_2021,ardern_2021_item9,Methodology,Data Collection Process,Report the use of automation tool(s) in the data collection process
 ardern_2021,ardern_2021,ardern_2021_item9,Methodology,Data Collection Process,Report whether the data collection process was conducted independently
-atkinson_2014,atkinson_2014,atkinson_2014_item1,Methodology,Search Strategy,Report the total number of people which conducted the literature search
+atkinson_2014,atkinson_2014,atkinson_2014_item1,Methodology,Search Strategy,Report the total number of people who conducted the literature search
 atkinson_2014,atkinson_2014,atkinson_2014_item10,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 atkinson_2014,atkinson_2014,atkinson_2014_item11,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 atkinson_2014,atkinson_2014,atkinson_2014_item12,Methodology,Eligibility Criteria,Report the relevant settings in the eligibility criteria of the evidence synthesis
@@ -300,7 +300,7 @@ atkinson_2014,atkinson_2014,atkinson_2014_item9,Methodology,Selection Process,Re
 beller_2013,beller_2013,beller_2013_item1,Abstract,Title,Report the methodology used to conduct the evidence synthesis
 beller_2013,beller_2013,beller_2013_item10,Abstract,Abstract,Report the implications of the evidence synthesis results
 beller_2013,beller_2013,beller_2013_item10,Abstract,Abstract,Report an interpretation of the results
-beller_2013,beller_2013,beller_2013_item11,Abstract,Support,Report the sources of support received for conducting the evidence synthesis
+beller_2013,beller_2013,beller_2013_item11,Abstract,Abstract,Report the sources of support received for conducting the evidence synthesis
 beller_2013,beller_2013,beller_2013_item12,Abstract,Abstract,Report the registration number of the protocol
 beller_2013,beller_2013,beller_2013_item12,Abstract,Abstract,Report the name of the registry holding the protocol
 beller_2013,beller_2013,beller_2013_item2,Abstract,Abstract,Report the framework used to formulate the evidence synthesis question
@@ -318,7 +318,7 @@ beller_2013,beller_2013,beller_2013_item9,Abstract,Abstract,Report any limitatio
 bonetti_2022,bonetti_2022,bonetti_2022_item1,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
 bonetti_2022,bonetti_2022,bonetti_2022_item10,Methodology,Effect Measures,Report the name of the effect size measure used
 bonetti_2022,bonetti_2022,bonetti_2022_item10,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
-bonetti_2022,bonetti_2022,bonetti_2022_item11,Methodology,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
+bonetti_2022,bonetti_2022,bonetti_2022_item11,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
 bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
 bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 bonetti_2022,bonetti_2022,bonetti_2022_item12,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
@@ -415,7 +415,7 @@ brooke_2021,brooke_2021,brooke_2021_item22,Methodology,Synthesis Methods (Statis
 brooke_2021,brooke_2021,brooke_2021_item23,Methodology,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
 brooke_2021,brooke_2021,brooke_2021_item24,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 brooke_2021,brooke_2021,brooke_2021_item25,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-brooke_2021,brooke_2021,brooke_2021_item27,Results,Discussion,NA
+brooke_2021,brooke_2021,brooke_2021_item27,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 brooke_2021,brooke_2021,brooke_2021_item28,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 brooke_2021,brooke_2021,brooke_2021_item29,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 brooke_2021,brooke_2021,brooke_2021_item3,Introduction,Rationale,Report the outcomes used in each study included in the evidence synthesis
@@ -471,7 +471,7 @@ eden_2011,eden_2011,eden_2011_item20,Results,Study Selection,Report the results 
 eden_2011,eden_2011,eden_2011_item21,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 eden_2011,eden_2011,eden_2011_item22,Results,Risk of bias in studies,Report the results of the risk of bias assessment
 eden_2011,eden_2011,eden_2011_item23,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
-eden_2011,eden_2011,eden_2011_item25,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+eden_2011,eden_2011,eden_2011_item25,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 eden_2011,eden_2011,eden_2011_item26,Results,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
 eden_2011,eden_2011,eden_2011_item27,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 eden_2011,eden_2011,eden_2011_item28,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
@@ -480,15 +480,15 @@ eden_2011,eden_2011,eden_2011_item29,Discussion,Discussion,Report an interpretat
 eden_2011,eden_2011,eden_2011_item3,Abstract,Abstract,NA
 eden_2011,eden_2011,eden_2011_item30,Discussion,Discussion,Report any remaining gaps in understanding identified following the review
 eden_2011,eden_2011,eden_2011_item31,Discussion,Discussion,Report the implications of the evidence synthesis results for future research
-eden_2011,eden_2011,eden_2011_item32,Abstract,Abstract,Report the sources of support received for conducting the evidence synthesis
+eden_2011,eden_2011,eden_2011_item32,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
 eden_2011,eden_2011,eden_2011_item4,Abstract,Abstract,Report a plain-language statement for the general public
 eden_2011,eden_2011,eden_2011_item5,Introduction,Objectives,Report the objectives of the evidence synthesis
 eden_2011,eden_2011,eden_2011_item5,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
-eden_2011,eden_2011,eden_2011_item6,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+eden_2011,eden_2011,eden_2011_item6,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 eden_2011,eden_2011,eden_2011_item7,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 eden_2011,eden_2011,eden_2011_item8,Methodology,Objectives,Report the questions the authors sought to address in the evidence synthesis
 eden_2011,eden_2011,eden_2011_item9,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
-elsman_2024,elsman_2024,elsman_2024_item1,Abstract,Title,Report the methodology used to conduct the evidence synthesis
+elsman_2024,elsman_2024,elsman_2024_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item10,Abstract,Abstract,Report the total number of studies included in the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item11,Abstract,Abstract,Report the results from the certainty of the evidence assessment
 elsman_2024,elsman_2024,elsman_2024_item12,Abstract,Abstract,Report any limitations in the studies included in the evidence synthesis
@@ -539,7 +539,7 @@ elsman_2024,elsman_2024,elsman_2024_item43,Results,Study Characteristics,Report 
 elsman_2024,elsman_2024,elsman_2024_item43,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item44,Results,Risk of bias in studies,Report the results of the risk of bias assessment
 elsman_2024,elsman_2024,elsman_2024_item45,Results,Results of Individual Studies,Report the effect size point estimates for each study included in the meta-analysis
-elsman_2024,elsman_2024,elsman_2024_item48,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+elsman_2024,elsman_2024,elsman_2024_item48,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 elsman_2024,elsman_2024,elsman_2024_item49,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 elsman_2024,elsman_2024,elsman_2024_item5,Abstract,Abstract,Report the eligibility criteria for the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item50,Discussion,Discussion,Report the implications of the evidence synthesis results
@@ -571,7 +571,7 @@ france_2019,france_2019,france_2019_item3,Introduction,Objectives,Report the obj
 france_2019,france_2019,france_2019_item3,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
 france_2019,france_2019,france_2019_item4,Introduction,Rationale,Report the rationale for selecting the methodology used to conduct the evidence synthesis
 france_2019,france_2019,france_2019_item5,Methodology,Information Sources,Report the purpose of the literature search strategy
-france_2019,france_2019,france_2019_item6,Methodology,Search Strategy,Report the total number of people which conducted the literature search
+france_2019,france_2019,france_2019_item6,Methodology,Search Strategy,Report the total number of people who conducted the literature search
 france_2019,france_2019,france_2019_item7,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
 france_2019,france_2019,france_2019_item7,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
 france_2019,france_2019,france_2019_item8,Results,Study Selection,Report the results of the study selection process
@@ -613,7 +613,7 @@ gates_2022,gates_2022,gates_2022_item30,Results,Results of Syntheses (results of
 gates_2022,gates_2022,gates_2022_item30,Results,Results of Syntheses (results of statistical syntheses),Report the direction of the pooled effect size point estimate
 gates_2022,gates_2022,gates_2022_item30,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 gates_2022,gates_2022,gates_2022_item31,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-gates_2022,gates_2022,gates_2022_item32,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+gates_2022,gates_2022,gates_2022_item32,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 gates_2022,gates_2022,gates_2022_item34,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 gates_2022,gates_2022,gates_2022_item35,Discussion,Discussion,Report an interpretation of the results
 gates_2022,gates_2022,gates_2022_item36,Discussion,Discussion,Report an interpretation of the results
@@ -632,7 +632,9 @@ gates_2022,gates_2022,gates_2022_item40,Other Information,Registration and Proto
 gates_2022,gates_2022,gates_2022_item40,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 gates_2022,gates_2022,gates_2022_item40,Other Information,Registration and Protocol,Report the registration number of the protocol
 gates_2022,gates_2022,gates_2022_item41,Other Information,Registration and Protocol,Report any deviations from the registered protocol
-gates_2022,gates_2022,gates_2022_item43,Other Information,Authors and roles,Report the contact details each corresponding author
+gates_2022,gates_2022,gates_2022_item46,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+gates_2022,gates_2022,gates_2022_item46,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
+gates_2022,gates_2022,gates_2022_item43,Other Information,Authors and roles,Report the contact details for each corresponding author
 gates_2022,gates_2022,gates_2022_item44,Other Information,Authors and roles,Report the contribution of each author to the review
 gates_2022,gates_2022,gates_2022_item45,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
 gates_2022,gates_2022,gates_2022_item45,Other Information,"Availability of data, code and other materials",Report the description associated with each data extraction variable
@@ -717,7 +719,7 @@ guise_2017,guise_2017,guise_2017_item28,Results,Results of Syntheses (results of
 guise_2017,guise_2017,guise_2017_item3,Introduction,Rationale,Report the rationale for conducting the evidence synthesis
 guise_2017,guise_2017,guise_2017_item3,Introduction,Rationale,Report background information on the topic of the evidence synthesis
 guise_2017,guise_2017,guise_2017_item30,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-guise_2017,guise_2017,guise_2017_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+guise_2017,guise_2017,guise_2017_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 guise_2017,guise_2017,guise_2017_item31,Discussion,Discussion,Report an interpretation of the results
 guise_2017,guise_2017,guise_2017_item31,Discussion,Discussion,Report the implications of the evidence synthesis results
 guise_2017,guise_2017,guise_2017_item31,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
@@ -993,17 +995,17 @@ haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_it
 haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_item9,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
 haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_item9,Other Information,Registration and Protocol,Report the registration number of the protocol
 harvranek_2020,harvranek_2020,harvranek_2020_item1,Introduction,Rationale,Report background information on the topic of the evidence synthesis
-harvranek_2020,harvranek_2020,harvranek_2020_item11,Results,Results of Individual Studies,Report the effect size point estimates for each study included in the meta-analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item12,Results,Results of Individual Studies,Report a measure of precision around the effect size point estimate for each study included in the meta-analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item14,Results,Data Items,Report each of the data extraction variables extracted
+harvranek_2020,harvranek_2020,harvranek_2020_item11,Methodology,Effect Measures,Report the name of the effect size measure used
+harvranek_2020,harvranek_2020,harvranek_2020_item12,Methodology,Results of Individual Studies,Report a measure of precision around the effect size point estimate for each study included in the meta-analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item14,Methodology,Data Items,Report each of the data extraction variables extracted
 harvranek_2020,harvranek_2020,harvranek_2020_item17,Methodology,Data Items,Report the type of data extracted from each of the included studies
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Effect Measures,Report the name of the effect size measure used
-harvranek_2020,harvranek_2020,harvranek_2020_item22,Results,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-harvranek_2020,harvranek_2020,harvranek_2020_item23,Other Information,"Availability of data, code and other materials",Report the description associated with each data extraction variable
-harvranek_2020,harvranek_2020,harvranek_2020_item24,Results,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
+harvranek_2020,harvranek_2020,harvranek_2020_item22,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
+harvranek_2020,harvranek_2020,harvranek_2020_item23,Methodology,"Availability of data, code and other materials",Report the description associated with each data extraction variable
+harvranek_2020,harvranek_2020,harvranek_2020_item24,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 harvranek_2020,harvranek_2020,harvranek_2020_item25,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
-harvranek_2020,harvranek_2020,harvranek_2020_item26,Results,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure between effect size measures accounted for in the meta-analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure between effect size measures accounted for in the meta-analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item27,Results,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item28,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 harvranek_2020,harvranek_2020,harvranek_2020_item28,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
@@ -1013,8 +1015,8 @@ harvranek_2020,harvranek_2020,harvranek_2020_item30,Results,Results of Syntheses
 harvranek_2020,harvranek_2020,harvranek_2020_item31,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
 harvranek_2020,harvranek_2020,harvranek_2020_item4,Methodology,Search Strategy,Report the strategy to perform the literature search
 harvranek_2020,harvranek_2020,harvranek_2020_item5,Methodology,Information Sources,Report the scientific literature databases used to conduct the literature search
-harvranek_2020,harvranek_2020,harvranek_2020_item6,Results,Search Strategy,Report the search terms used in each scientific literature database
-harvranek_2020,harvranek_2020,harvranek_2020_item7,Results,Information Sources,Report the dates that the scientific literature database searches were conducted
+harvranek_2020,harvranek_2020,harvranek_2020_item6,Methodology,Search Strategy,Report the search terms used in each scientific literature database
+harvranek_2020,harvranek_2020,harvranek_2020_item7,Methodology,Information Sources,Report the dates that the scientific literature database searches were conducted
 harvranek_2020,harvranek_2020,harvranek_2020_item8,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 harvranek_2020,harvranek_2020,harvranek_2020_item9,Methodology,Data Collection Process,Report the number of reviewers who conducted the data collection process
 hutton_2015,hutton_2015,hutton_2015_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
@@ -1044,7 +1046,7 @@ hutton_2015,hutton_2015,hutton_2015_item25,Results,Results of Syntheses (results
 hutton_2015,hutton_2015,hutton_2015_item25,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 hutton_2015,hutton_2015,hutton_2015_item26,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 hutton_2015,hutton_2015,hutton_2015_item28,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-hutton_2015,hutton_2015,hutton_2015_item28,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+hutton_2015,hutton_2015,hutton_2015_item28,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 hutton_2015,hutton_2015,hutton_2015_item29,Discussion,Discussion,Report an interpretation of the results
 hutton_2015,hutton_2015,hutton_2015_item29,Discussion,Discussion,Report the implications of the evidence synthesis results
 hutton_2015,hutton_2015,hutton_2015_item29,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
@@ -1248,7 +1250,7 @@ mcinnes_2018,mcinnes_2018,mcinnes_2018_item2,Introduction,Rationale,Report backg
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item20,Results,Results of Individual Studies,Report the counts of events and non-events in each study included in the meta-analysis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item21,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item22,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-mcinnes_2018,mcinnes_2018,mcinnes_2018_item22,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+mcinnes_2018,mcinnes_2018,mcinnes_2018_item22,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report an interpretation of the results
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report the implications of the evidence synthesis results
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item23,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
@@ -1342,7 +1344,7 @@ moher_2009,moher_2009,moher_2009_item21,Results,Results of Syntheses (results of
 moher_2009,moher_2009,moher_2009_item21,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 moher_2009,moher_2009,moher_2009_item21,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 moher_2009,moher_2009,moher_2009_item23,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-moher_2009,moher_2009,moher_2009_item23,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+moher_2009,moher_2009,moher_2009_item23,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 moher_2009,moher_2009,moher_2009_item24,Discussion,Discussion,Report an interpretation of the results
 moher_2009,moher_2009,moher_2009_item24,Discussion,Discussion,Report the implications of the evidence synthesis results
 moher_2009,moher_2009,moher_2009_item24,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
@@ -1482,7 +1484,7 @@ murad_2017,murad_2017,murad_2017_item2,Abstract,Abstract,Report any limitations 
 murad_2017,murad_2017,murad_2017_item2,Abstract,Abstract,Report background information on the topic of the evidence synthesis
 murad_2017,murad_2017,murad_2017_item2,Abstract,Abstract,Report the abstract in a structured format
 murad_2017,murad_2017,murad_2017_item20,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-murad_2017,murad_2017,murad_2017_item20,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+murad_2017,murad_2017,murad_2017_item20,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 murad_2017,murad_2017,murad_2017_item21,Discussion,Discussion,Report an interpretation of the results
 murad_2017,murad_2017,murad_2017_item22,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
 murad_2017,murad_2017,murad_2017_item23,Discussion,Discussion,Report the implications of the evidence synthesis results
@@ -1579,7 +1581,7 @@ odea_2020,odea_2020,odea_2020_item73,Results,Results of Syntheses (results of in
 odea_2020,odea_2020,odea_2020_item74,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 odea_2020,odea_2020,odea_2020_item75,Results,Results of Syntheses (results of statistical syntheses),Report the results from the model selection process
 odea_2020,odea_2020,odea_2020_item76,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
-odea_2020,odea_2020,odea_2020_item77,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+odea_2020,odea_2020,odea_2020_item77,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 odea_2020,odea_2020,odea_2020_item78,Discussion,Discussion,Report an interpretation of the results
 odea_2020,odea_2020,odea_2020_item79,Discussion,Discussion,Report an interpretation of the results
 odea_2020,odea_2020,odea_2020_item8,Introduction,Rationale,Report references to previously published evidence syntheses on the topic
@@ -1639,10 +1641,10 @@ page_2021,page_2021_extended,page_2021_extended_item1,Title,Title,Report the met
 page_2021,page_2021_extended,page_2021_extended_item10,Introduction,Rationale,Report references to previous versions of the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item100,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item101,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
-page_2021,page_2021_extended,page_2021_extended_item102,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+page_2021,page_2021_extended,page_2021_extended_item102,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 page_2021,page_2021_extended,page_2021_extended_item103,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 page_2021,page_2021_extended,page_2021_extended_item104,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-page_2021,page_2021_extended,page_2021_extended_item105,Methodology,Synthesis Methods (Sensitivity Analysis),Report whether any of the sensitivity analysis were not pre-specified
+page_2021,page_2021_extended,page_2021_extended_item105,Methodology,Synthesis Methods (Sensitivity Analysis),Report whether any of the sensitivity analyses were not pre-specified
 page_2021,page_2021_extended,page_2021_extended_item106,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 page_2021,page_2021_extended,page_2021_extended_item107,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 page_2021,page_2021_extended,page_2021_extended_item108,Methodology,Study Risk of Bias Assessment,Report the tool(s) used to conduct the risk of bias assessment
@@ -1662,13 +1664,13 @@ page_2021,page_2021_extended,page_2021_extended_item116,Methodology,Certainty As
 page_2021,page_2021_extended,page_2021_extended_item117,Methodology,Certainty Assessment,Report the tool(s) used to conduct the certainty of evidence assessment
 page_2021,page_2021_extended,page_2021_extended_item118,Methodology,Certainty Assessment,Report how disagreements between reviewers in the certainty assessment were resolved
 page_2021,page_2021_extended,page_2021_extended_item118,Methodology,Certainty Assessment,Report the number of reviewers who conducted the certainty assessment
-page_2021,page_2021_extended,page_2021_extended_item118,Methodology,Certainty Assessment,Report whether certainty of evidence was conducted independently
+page_2021,page_2021_extended,page_2021_extended_item118,Methodology,Certainty Assessment,Report whether the certainty of evidence assessment was conducted independently
 page_2021,page_2021_extended,page_2021_extended_item12,Introduction,Rationale,Report a logic model used in each study included in the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item120,Methodology,Certainty Assessment,Report how the internally classified automation tool(s) used in the certainty assessment were validated
 page_2021,page_2021_extended,page_2021_extended_item120,Methodology,Certainty Assessment,Report how the internally classified automation tool(s) used in the certainty assessment were trained
 page_2021,page_2021_extended,page_2021_extended_item120,Methodology,Certainty Assessment,Report the use of automation tool(s) in the certainty of evidence assessment
-page_2021,page_2021_extended,page_2021_extended_item120,Methodology,Certainty Assessment,Report the performance of the automation tool(s) used assess the certainty of evidence
-page_2021,page_2021_extended,page_2021_extended_item121,Methodology,Certainty Assessment,Report method to visualise the results from the certainty of the evidence assessment
+page_2021,page_2021_extended,page_2021_extended_item120,Methodology,Certainty Assessment,Report the performance of the automation tool(s) used to assess the certainty of evidence
+page_2021,page_2021_extended,page_2021_extended_item121,Methodology,Certainty Assessment,Report the method to visualise the results from the certainty of the evidence assessment
 page_2021,page_2021_extended,page_2021_extended_item122,Results,Study Selection,Report the results of the study selection process
 page_2021,page_2021_extended,page_2021_extended_item122,Results,Study Selection,Report the total number of records identified across all sources in the literature search strategy
 page_2021,page_2021_extended,page_2021_extended_item123,Results,Study Selection,Report the results of the study selection process
@@ -1716,9 +1718,9 @@ page_2021,page_2021_extended,page_2021_extended_item154,Results,Results of Synth
 page_2021,page_2021_extended,page_2021_extended_item154,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item155,Results,Results of Syntheses (results of investigations of heterogeneity),Report a visualisation of the heterogeneity assessment results
 page_2021,page_2021_extended,page_2021_extended_item155,Results,Results of Syntheses (results of investigations of heterogeneity),Report the statistical significance of the results of any analyses used to explore sources of heterogeneity
-page_2021,page_2021_extended,page_2021_extended_item157,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
-page_2021,page_2021_extended,page_2021_extended_item158,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
-page_2021,page_2021_extended,page_2021_extended_item159,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+page_2021,page_2021_extended,page_2021_extended_item157,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+page_2021,page_2021_extended,page_2021_extended_item158,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+page_2021,page_2021_extended,page_2021_extended_item159,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 page_2021,page_2021_extended,page_2021_extended_item16,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item160,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 page_2021,page_2021_extended,page_2021_extended_item161,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
@@ -1829,8 +1831,8 @@ page_2021,page_2021_extended,page_2021_extended_item46,Methodology,Study Selecti
 page_2021,page_2021_extended,page_2021_extended_item46,Methodology,Selection Process,Report the version of automation tool(s) used in the literature selection process
 page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report the use of any internally classified automation tool(s) in the literature selection process
 page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report the version of the internally classified automation tool(s) used in the literature selection process
-page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report how the internally classified automation tool(s) used in the literature selection process was trained
-page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report how the internally classified automation tool(s) used in the literature selection process was validated
+page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report how the internally classified automation tool(s) used in the literature selection process were trained
+page_2021,page_2021_extended,page_2021_extended_item47,Methodology,Selection Process,Report how the internally classified automation tool(s) used in the literature selection process were validated
 page_2021,page_2021_extended,page_2021_extended_item48,Methodology,Selection Process,Report the use of automation tool(s) in the literature selection process
 page_2021,page_2021_extended,page_2021_extended_item49,Methodology,Selection Process,Report how crowdsourcing was incorporated into the literature selection process
 page_2021,page_2021_extended,page_2021_extended_item49,Methodology,Selection Process,Report the use of crowdsourcing in the literature selection process
@@ -1909,7 +1911,7 @@ page_2021,page_2021_extended,page_2021_extended_item93,Methodology,Synthesis Met
 page_2021,page_2021_extended,page_2021_extended_item94,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item94,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report which estimator was used to calculate the between-study variance
 page_2021,page_2021_extended,page_2021_extended_item96,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
-page_2021,page_2021_extended,page_2021_extended_item97,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the planned analysis could not be performed
+page_2021,page_2021_extended,page_2021_extended_item97,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the planned analyses could not be performed
 page_2021,page_2021_extended,page_2021_extended_item98,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item99,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 page_2021,page_2021,page_2021_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
@@ -1948,7 +1950,7 @@ page_2021,page_2021,page_2021_item28,Results,Results of Syntheses (results of st
 page_2021,page_2021,page_2021_item28,Results,Results of Syntheses (results of statistical syntheses),Report the direction of the pooled effect size point estimate
 page_2021,page_2021,page_2021_item28,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 page_2021,page_2021,page_2021_item3,Introduction,Rationale,Report background information on the topic of the evidence synthesis
-page_2021,page_2021,page_2021_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+page_2021,page_2021,page_2021_item30,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 page_2021,page_2021,page_2021_item31,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 page_2021,page_2021,page_2021_item32,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 page_2021,page_2021,page_2021_item33,Discussion,Discussion,Report an interpretation of the results
@@ -2025,7 +2027,7 @@ peters_2022,peters_2022,peters_2022_item3,Other Information,Registration and Pro
 peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the institutional affiliation of each author
 peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the full name of each author
 peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the contact details for each author
-peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the contact details each corresponding author
+peters_2022,peters_2022,peters_2022_item4,Other Information,Authors and roles,Report the contact details for each corresponding author
 peters_2022,peters_2022,peters_2022_item5,Other Information,Authors and roles,Report the contribution of each author to the review
 peters_2022,peters_2022,peters_2022_item5,Other Information,Authors and roles,Report the guarantor of the evidence synthesis
 peters_2022,peters_2022,peters_2022_item6,Other Information,Registration and Protocol,Report any deviations from the registered protocol
@@ -2155,7 +2157,7 @@ sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item2,Abstract,Abstract,Repor
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item2,Abstract,Abstract,Report an interpretation of the results
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item2,Abstract,Abstract,Report the summary effect size point estimates
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item21,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item22,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item22,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item23,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item24,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item25,Discussion,Discussion,Report an interpretation of the results
@@ -2175,9 +2177,9 @@ sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item6,Methodology,Search Stra
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item6,Methodology,Search Strategy,Report the search terms used in each scientific literature database
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item7,Methodology,Data Items,Report each of the data extraction variables extracted
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item9,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Title,Title,Report the outcomes used in each study included in the evidence synthesis
-snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Title,Title,Report the populations used in each study included in the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the methodology used to conduct the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the outcomes used in each study included in the evidence synthesis
+snell_2023,snell_2023_abstract,snell_2023_abstract_item1,Abstract,Abstract,Report the populations used in each study included in the evidence synthesis
 snell_2023,snell_2023_abstract,snell_2023_abstract_item11,Abstract,Abstract,Report the sources of support received for conducting the evidence synthesis
 snell_2023,snell_2023_abstract,snell_2023_abstract_item12,Abstract,Abstract,Report the name of the registry holding the protocol
 snell_2023,snell_2023_abstract,snell_2023_abstract_item12,Abstract,Abstract,Report the registration number of the protocol
@@ -2218,7 +2220,7 @@ snell_2023,snell_2023,snell_2023_item22,Results,Results of Syntheses (results of
 snell_2023,snell_2023,snell_2023_item22,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 snell_2023,snell_2023,snell_2023_item22,Results,Results of Syntheses (results of statistical syntheses),Report a visualisation of the pooled effect size point estimate
 snell_2023,snell_2023,snell_2023_item22,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
-snell_2023,snell_2023,snell_2023_item24,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+snell_2023,snell_2023,snell_2023_item24,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 snell_2023,snell_2023,snell_2023_item25,Results,Certainty of evidence,Report the results from the certainty of the evidence assessment
 snell_2023,snell_2023,snell_2023_item27,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
 snell_2023,snell_2023,snell_2023_item27,Discussion,Discussion,Report any strengths in the conducted evidence synthesis
@@ -2255,10 +2257,10 @@ snell_2023,snell_2023,snell_2023_item9,Methodology,Data Collection Process,Repor
 snell_2023,snell_2023,snell_2023_item9,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
 snell_2023,snell_2023,snell_2023_item9,Methodology,Data Collection Process,Report the use of automation tool(s) in the data collection process
 snell_2023,snell_2023,snell_2023_item9,Methodology,Data Collection Process,Report whether the data collection process was conducted independently
-stanley_2013,stanley_2013,stanley_2013_item1,Introduction,Rationale,Report the hypothesis addressed by the evidence synthesis
+stanley_2013,stanley_2013,stanley_2013_item1,Introduction,Objectives,Report the hypothesis addressed by the evidence synthesis
 stanley_2013,stanley_2013,stanley_2013_item10,Methodology,Data Items,Report each of the data extraction variables extracted
 stanley_2013,stanley_2013,stanley_2013_item11,Methodology,Effect Measures,Report the name of the effect size measure used
-stanley_2013,stanley_2013,stanley_2013_item12,Results,Results of Individual Studies,Report a measure of precision around the effect size point estimate for each study included in the meta-analysis
+stanley_2013,stanley_2013,stanley_2013_item12,Methodology,Results of Individual Studies,Report a measure of precision around the effect size point estimate for each study included in the meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item2,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
 stanley_2013,stanley_2013,stanley_2013_item2,Methodology,Effect Measures,Report the name of the effect size measure used
 stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Results of Syntheses (results of statistical syntheses),Report a visualisation of the pooled effect size point estimate
@@ -2274,7 +2276,7 @@ stanley_2013,stanley_2013,stanley_2013_item5,Methodology,Information Sources,Rep
 stanley_2013,stanley_2013,stanley_2013_item6,Methodology,Search Strategy,Report the search terms used in each scientific literature database
 stanley_2013,stanley_2013,stanley_2013_item7,Methodology,Information Sources,Report the dates that the scientific literature database searches were conducted
 stanley_2013,stanley_2013,stanley_2013_item8,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
-stanley_2013,stanley_2013,stanley_2013_item9,Methodology,Search Strategy,Report the total number of people which conducted the literature search
+stanley_2013,stanley_2013,stanley_2013_item9,Methodology,Search Strategy,Report the total number of people who conducted the literature search
 stevens_2025,stevens_2025,stevens_2025_item1,Methodology,Registration and Protocol,Report the planned timeline for the evidence synthesis as specified in the protocol
 stevens_2025,stevens_2025,stevens_2025_item2,Introduction,Rationale,Report the rationale for selecting the methodology used to conduct the evidence synthesis
 stevens_2025,stevens_2025,stevens_2025_item3,Introduction,Objectives,Report the role of stakeholders in formulating the objectives of the evidence synthesis
@@ -2283,9 +2285,9 @@ stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles
 stevens_2025,stevens_2025,stevens_2025_item5,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
 stevens_2025,stevens_2025,stevens_2025_item6,Other Information,Support,Report whether the evidence synthesis report was peer reviewed and by whom
 stewart_2015,stewart_2015,stewart_2015_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
-stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report the name of the registry holding the protocol
-stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
-stewart_2015,stewart_2015,stewart_2015_item10,Methodology,Registration and Protocol,Report the registration number of the protocol
+stewart_2015,stewart_2015,stewart_2015_item10,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
+stewart_2015,stewart_2015,stewart_2015_item10,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+stewart_2015,stewart_2015,stewart_2015_item10,Other Information,Registration and Protocol,Report the registration number of the protocol
 stewart_2015,stewart_2015,stewart_2015_item11,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item11,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item11,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
@@ -2345,7 +2347,7 @@ stewart_2015,stewart_2015,stewart_2015_item4,Abstract,Abstract,Report the eligib
 stewart_2015,stewart_2015,stewart_2015_item4,Abstract,Abstract,Report the method used to assess the risk of bias
 stewart_2015,stewart_2015,stewart_2015_item40,Results,Results of Syntheses (results of statistical syntheses),Report the direction of the pooled effect size point estimate
 stewart_2015,stewart_2015,stewart_2015_item40,Results,Results of Syntheses (results of statistical syntheses),Report the magnitude of the pooled effect size point estimate
-stewart_2015,stewart_2015,stewart_2015_item42,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+stewart_2015,stewart_2015,stewart_2015_item42,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 stewart_2015,stewart_2015,stewart_2015_item44,Discussion,Discussion,Report any limitations in the conducted evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item44,Discussion,Discussion,Report any strengths in the conducted evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item45,Discussion,Discussion,Report an interpretation of the results
@@ -2510,7 +2512,7 @@ wang_2019,wang_2019,wang_2019_item26,Results,Results of Syntheses (results of st
 wang_2019,wang_2019,wang_2019_item26,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 wang_2019,wang_2019,wang_2019_item26,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 wang_2019,wang_2019,wang_2019_item28,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-wang_2019,wang_2019,wang_2019_item28,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+wang_2019,wang_2019,wang_2019_item28,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 wang_2019,wang_2019,wang_2019_item29,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 wang_2019,wang_2019,wang_2019_item29,Discussion,Discussion,Report an interpretation of the results
 wang_2019,wang_2019,wang_2019_item29,Discussion,Discussion,Report the implications of the evidence synthesis results for practice
@@ -2526,9 +2528,9 @@ wang_2019,wang_2019,wang_2019_item32,Other Information,Support,Report the source
 wang_2019,wang_2019,wang_2019_item4,Introduction,Objectives,Report the framework used to formulate the evidence synthesis question
 wang_2019,wang_2019,wang_2019_item4,Introduction,Objectives,Report the objectives of the evidence synthesis
 wang_2019,wang_2019,wang_2019_item4,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
-wang_2019,wang_2019,wang_2019_item5,Methodology,Registration and Protocol,Report the name of the registry holding the protocol
-wang_2019,wang_2019,wang_2019_item5,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
-wang_2019,wang_2019,wang_2019_item5,Methodology,Registration and Protocol,Report the registration number of the protocol
+wang_2019,wang_2019,wang_2019_item5,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
+wang_2019,wang_2019,wang_2019_item5,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+wang_2019,wang_2019,wang_2019_item5,Other Information,Registration and Protocol,Report the registration number of the protocol
 wang_2019,wang_2019,wang_2019_item6,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 wang_2019,wang_2019,wang_2019_item6,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 wang_2019,wang_2019,wang_2019_item6,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
@@ -2541,9 +2543,9 @@ welch_2012,welch_2012,welch_2012_item10,Introduction,Objectives,Report the quest
 welch_2012,welch_2012,welch_2012_item11,Introduction,Objectives,Report the framework used to formulate the evidence synthesis question
 welch_2012,welch_2012,welch_2012_item11,Introduction,Objectives,Report the questions the authors sought to address in the evidence synthesis
 welch_2012,welch_2012,welch_2012_item12,Introduction,Rationale,Report how disadvantage was defined in the rationale for the evidence synthesis
-welch_2012,welch_2012,welch_2012_item13,Methodology,Registration and Protocol,Report the name of the registry holding the protocol
-welch_2012,welch_2012,welch_2012_item13,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
-welch_2012,welch_2012,welch_2012_item13,Methodology,Registration and Protocol,Report the registration number of the protocol
+welch_2012,welch_2012,welch_2012_item13,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
+welch_2012,welch_2012,welch_2012_item13,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+welch_2012,welch_2012,welch_2012_item13,Other Information,Registration and Protocol,Report the registration number of the protocol
 welch_2012,welch_2012,welch_2012_item14,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 welch_2012,welch_2012,welch_2012_item14,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 welch_2012,welch_2012,welch_2012_item14,Methodology,Eligibility Criteria,Report the relevant study designs in the eligibility criteria of the evidence synthesis
@@ -2595,7 +2597,7 @@ welch_2012,welch_2012,welch_2012_item37,Results,Results of Syntheses (results of
 welch_2012,welch_2012,welch_2012_item37,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 welch_2012,welch_2012,welch_2012_item38,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
 welch_2012,welch_2012,welch_2012_item40,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-welch_2012,welch_2012,welch_2012_item40,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+welch_2012,welch_2012,welch_2012_item40,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 welch_2012,welch_2012,welch_2012_item41,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 welch_2012,welch_2012,welch_2012_item42,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 welch_2012,welch_2012,welch_2012_item42,Discussion,Discussion,Report an interpretation of the results
@@ -2719,9 +2721,9 @@ wong_2016,wong_2016,wong_2016_item8,Introduction,Ethics,Report any ethics approv
 wong_2016,wong_2016,wong_2016_item9,Methodology,Rationale,Report the rationale for selecting the methodology used to conduct the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item1,Title,Title,Report the methodology used to conduct the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item10,Introduction,Objectives,Report the populations used in each study included in the evidence synthesis
-zhang_2020,zhang_2020,zhang_2020_item11,Methodology,Registration and Protocol,Report the name of the registry holding the protocol
-zhang_2020,zhang_2020,zhang_2020_item11,Methodology,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
-zhang_2020,zhang_2020,zhang_2020_item11,Methodology,Registration and Protocol,Report the registration number of the protocol
+zhang_2020,zhang_2020,zhang_2020_item11,Other Information,Registration and Protocol,Report the name of the registry holding the protocol
+zhang_2020,zhang_2020,zhang_2020_item11,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
+zhang_2020,zhang_2020,zhang_2020_item11,Other Information,Registration and Protocol,Report the registration number of the protocol
 zhang_2020,zhang_2020,zhang_2020_item12,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item12,Methodology,Eligibility Criteria,Report the rationale for the eligibility criteria in the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item12,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
@@ -2778,7 +2780,7 @@ zhang_2020,zhang_2020,zhang_2020_item41,Results,Results of Syntheses (results of
 zhang_2020,zhang_2020,zhang_2020_item41,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 zhang_2020,zhang_2020,zhang_2020_item41,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 zhang_2020,zhang_2020,zhang_2020_item44,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-zhang_2020,zhang_2020,zhang_2020_item44,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+zhang_2020,zhang_2020,zhang_2020_item44,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 zhang_2020,zhang_2020,zhang_2020_item45,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 zhang_2020,zhang_2020,zhang_2020_item46,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item46,Discussion,Discussion,Report an interpretation of the results
@@ -2840,7 +2842,7 @@ zhang_2020a,zhang_2020a,zhang_2020a_item34,Results,Results of Syntheses (results
 zhang_2020a,zhang_2020a,zhang_2020a_item34,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 zhang_2020a,zhang_2020a,zhang_2020a_item34,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 zhang_2020a,zhang_2020a,zhang_2020a_item36,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-zhang_2020a,zhang_2020a,zhang_2020a_item36,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+zhang_2020a,zhang_2020a,zhang_2020a_item36,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 zhang_2020a,zhang_2020a,zhang_2020a_item37,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 zhang_2020a,zhang_2020a,zhang_2020a_item38,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 zhang_2020a,zhang_2020a,zhang_2020a_item38,Discussion,Discussion,Report an interpretation of the results
@@ -2935,9 +2937,9 @@ zhao_2022,zhao_2022,zhao_2022_item40,Methodology,Synthesis Methods (Statistical 
 zhao_2022,zhao_2022,zhao_2022_item41,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 zhao_2022,zhao_2022,zhao_2022_item42,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 zhao_2022,zhao_2022,zhao_2022_item42,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-zhao_2022,zhao_2022,zhao_2022_item43,Methodology,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
-zhao_2022,zhao_2022,zhao_2022_item43,Methodology,Study Selection,Report the total number of studies included in the evidence synthesis
-zhao_2022,zhao_2022,zhao_2022_item43,Methodology,Study Selection,Report the results of the study selection process
+zhao_2022,zhao_2022,zhao_2022_item43,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
+zhao_2022,zhao_2022,zhao_2022_item43,Results,Study Selection,Report the total number of studies included in the evidence synthesis
+zhao_2022,zhao_2022,zhao_2022_item43,Results,Study Selection,Report the results of the study selection process
 zhao_2022,zhao_2022,zhao_2022_item44,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item47,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item48,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
@@ -2953,7 +2955,7 @@ zhao_2022,zhao_2022,zhao_2022_item54,Results,Results of Individual Studies,Repor
 zhao_2022,zhao_2022,zhao_2022_item55,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
 zhao_2022,zhao_2022,zhao_2022_item55,Results,Results of Syntheses (results of statistical syntheses),Report a measure of statistical heterogeneity associated with the pooled effect size estimate
 zhao_2022,zhao_2022,zhao_2022_item55,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
-zhao_2022,zhao_2022,zhao_2022_item57,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+zhao_2022,zhao_2022,zhao_2022_item57,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 zhao_2022,zhao_2022,zhao_2022_item58,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item58,Discussion,Discussion,Report an interpretation of the results
 zhao_2022,zhao_2022,zhao_2022_item58,Discussion,Discussion,Report the implications of the evidence synthesis results
@@ -3055,7 +3057,7 @@ zorzela_2016,zorzela_2016,zorzela_2016_item26,Methodology,Reporting Bias Assessm
 zorzela_2016,zorzela_2016,zorzela_2016_item27,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 zorzela_2016,zorzela_2016,zorzela_2016_item28,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 zorzela_2016,zorzela_2016,zorzela_2016_item28,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-zorzela_2016,zorzela_2016,zorzela_2016_item28,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+zorzela_2016,zorzela_2016,zorzela_2016_item28,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 zorzela_2016,zorzela_2016,zorzela_2016_item29,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 zorzela_2016,zorzela_2016,zorzela_2016_item29,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 zorzela_2016,zorzela_2016,zorzela_2016_item30,Results,Study Selection,Report the results of the study selection process
@@ -3080,10 +3082,10 @@ zorzela_2016,zorzela_2016,zorzela_2016_item39,Results,Results of Syntheses (resu
 zorzela_2016,zorzela_2016,zorzela_2016_item39,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
 zorzela_2016,zorzela_2016,zorzela_2016_item40,Results,Results of Syntheses (results of statistical syntheses),Report any assessment of causality between the interventions and the harms observed in the included studies
 zorzela_2016,zorzela_2016,zorzela_2016_item41,Results,Data Collection Process,Report the source of the data extracted
-zorzela_2016,zorzela_2016,zorzela_2016_item41,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+zorzela_2016,zorzela_2016,zorzela_2016_item41,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 zorzela_2016,zorzela_2016,zorzela_2016_item42,Results,Reporting Biases,Report the results of the assessment of risk of bias due to missing results
 zorzela_2016,zorzela_2016,zorzela_2016_item43,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-zorzela_2016,zorzela_2016,zorzela_2016_item43,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+zorzela_2016,zorzela_2016,zorzela_2016_item43,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 zorzela_2016,zorzela_2016,zorzela_2016_item44,Discussion,Discussion,Report an interpretation of the results
 zorzela_2016,zorzela_2016,zorzela_2016_item44,Discussion,Discussion,Report the implications of the evidence synthesis results
 zorzela_2016,zorzela_2016,zorzela_2016_item44,Discussion,Discussion,Report the implications of the evidence synthesis results for policy
@@ -3181,7 +3183,7 @@ galvao_2015,galvao_2015,galvao_2015_item1,Title,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item2,Abstract,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item3,Introduction,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item4,Introduction,NA,NA
-galvao_2015,galvao_2015,galvao_2015_item5,Methodology,NA,NA
+galvao_2015,galvao_2015,galvao_2015_item5,Other Information,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item6,Methodology,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item7,Methodology,NA,NA
 galvao_2015,galvao_2015,galvao_2015_item8,Methodology,NA,NA
@@ -3236,16 +3238,16 @@ yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item29,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item30,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item31,Results,NA,NA
 yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item32,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item33,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item34,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item35,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item36,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item37,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item38,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item39,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item40,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item41,Results,NA,NA
-yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item42,Results,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item33,Discussion,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item34,Discussion,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item35,Discussion,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item36,Discussion,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item37,Other Information,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item38,Other Information,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item39,Other Information,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item40,Other Information,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item41,Other Information,NA,NA
+yepes.nunez_2021,yepes.nunez_2021,yepes.nunez_2021_item42,Other Information,NA,NA
 yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item1,Abstract,NA,NA
 yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item2,Abstract,NA,NA
 yepes.nunez_2021,yepes.nunez_2021_abstracts,yepes.nunez_2021_abstracts_item3,Abstract,NA,NA
@@ -3406,7 +3408,7 @@ brooke_2021,brooke_2021,brooke_2021_item21,Methodology,Study Risk of Bias Assess
 brooke_2021,brooke_2021,brooke_2021_item21,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 brooke_2021,brooke_2021,brooke_2021_item22,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 brooke_2021,brooke_2021,brooke_2021_item24,Results,Study Characteristics,Report a table of the characteristics of each of the studies included in the evidence synthesis
-brooke_2021,brooke_2021,brooke_2021_item25,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+brooke_2021,brooke_2021,brooke_2021_item25,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 brooke_2021,brooke_2021,brooke_2021_item26,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
 brooke_2021,brooke_2021,brooke_2021_item5,Introduction,Rationale,Report the study design of each study included in the evidence synthesis
 brooke_2021,brooke_2021,brooke_2021_item8,Methodology,Search Strategy,Report the strategy to perform the literature search
@@ -3425,16 +3427,16 @@ eden_2011,eden_2011,eden_2011_item10,Methodology,Search Strategy,Report the stra
 eden_2011,eden_2011,eden_2011_item15,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
 eden_2011,eden_2011,eden_2011_item17,Methodology,Synthesis Methods (Qualitative Synthesis Methods),Report the rationale for not conducting a meta-analysis
 eden_2011,eden_2011,eden_2011_item18,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the qualitative synthesis
-eden_2011,eden_2011,eden_2011_item19,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+eden_2011,eden_2011,eden_2011_item19,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 eden_2011,eden_2011,eden_2011_item21,Results,Study Selection,Report each of the studies excluded during full-text screening
 eden_2011,eden_2011,eden_2011_item24,Results,Results of Syntheses (results of statistical syntheses),Report the complete results from the meta-analysis
 eden_2011,eden_2011,eden_2011_item24,Results,Synthesis Methods (Statistical Synthesis Methods),Report the rationale for selecting the strategy used to perform the meta-analysis
-eden_2011,eden_2011,eden_2011_item25,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
-eden_2011,eden_2011,eden_2011_item32,Abstract,Abstract,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
+eden_2011,eden_2011,eden_2011_item25,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
+eden_2011,eden_2011,eden_2011_item32,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
 eden_2011,eden_2011,eden_2011_item8,Methodology,Objectives,Report the framework used to formulate the evidence synthesis question
 eden_2011,eden_2011,eden_2011_item9,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
-elsman_2024,elsman_2024,elsman_2024_item1,Abstract,Title,Report the outcomes used in each study included in the evidence synthesis
-elsman_2024,elsman_2024,elsman_2024_item1,Abstract,Title,Report the populations used in each study included in the evidence synthesis
+elsman_2024,elsman_2024,elsman_2024_item1,Title,Title,Report the outcomes used in each study included in the evidence synthesis
+elsman_2024,elsman_2024,elsman_2024_item1,Title,Title,Report the populations used in each study included in the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item11,Abstract,Abstract,Report the results of the overall statistical syntheses
 elsman_2024,elsman_2024,elsman_2024_item16,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 elsman_2024,elsman_2024,elsman_2024_item22,Introduction,Objectives,Report the objectives of the evidence synthesis
@@ -3521,7 +3523,7 @@ guise_2017,guise_2017,guise_2017_item2,Abstract,Abstract,Report an interpretatio
 guise_2017,guise_2017,guise_2017_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 guise_2017,guise_2017,guise_2017_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 guise_2017,guise_2017,guise_2017_item22,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
-guise_2017,guise_2017,guise_2017_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+guise_2017,guise_2017,guise_2017_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 guise_2017,guise_2017,guise_2017_item24,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 guise_2017,guise_2017,guise_2017_item25,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 guise_2017,guise_2017,guise_2017_item25,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -3648,26 +3650,26 @@ haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_it
 haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_item6,Introduction,Objectives,Report the role of stakeholders in formulating the objectives of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.review,haddaway_2018_systematic.review_item9,Other Information,Registration and Protocol,Report whether there is a publicly available protocol for the evidence synthesis
 harvranek_2020,harvranek_2020,harvranek_2020_item1,Introduction,Objectives,Report the hypothesis addressed by the evidence synthesis
-harvranek_2020,harvranek_2020,harvranek_2020_item10,Other Information,Data Items,Report each of the data extraction variables extracted
-harvranek_2020,harvranek_2020,harvranek_2020_item12,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item13,Results,Data Items,Report each data extraction variable used for moderator analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item14,Results,Data Items,Report each data extraction variable used for moderator analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item10,Methodology,Data Items,Report each of the data extraction variables extracted
+harvranek_2020,harvranek_2020,harvranek_2020_item12,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item13,Methodology,Data Items,Report each data extraction variable used for moderator analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item14,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item15,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item16,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item17,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item18,Methodology,Data Items,Report each data extraction variable used for moderator analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item19,Results,Data Items,Report each data extraction variable used for moderator analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item19,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Effect Measures,Report the formula used to calculate the sampling variance of the effect size measure
 harvranek_2020,harvranek_2020,harvranek_2020_item2,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item20,Results,Data Items,Report each data extraction variable used for moderator analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item21,Results,Data Collection Process,Report the source of the data extracted
-harvranek_2020,harvranek_2020,harvranek_2020_item22,Results,Synthesis Methods (Sensitivity Analysis),Report the method used to identify outlying or influential studies
-harvranek_2020,harvranek_2020,harvranek_2020_item23,Other Information,Data Items,Report the description for each of the data extraction variables
-harvranek_2020,harvranek_2020,harvranek_2020_item23,Other Information,Results of Syntheses (characteristics of contributing studies),Report the data characteristics of studies included in the meta-analysis
-harvranek_2020,harvranek_2020,harvranek_2020_item24,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
-harvranek_2020,harvranek_2020,harvranek_2020_item24,Results,Synthesis Methods (Statistical Synthesis Methods),Report the process used to select among candidate models
-harvranek_2020,harvranek_2020,harvranek_2020_item26,Results,Synthesis Methods (Statistical Synthesis Methods),Report the method used to account for heteroscedasticity in effect size measures
-harvranek_2020,harvranek_2020,harvranek_2020_item26,Results,Synthesis Methods (Statistical Synthesis Methods),Report the weighting scheme used to assign weight to each effect size estimate
+harvranek_2020,harvranek_2020,harvranek_2020_item20,Methodology,Data Items,Report each data extraction variable used for moderator analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item21,Methodology,Data Collection Process,Report the source of the data extracted
+harvranek_2020,harvranek_2020,harvranek_2020_item22,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used to identify outlying or influential studies
+harvranek_2020,harvranek_2020,harvranek_2020_item23,Methodology,Data Items,Report the description for each of the data extraction variables
+harvranek_2020,harvranek_2020,harvranek_2020_item23,Methodology,Results of Syntheses (characteristics of contributing studies),Report the data characteristics of studies included in the meta-analysis
+harvranek_2020,harvranek_2020,harvranek_2020_item24,Methodology,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
+harvranek_2020,harvranek_2020,harvranek_2020_item24,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the process used to select among candidate models
+harvranek_2020,harvranek_2020,harvranek_2020_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the method used to account for heteroscedasticity in effect size measures
+harvranek_2020,harvranek_2020,harvranek_2020_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the weighting scheme used to assign weight to each effect size estimate
 harvranek_2020,harvranek_2020,harvranek_2020_item28,Results,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 harvranek_2020,harvranek_2020,harvranek_2020_item29,Discussion,Discussion,Report an interpretation of the results
 harvranek_2020,harvranek_2020,harvranek_2020_item3,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
@@ -3676,7 +3678,7 @@ harvranek_2020,harvranek_2020,harvranek_2020_item31,Other Information,"Availabil
 harvranek_2020,harvranek_2020,harvranek_2020_item5,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
 harvranek_2020,harvranek_2020,harvranek_2020_item8,Methodology,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
 harvranek_2020,harvranek_2020,harvranek_2020_item9,Methodology,Data Collection Process,Report the agreement rate between the reviewers who conducted the data collection process
-harvranek_2020,harvranek_2020,harvranek_2020_item9,Methodology,Search Strategy,Report the total number of people which conducted the literature search
+harvranek_2020,harvranek_2020,harvranek_2020_item9,Methodology,Search Strategy,Report the total number of people who conducted the literature search
 harvranek_2020,harvranek_2020,harvranek_2020_item9,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
 hutton_2015,hutton_2015,hutton_2015_item10,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
 hutton_2015,hutton_2015,hutton_2015_item11,Methodology,Data Items,Report the description for each of the data extraction variables
@@ -3687,7 +3689,7 @@ hutton_2015,hutton_2015,hutton_2015_item15,Methodology,Synthesis Methods (Statis
 hutton_2015,hutton_2015,hutton_2015_item15,Methodology,Synthesis Methods (Bayesian Statistical Synthesis Methods),Report the prior distribution(s) specified for a Bayesian meta-analysis
 hutton_2015,hutton_2015,hutton_2015_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the measures of model performance
 hutton_2015,hutton_2015,hutton_2015_item17,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
-hutton_2015,hutton_2015,hutton_2015_item18,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+hutton_2015,hutton_2015,hutton_2015_item18,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 hutton_2015,hutton_2015,hutton_2015_item18,Methodology,Synthesis Methods (Bayesian Statistical Synthesis Methods),Report the prior distribution(s) specified for a Bayesian meta-analysis
 hutton_2015,hutton_2015,hutton_2015_item19,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 hutton_2015,hutton_2015,hutton_2015_item2,Abstract,Abstract,Report the abstract in a structured format
@@ -3742,7 +3744,7 @@ levitt_2018,levitt_2018,levitt_2018_item20,Methodology,Search Strategy,Report an
 levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Search Strategy,Report the strategy used to develop the scientific literature database search string
 levitt_2018,levitt_2018,levitt_2018_item21,Methodology,Data Collection Process,Report the strategy used to collect data from the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item22,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
-levitt_2018,levitt_2018,levitt_2018_item23,Other Information,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
+levitt_2018,levitt_2018,levitt_2018_item23,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item24,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item25,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 levitt_2018,levitt_2018,levitt_2018_item26,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
@@ -3772,7 +3774,7 @@ levitt_2018,levitt_2018,levitt_2018_item9,Introduction,Rationale,Report backgrou
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item4,Introduction,Rationale,Report background information on the topic of the evidence synthesis
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item4,Introduction,Rationale,Report the interventions used in each study included in the evidence synthesis
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item5,Introduction,Objectives,Report the objectives of the evidence synthesis
-mcgrath_2017,mcgrath_2017,mcgrath_2017_item8,Introduction,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
+mcgrath_2017,mcgrath_2017,mcgrath_2017_item8,Methodology,Eligibility Criteria,Report the relevant outcomes in the eligibility criteria of the evidence synthesis
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item11,Methodology,Search Strategy,Report any limitations applied to the search strategy
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item12,Methodology,Information Sources,Report the studies which were used to conduct the citation search
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item14,Methodology,Information Sources,Report the strategy to retrieve grey literature
@@ -3782,7 +3784,7 @@ mcgrath_2017,mcgrath_2017,mcgrath_2017_item33,Methodology,Study Risk of Bias Ass
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item36,Methodology,Study Risk of Bias Assessment,Report the method used to assess the risk of bias
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item43,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
-mcgrath_2017,mcgrath_2017,mcgrath_2017_item47,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+mcgrath_2017,mcgrath_2017,mcgrath_2017_item47,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item49,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the moderator variables included in the meta-regression
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item50,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item50,Results,Study Selection,Report the results of the study selection process
@@ -3797,7 +3799,7 @@ mcgrath_2017,mcgrath_2017,mcgrath_2017_item70,Discussion,Discussion,Report an in
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item71,Discussion,Discussion,Report an interpretation of the certainty of evidence assessment results
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item23,Methodology,Data Items,Report each population for which data were extracted from the included studies
 mcgrath_2017,mcgrath_2017,mcgrath_2017_item28,Methodology,Data Items,Report each of the data extraction variables extracted
-mcgrath_2017,mcgrath_2017,mcgrath_2017_item32,Other Information,Data Items,Report each of the data extraction variables extracted
+mcgrath_2017,mcgrath_2017,mcgrath_2017_item32,Methodology,Data Items,Report each of the data extraction variables extracted
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item2,Abstract,Abstract,Report the framework used to formulate the evidence synthesis question
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item8,Abstract,Abstract,Report a measure of precision around the pooled effect size point estimate
 mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item8,Abstract,Abstract,Report a measure of statistical heterogeneity associated with the pooled effect size estimate
@@ -3806,7 +3808,7 @@ mcinnes_2018,mcinnes_2018,mcinnes_2018_item14,Methodology,Synthesis Methods (Sta
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report how missing data in the synthesis was handled in the statistical analyses
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
-mcinnes_2018,mcinnes_2018,mcinnes_2018_item16,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+mcinnes_2018,mcinnes_2018,mcinnes_2018_item16,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item17,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item17,Results,Study Selection,Report the number of studies included in the statistical synthesis
 mcinnes_2018,mcinnes_2018,mcinnes_2018_item18,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -3862,7 +3864,7 @@ moher_2009,moher_2009,moher_2009_item11,Methodology,Data Items,Report the descri
 moher_2009,moher_2009,moher_2009_item11,Methodology,Data Collection Process,Report any assumptions made during the data collection process
 moher_2009,moher_2009,moher_2009_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 moher_2009,moher_2009,moher_2009_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
-moher_2009,moher_2009,moher_2009_item16,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+moher_2009,moher_2009,moher_2009_item16,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 moher_2009,moher_2009,moher_2009_item17,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 moher_2009,moher_2009,moher_2009_item18,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 moher_2009,moher_2009,moher_2009_item18,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -3897,7 +3899,7 @@ moher_2015,moher_2015,moher_2015_item24,Methodology,Synthesis Methods (Statistic
 moher_2015,moher_2015,moher_2015_item25,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
 moher_2015,moher_2015,moher_2015_item26,Methodology,Certainty Assessment,Report the method used to assess the certainty of the evidence
 moher_2015,moher_2015,moher_2015_item3,Other Information,Registration and Protocol,Report the registration number of the protocol
-moher_2015,moher_2015,moher_2015_item4,Other Information,Authors and roles,Report the contact details each corresponding author
+moher_2015,moher_2015,moher_2015_item4,Other Information,Authors and roles,Report the contact details for each corresponding author
 moher_2015,moher_2015,moher_2015_item5,Other Information,Authors and roles,Report the contribution of each author to the review
 montazeri_2023,montazeri_2023,montazeri_2023_item10,Methodology,Selection Process,Report the method used to assess study eligibility for inclusion in the evidence synthesis
 montazeri_2023,montazeri_2023,montazeri_2023_item10,Methodology,Selection Process,Report the aspects of the studies examined for eligibility
@@ -3920,7 +3922,7 @@ muller_2018,muller_2018,muller_2018_item6,Methodology,Synthesis Methods (Prepari
 muller_2018,muller_2018,muller_2018_item7,Methodology,Data Collection Process,Report the number of studies for which data collection was cross-checked
 muller_2018,muller_2018,muller_2018_item8,Methodology,Study Characteristics,Report a table of the characteristics of each of the studies included in the evidence synthesis
 muller_2018,muller_2018,muller_2018_item8,Methodology,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
-muller_2018,muller_2018,muller_2018_item9,Other Information,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+muller_2018,muller_2018,muller_2018_item9,Other Information,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 murad_2017,murad_2017,murad_2017_item10,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
 murad_2017,murad_2017,murad_2017_item10,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
 murad_2017,murad_2017,murad_2017_item11,Methodology,Data Items,Report the description for each of the data extraction variables
@@ -3929,7 +3931,7 @@ murad_2017,murad_2017,murad_2017_item11,Methodology,Data Collection Process,Repo
 murad_2017,murad_2017,murad_2017_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 murad_2017,murad_2017,murad_2017_item14,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 murad_2017,murad_2017,murad_2017_item14,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
-murad_2017,murad_2017,murad_2017_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+murad_2017,murad_2017,murad_2017_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 murad_2017,murad_2017,murad_2017_item15,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 murad_2017,murad_2017,murad_2017_item16,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 murad_2017,murad_2017,murad_2017_item16,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -3955,7 +3957,7 @@ odea_2020,odea_2020,odea_2020_item24,Methodology,Data Collection Process,Report 
 odea_2020,odea_2020,odea_2020_item26,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
 odea_2020,odea_2020,odea_2020_item36,Methodology,Effect Measures,Report the formula used to calculate the sampling variance of the effect size measure
 odea_2020,odea_2020,odea_2020_item37,Methodology,Effect Measures,Report the formula used to calculate the effect size measure
-odea_2020,odea_2020,odea_2020_item56,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+odea_2020,odea_2020,odea_2020_item56,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 odea_2020,odea_2020,odea_2020_item58,Other Information,"Availability of data, code and other materials",Report the raw data extracted from each of the studies included in the evidence synthesis
 odea_2020,odea_2020,odea_2020_item60,Other Information,"Availability of data, code and other materials",Report the full code used to conduct the analysis of the evidence synthesis
 odea_2020,odea_2020,odea_2020_item63,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
@@ -3975,11 +3977,11 @@ odea_2020,odea_2020,odea_2020_item80,Discussion,Discussion,Report an interpretat
 odea_2020,odea_2020,odea_2020_item81,Discussion,Discussion,Report a summary of the evidence included in the evidence synthesis
 odea_2020,odea_2020,odea_2020_item83,Discussion,Discussion,Report the generalisability of the results of the evidence synthesis
 odea_2020,odea_2020,odea_2020_item83,Discussion,Discussion,Report any remaining gaps in understanding identified following the review
-odea_2020,odea_2020,odea_2020_item86,Other Information,Authors and roles,Report the contact details each corresponding author
+odea_2020,odea_2020,odea_2020_item86,Other Information,Authors and roles,Report the contact details for each corresponding author
 ohlssen_2013,ohlssen_2013,ohlssen_2013_item10,Results,Results of Individual Studies,Report the effect size point estimates for each study included in the meta-analysis
 ohlssen_2013,ohlssen_2013,ohlssen_2013_item10,Results,Results of Syntheses (results of statistical syntheses),Report the pooled effect size point estimate
-ohlssen_2013,ohlssen_2013,ohlssen_2013_item11,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
-ohlssen_2013,ohlssen_2013,ohlssen_2013_item5,Introduction,Effect Measures,Report the name of the effect size measure used
+ohlssen_2013,ohlssen_2013,ohlssen_2013_item11,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
+ohlssen_2013,ohlssen_2013,ohlssen_2013_item5,Methodology,Effect Measures,Report the name of the effect size measure used
 ohlssen_2013,ohlssen_2013,ohlssen_2013_item7,Methodology,Synthesis Methods (Sensitivity Analysis),Report the method used in sensitivity analysis to test the robustness of the meta-analysis results
 ohlssen_2013,ohlssen_2013,ohlssen_2013_item8,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the software used to perform the meta-analysis
 page_2021,page_2021_abstract,page_2021_abstract_item12,Abstract,Abstract,Report the name of the registry holding the protocol
@@ -4019,7 +4021,7 @@ page_2021,page_2021_extended,page_2021_extended_item154,Results,Results of Synth
 page_2021,page_2021_extended,page_2021_extended_item155,Results,Results of Syntheses (results of investigations of heterogeneity),Report a measure of precision of the results of any analyses used to explore sources of heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item156,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 page_2021,page_2021_extended,page_2021_extended_item16,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
-page_2021,page_2021_extended,page_2021_extended_item164,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+page_2021,page_2021_extended,page_2021_extended_item164,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 page_2021,page_2021_extended,page_2021_extended_item17,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item17,Methodology,Eligibility Criteria,Report the relevant populations in the eligibility criteria of the evidence synthesis
 page_2021,page_2021_extended,page_2021_extended_item17,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
@@ -4126,7 +4128,7 @@ riley_2010,riley_2010,riley_2010_item10,Methodology,Results of Individual Studie
 riley_2010,riley_2010,riley_2010_item13,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
 riley_2010,riley_2010,riley_2010_item14,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 riley_2010,riley_2010,riley_2010_item16,Methodology,Results of Syntheses (results of IPD statistical syntheses),Report any issues identified in the individual patient data
-riley_2010,riley_2010,riley_2010_item18,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+riley_2010,riley_2010,riley_2010_item18,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 riley_2010,riley_2010,riley_2010_item7,Methodology,Data Collection Process,Report the response rate of authors who were contacted for data collection
 riley_2010,riley_2010,riley_2010_item7,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 sanchezmeca_2021,sanchezmeca_2021,sanchezmeca_2021_item10,Methodology,Data Items,Report each of the data extraction variables extracted
@@ -4180,7 +4182,7 @@ snell_2023,snell_2023,snell_2023_item12,Methodology,Data Collection Process,Repo
 snell_2023,snell_2023,snell_2023_item12,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
 snell_2023,snell_2023,snell_2023_item14,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 snell_2023,snell_2023,snell_2023_item14,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
-snell_2023,snell_2023,snell_2023_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+snell_2023,snell_2023,snell_2023_item15,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 snell_2023,snell_2023,snell_2023_item18,Results,Study Selection,Report the total number of studies included in the evidence synthesis
 snell_2023,snell_2023,snell_2023_item18,Results,Study Selection,Report a flow diagram summarising the outcomes of the study selection process
 snell_2023,snell_2023,snell_2023_item19,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -4201,7 +4203,7 @@ snell_2023,snell_2023,snell_2023_item6,Methodology,Search Strategy,Report any ad
 snell_2023,snell_2023,snell_2023_item7,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
 snell_2023,snell_2023,snell_2023_item9,Methodology,Data Collection Process,Report any contact with study authors to retrieve additional information relevant to the data collection process
 stanley_2013,stanley_2013,stanley_2013_item1,Introduction,Rationale,Report background information on the topic of the evidence synthesis
-stanley_2013,stanley_2013,stanley_2013_item12,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
+stanley_2013,stanley_2013,stanley_2013_item12,Methodology,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item13,Methodology,Data Items,Report each data extraction variable used for moderator analysis
 stanley_2013,stanley_2013,stanley_2013_item13,Methodology,Data Items,Report each of the data extraction variables extracted
 stanley_2013,stanley_2013,stanley_2013_item14,Methodology,Data Items,Report each data extraction variable used for moderator analysis
@@ -4215,7 +4217,7 @@ stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Results of Syntheses (
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 stanley_2013,stanley_2013,stanley_2013_item21,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the process used to select among candidate models
-stanley_2013,stanley_2013,stanley_2013_item24,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+stanley_2013,stanley_2013,stanley_2013_item24,Methodology,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 stanley_2013,stanley_2013,stanley_2013_item3,Methodology,Synthesis Methods (Preparing for Synthesis),Report any data transformations applied to prepare extracted data for meta-analysis
 stanley_2013,stanley_2013,stanley_2013_item4,Methodology,Search Strategy,Report the strategy to perform the literature search
 stanley_2013,stanley_2013,stanley_2013_item5,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
@@ -4226,7 +4228,7 @@ stanley_2013,stanley_2013,stanley_2013_item9,Methodology,Data Collection Process
 stanley_2013,stanley_2013,stanley_2013_item9,Methodology,Selection Process,Report the number of reviewers who conducted the selection process
 stevens_2025,stevens_2025,stevens_2025_item2,Introduction,Objectives,Report the methodology used to conduct the evidence synthesis
 stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles,Report the full name of each author
-stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles,Report the contact details each corresponding author
+stevens_2025,stevens_2025,stevens_2025_item4,Other Information,Authors and roles,Report the contact details for each corresponding author
 stewart_2015,stewart_2015,stewart_2015_item11,Methodology,Eligibility Criteria,Report the eligibility criteria for the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item12,Methodology,Search Strategy,Report any additional literature search strategies used in the evidence synthesis
 stewart_2015,stewart_2015,stewart_2015_item12,Methodology,Information Sources,Report the dates that the scientific literature database searches were conducted
@@ -4248,9 +4250,9 @@ stewart_2015,stewart_2015,stewart_2015_item22,Methodology,Synthesis Methods (IPD
 stewart_2015,stewart_2015,stewart_2015_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 stewart_2015,stewart_2015,stewart_2015_item24,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the structure of each model used to perform the meta-analysis
 stewart_2015,stewart_2015,stewart_2015_item30,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the moderator variables included in the meta-regression
-stewart_2015,stewart_2015,stewart_2015_item30,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+stewart_2015,stewart_2015,stewart_2015_item30,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 stewart_2015,stewart_2015,stewart_2015_item31,Methodology,Reporting Bias Assessment,Report the method used to assess risk of bias due to missing results
-stewart_2015,stewart_2015,stewart_2015_item32,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+stewart_2015,stewart_2015,stewart_2015_item32,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 stewart_2015,stewart_2015,stewart_2015_item33,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 stewart_2015,stewart_2015,stewart_2015_item33,Results,Data Collection Process,Report the response rate of authors who were contacted for data collection
 stewart_2015,stewart_2015,stewart_2015_item34,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
@@ -4290,9 +4292,9 @@ stroup_2000,stroup_2000,stroup_2000_item21,Methodology,Synthesis Methods (Method
 stroup_2000,stroup_2000,stroup_2000_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 stroup_2000,stroup_2000,stroup_2000_item24,Methodology,Synthesis Methods (Tabulation and Graphical Methods),Report the method used to visualise the results of the meta-analysis
 stroup_2000,stroup_2000,stroup_2000_item25,Results,Study Characteristics,Report a table of the characteristics of each of the studies included in the evidence synthesis
-stroup_2000,stroup_2000,stroup_2000_item26,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analysis
+stroup_2000,stroup_2000,stroup_2000_item26,Results,Results of Syntheses (results of sensitivity analysis),Report the results from each of the sensitivity analyses
 stroup_2000,stroup_2000,stroup_2000_item27,Results,Results of Syntheses (results of statistical syntheses),Report a measure of precision around the pooled effect size point estimate
-stroup_2000,stroup_2000,stroup_2000_item29,Methodology,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
+stroup_2000,stroup_2000,stroup_2000_item29,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 stroup_2000,stroup_2000,stroup_2000_item5,Introduction,Rationale,Report the study design of each study included in the evidence synthesis
 stroup_2000,stroup_2000,stroup_2000_item8,Methodology,Search Strategy,Report the strategy to perform the literature search
 stroup_2000,stroup_2000,stroup_2000_item8,Methodology,Eligibility Criteria,Report the relevant timeframe in the eligibility criteria of the evidence synthesis
@@ -4351,7 +4353,7 @@ wang_2019,wang_2019,wang_2019_item2,Abstract,Abstract,Report the relevant interv
 wang_2019,wang_2019,wang_2019_item2,Abstract,Abstract,Report the primary results of the review
 wang_2019,wang_2019,wang_2019_item2,Abstract,Abstract,Report an interpretation of the results
 wang_2019,wang_2019,wang_2019_item20,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the method used to explore potential sources of heterogeneity
-wang_2019,wang_2019,wang_2019_item20,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+wang_2019,wang_2019,wang_2019_item20,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 wang_2019,wang_2019,wang_2019_item21,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 wang_2019,wang_2019,wang_2019_item22,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 wang_2019,wang_2019,wang_2019_item22,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -4390,8 +4392,8 @@ welch_2012,welch_2012,welch_2012_item3,Abstract,Abstract,Report the relevant pop
 welch_2012,welch_2012,welch_2012_item3,Abstract,Abstract,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 welch_2012,welch_2012,welch_2012_item3,Abstract,Abstract,Report the primary results of the review
 welch_2012,welch_2012,welch_2012_item3,Abstract,Abstract,Report an interpretation of the results
-welch_2012,welch_2012,welch_2012_item30,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
-welch_2012,welch_2012,welch_2012_item31,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+welch_2012,welch_2012,welch_2012_item30,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
+welch_2012,welch_2012,welch_2012_item31,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 welch_2012,welch_2012,welch_2012_item32,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 welch_2012,welch_2012,welch_2012_item33,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 welch_2012,welch_2012,welch_2012_item33,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -4426,6 +4428,9 @@ wong_2013a,wong_2013a,wong_2013a_item13,Results,Study Selection,Report the total
 wong_2013a,wong_2013a,wong_2013a_item14,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 wong_2013a,wong_2013a,wong_2013a_item15,Results,Results of Syntheses (results of qualitative syntheses),Report the results of the qualitative syntheses
 wong_2013a,wong_2013a,wong_2013a_item19,Discussion,Discussion,Report the implications of the evidence synthesis results
+wong_2013a,wong_2013a,wong_2013a_item20,Other Information,Support,Report the sources of support received for conducting the evidence synthesis
+wong_2013a,wong_2013a,wong_2013a_item20,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
+wong_2013a,wong_2013a,wong_2013a_item20,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
 wong_2013a,wong_2013a,wong_2013a_item2,Abstract,Abstract,Report the objectives of the evidence synthesis
 wong_2013a,wong_2013a,wong_2013a_item2,Abstract,Abstract,Report the implications of the evidence synthesis results for practice
 wong_2013a,wong_2013a,wong_2013a_item2,Abstract,Abstract,Report the strategy used to perform the qualitative synthesis
@@ -4466,7 +4471,7 @@ zhang_2020,zhang_2020,zhang_2020_item25,Methodology,Data Items,Report the timefr
 zhang_2020,zhang_2020,zhang_2020_item28,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 zhang_2020,zhang_2020,zhang_2020_item28,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
 zhang_2020,zhang_2020,zhang_2020_item29,Methodology,Synthesis Methods (eligibility for synthesis),Report the eligibility criteria used to determine study inclusion in each meta-analysis
-zhang_2020,zhang_2020,zhang_2020_item31,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+zhang_2020,zhang_2020,zhang_2020_item31,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 zhang_2020,zhang_2020,zhang_2020_item32,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the moderator variables included in the meta-regression
 zhang_2020,zhang_2020,zhang_2020_item33,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 zhang_2020,zhang_2020,zhang_2020_item34,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
@@ -4496,9 +4501,9 @@ zhang_2020a,zhang_2020a,zhang_2020a_item19,Methodology,Data Items,Report the des
 zhang_2020a,zhang_2020a,zhang_2020a_item20,Methodology,Data Items,Report the description for each of the data extraction variables
 zhang_2020a,zhang_2020a,zhang_2020a_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the strategy used to perform the meta-analysis
 zhang_2020a,zhang_2020a,zhang_2020a_item23,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the methodology used to assess heterogeneity
-zhang_2020a,zhang_2020a,zhang_2020a_item25,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+zhang_2020a,zhang_2020a,zhang_2020a_item25,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 zhang_2020a,zhang_2020a,zhang_2020a_item26,Methodology,Synthesis Methods (Methods to Explore Heterogeneity),Report the moderator variables included in the meta-regression
-zhang_2020a,zhang_2020a,zhang_2020a_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+zhang_2020a,zhang_2020a,zhang_2020a_item26,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 zhang_2020a,zhang_2020a,zhang_2020a_item27,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 zhang_2020a,zhang_2020a,zhang_2020a_item28,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 zhang_2020a,zhang_2020a,zhang_2020a_item28,Results,Study Characteristics,Report a citation for each of the studies included in the evidence synthesis
@@ -4549,8 +4554,8 @@ zhao_2022,zhao_2022,zhao_2022_item4,Abstract,Abstract,Report the relevant interv
 zhao_2022,zhao_2022,zhao_2022_item4,Abstract,Abstract,Report the primary results of the review
 zhao_2022,zhao_2022,zhao_2022_item4,Abstract,Abstract,Report an interpretation of the results
 zhao_2022,zhao_2022,zhao_2022_item40,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report the dependency structure accounted for in the meta-analysis
-zhao_2022,zhao_2022,zhao_2022_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
-zhao_2022,zhao_2022,zhao_2022_item43,Methodology,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
+zhao_2022,zhao_2022,zhao_2022_item42,Methodology,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
+zhao_2022,zhao_2022,zhao_2022_item43,Results,Study Selection,Report the reason for exclusion for each study rejected at full-text screening
 zhao_2022,zhao_2022,zhao_2022_item44,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
 zhao_2022,zhao_2022,zhao_2022_item44,Results,Results of Syntheses (characteristics of contributing studies),Report the sample size from each of the studies included in the meta-analysis
 zhao_2022,zhao_2022,zhao_2022_item45,Results,Study Characteristics,Report the characteristics extracted from each of the studies included in the evidence synthesis
@@ -4643,6 +4648,7 @@ welch_2012,welch_2012,welch_2012_item8,Introduction,Rationale,Report the logic m
 wong_2013,wong_2013,wong_2013_item19,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 wong_2016,wong_2016,wong_2016_item14,Methodology,Data Collection Process,Report the techniques used to enhance the trustworthiness and credibility of the analysis
 wong_2016,wong_2016,wong_2016_item24,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
+wong_2016,wong_2016,wong_2016_item24,Other Information,Competing Interests,Report any conflicts of interest that may influence the conduct or results of the evidence synthesis
 zhang_2020,zhang_2020,zhang_2020_item40,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
 zhang_2020,zhang_2020,zhang_2020_item51,Other Information,Support,Report the role of the funders or sponsors in the evidence synthesis
 zhang_2020a,zhang_2020a,zhang_2020a_item33,Results,Results of Individual Studies,Report the summary statistics for each group in each study included in the meta-analysis
@@ -4676,7 +4682,7 @@ mcinnes_2018,mcinnes_2018_abstracts,mcinnes_2018_abstracts_item5,Abstract,Abstra
 odea_2020,odea_2020,odea_2020_item55,Methodology,Synthesis Methods (Sensitivity Analysis),Report any alternative effect measures used as part of a sensitivity analysis
 odea_2020,odea_2020,odea_2020_item77,Results,Results of Syntheses (results of investigations of heterogeneity),Report the results of any analyses used to explore sources of heterogeneity
 stanley_2013,stanley_2013,stanley_2013_item20,Methodology,Reporting Biases,Report the graphical output used to assess risk of bias due to missing results
-stewart_2015,stewart_2015,stewart_2015_item38,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analysis were not pre-specified
+stewart_2015,stewart_2015,stewart_2015_item38,Results,Synthesis Methods (Statistical Synthesis Methods),Report whether any of the analyses were not pre-specified
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant comparators in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.map.protocol,haddaway_2018_systematic.map.protocol_item20,Methodology,Eligibility Criteria,Report the relevant interventions in the eligibility criteria of the evidence synthesis
 haddaway_2018,haddaway_2018_systematic.review.protocol,haddaway_2018_systematic.review.protocol_item20,Methodology,Eligibility Criteria,Report the relevant geographical locations in the eligibility criteria of the evidence synthesis
