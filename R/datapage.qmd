@@ -155,7 +155,7 @@ guideline_names <- tribble(
   "guise_2017",        "PRISMA-CI",
   "mcgrath_2017",      "Recommendations for reporting diagnostic test accuracy reviews",
   "tricco_2018",       "PRISMA-ScR",
-  "APA_2018",          "MARS (APA)",
+  "APA_2010",          "MARS (APA)",
   "bougioukas_2018",   "PRIO-harms",
   "levitt_2018",       "JARS-Qual (APA)",
   "muller_2018",       "Ten simple rules for neuroimaging meta-analysis",
