@@ -2,3 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# rendered analysis, knitr caches and Office lock files
+R/analysis.html
+R/*_files/
+R/*_cache/
+~$*
+output/results_for_checking.zip

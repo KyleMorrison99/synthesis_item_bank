@@ -112,9 +112,7 @@ osf_url    <- "https://doi.org/10.17605/OSF.IO/ZWCN2"
 #| include: false
 data <- read_csv(here("data", "item_bank_reporting_guideline_compiled.csv"),
                  locale = locale(encoding = "UTF-8"), show_col_types = FALSE) |>
-  clean_utf8() |>
-  # the Spanish PRISMA 2020 abstract checklist carries its checklist name as study_id
-  mutate(study_id = recode(study_id, "yepes.nunez_2021_abstracts" = "yepes.nunez_2021"))
+  clean_utf8()
 
 study <- read_csv(here("data", "item_bank_reporting_guideline.csv"),
                   locale = locale(encoding = "UTF-8"), show_col_types = FALSE) |>
@@ -123,8 +121,7 @@ study <- read_csv(here("data", "item_bank_reporting_guideline.csv"),
 
 concept <- read_csv(here("data", "item_bank_reporting_guideline_concepts.csv"),
                     locale = locale(encoding = "UTF-8"), show_col_types = FALSE) |>
-  clean_utf8() |>
-  mutate(study_id = recode(study_id, "yepes.nunez_2021_abstracts" = "yepes.nunez_2021"))
+  clean_utf8()
 
 # ---- guideline names -------------------------------------------------------
 # short, recognisable name for each guideline ID (acronym where the guideline has one)
@@ -145,7 +142,6 @@ guideline_names <- tribble(
   "beller_2013",       "PRISMA for Abstracts",
   "ohlssen_2013",      "Reporting of drug safety Bayesian network meta-analyses",
   "stanley_2013",      "Meta-analysis of economics research reporting guidelines",
-  "obrien_2014",       "SRQR",
   "atkinson_2014",     "Reporting standards for literature searches and inclusion criteria",
   "gordon_2014",       "STORIES",
   "hutton_2015",       "PRISMA-NMA",
@@ -191,6 +187,10 @@ guideline_names <- tribble(
   "stevens_2025",      "Interim guidance for reporting rapid reviews"
 )
 
+stopifnot("a guideline has no name in guideline_names" = all(study$study_id %in% guideline_names$study_id),
+          "guideline_names lists a guideline that is not in the data" =
+            all(guideline_names$study_id %in% study$study_id))
+
 # one row per guideline (first publication kept) for joining attributes onto items and concepts
 guideline_attrs <- study |>
   transmute(
@@ -207,7 +207,7 @@ guideline_attrs <- study |>
 
 # ---- standardised tables (used on the page and offered as downloads) -------
 items_real <- data |>
-  filter(!is.na(standardised_section)) |>                                # drops "not applicable" placeholder rows
+  filter(!is.na(standardised_section)) |>                                # safety: drops rows without a section (none at present)
   mutate(
     language = sentence_case(language),
     standardised_section = sentence_case(standardised_section),
@@ -652,12 +652,12 @@ tagList(
 ## Guideline key
 
 ```{r guidelines-data}
-fmt_ref <- function(title, journal, year, doi) {
+fmt_ref <- function(title, journal, doi) {
   doi <- str_squish(doi)
   doi_html <- if_else(is.na(doi) | doi == "", "",
                       sprintf(' <a href="https://doi.org/%s" target="_blank">doi:%s</a>', doi, doi))
   journal <- if_else(is.na(journal) | str_squish(journal) %in% c("", "NA"), "", paste0(" <em>", str_squish(journal), "</em>."))
-  sprintf("%s.%s %s.%s", str_remove(str_squish(title), "[.]$"), journal, year, doi_html)
+  sprintf("%s.%s%s", str_remove(str_squish(title), "[.]$"), journal, doi_html)
 }
 
 checklists_per_guideline <- data |>
@@ -666,7 +666,7 @@ checklists_per_guideline <- data |>
 items_per_guideline <- items_real |> count(study_id, name = "n_items")
 
 guideline_key <- study |>
-  mutate(ref = fmt_ref(title, journal, year, DOI)) |>
+  mutate(ref = fmt_ref(title, journal, DOI)) |>
   group_by(study_id) |>
   summarise(
     title = first(str_squish(title)),
@@ -783,7 +783,7 @@ datatable(
 )
 ```
 
-<div class="table-note">Items are reproduced verbatim from each checklist. "Section" is the standardised manuscript section used in the analyses; "Section in guideline" and "Topic" are the headings used by the guideline itself (capitalised consistently, otherwise unchanged). Five "not applicable" placeholder rows from the PRISMA-ScR checklist are not shown.</div>
+<div class="table-note">Items are reproduced verbatim from each checklist. "Section" is the standardised manuscript section used in the analyses; "Section in guideline" and "Topic" are the headings used by the guideline itself (capitalised consistently, otherwise unchanged).</div>
 
 <div class="download-row">
 <a href="`r paste0(github_raw, "datapage/reporting_items.csv")`">Reporting items as shown here (CSV)</a>
@@ -889,7 +889,7 @@ tagList(
     var_row("Checklists", "checklist", "Checklists published with the guideline (for example a main checklist and an abstract checklist).",
             span(class = "free-text", sprintf("%d checklists; see the Checklist variable below.", n_checklists))),
     var_row("Items", "-", "Number of reporting items in the guideline's checklists.", span(class = "free-text", "Count.")),
-    var_row("Publications / References", "journal, DOI", "Every publication of the guideline (journal, year and DOI).", span(class = "free-text", sprintf("%d publications.", n_publications)))
+    var_row("Publications / References", "journal, DOI", "Every publication of the guideline (title, journal and DOI).", span(class = "free-text", sprintf("%d publications.", n_publications)))
   ),
   h3("Reporting items"),
   var_table(
