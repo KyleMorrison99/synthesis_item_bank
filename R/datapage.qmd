@@ -1281,6 +1281,10 @@ div(
 
 ```{r cite}
 authors <- "Morrison K, Ivimey-Cook ER, Lagisz M, Mizuno A, Santana MS, Santos ESA, S&aacute;nchez-T&oacute;jar A, Simpson ZP, Grainger M, Macura B, Nakagawa S"
+
+# UPDATE THIS when the paper is published: add the journal, year and DOI after the title
+paper_reference <- paste0(authors, ". An item bank of reporting items and concepts in evidence synthesis reporting guidelines.")
+
 link <- function(url, text = url) a(href = url, target = "_blank", rel = "noopener", text, .noWS = "outside")
 copy_button <- tags$button(type = "button", class = "copy-btn", onclick = "esib.copy(this)", "Copy")
 
@@ -1299,7 +1303,7 @@ div(
   class = "cite",
   p(class = "lead-text", "If you use the item bank, please cite the paper and the data. The full reference to the paper will be added when it is published."),
   div(class = "cite-box", h3("Paper"), copy_button,
-      p(`data-copy` = NA, HTML(paste0(authors, ". An item bank of reporting items and concepts in evidence synthesis reporting guidelines. <em>Research Synthesis Methods</em>. Accepted.")))),
+      p(`data-copy` = NA, HTML(paper_reference), " Study registration: ", link(osf_url), ".")),
   div(class = "cite-box", h3("Data"), copy_button,
       p(`data-copy` = NA, HTML(sprintf("%s (%s). Evidence synthesis reporting item bank [data set and interactive data page]. ", authors, this_year)),
         link(page_url), ". Data and code: ", link(github_url), paste0(". Accessed ", last_updated, "."))),
