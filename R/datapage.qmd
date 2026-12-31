@@ -4,13 +4,12 @@ format:
   html:
     theme: cosmo
     toc: false
-    page-layout: full
+    page-layout: custom
     output-file: index
     embed-resources: true
     include-in-header:
       text: |
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 execute:
   echo: false
   message: false
@@ -69,36 +68,49 @@ sentence_case <- function(x) {
   }, character(1), USE.NAMES = FALSE)
 }
 
+# one download menu, a column picker and a switch for the filter box under each heading
 dt_buttons <- function(filename_stub) {
+  export <- list(modifier = list(search = "applied"), orthogonal = "export")
   list(
     list(
       extend = "collection",
-      text = "Download filtered",
+      text = "Download these rows",
       buttons = list(
-        list(extend = "csv",   text = "CSV",   filename = filename_stub,
-             exportOptions = list(columns = ":visible", modifier = list(search = "applied"))),
-        list(extend = "excel", text = "Excel", filename = filename_stub,
-             exportOptions = list(columns = ":visible", modifier = list(search = "applied"))),
-        list(extend = "copy",  text = "Copy",
-             exportOptions = list(columns = ":visible", modifier = list(search = "applied")))
+        list(extend = "csv",   text = "CSV",   filename = filename_stub, exportOptions = export),
+        list(extend = "excel", text = "Excel", filename = filename_stub, title = NULL, exportOptions = export),
+        list(extend = "copy",  text = "Copy",  title = NULL, exportOptions = export)
       )
     ),
-    list(extend = "colvis", text = "Columns")
+    list(extend = "colvis", text = "Choose columns"),
+    list(extend = "copy", text = "Filter by column", className = "btn-colfilter", action = JS("function(e, dt, node){ esib.columnFilters(dt, node); }"))
   )
 }
 
-dt_options <- function(filename_stub, wide_cols = integer(0), page_length = 10) {
+# `show` names the columns visible at first (the others are in the column picker and in
+# every download); `classes` gives columns a CSS class; `render` gives columns a JavaScript renderer
+dt_options <- function(df, filename_stub, noun, show, classes = list(), render = list(), page_length = 10) {
+  at <- function(cols) as.list(match(cols, names(df)) - 1L)
+  defs <- c(
+    list(list(targets = at(setdiff(names(df), show)), visible = FALSE)),
+    lapply(names(classes), function(k) list(targets = at(classes[[k]]), className = k)),
+    lapply(names(render), function(k) list(targets = at(k), render = render[[k]]))
+  )
   list(
-    dom = "Bfrtip",
+    dom = 'B<"dt-search"f>i<"dt-scroll"t><"dt-foot"lp>',
     buttons = dt_buttons(filename_stub),
     pageLength = page_length,
-    lengthMenu = list(c(10, 25, 50, 100, -1), c("10", "25", "50", "100", "All")),
+    lengthMenu = list(c(10, 25, 50, 100), c("10", "25", "50", "100")),
     autoWidth = FALSE,
-    scrollX = TRUE,
     deferRender = TRUE,
     searchDelay = 300,
-    language = list(search = "Search all columns:", searchPlaceholder = "type to search"),
-    columnDefs = list(list(targets = wide_cols, className = "wrap-cell"))
+    language = list(
+      search = "", searchPlaceholder = paste("Search the", noun),
+      info = paste("Showing _START_ to _END_ of _TOTAL_", noun),
+      infoEmpty = paste("No", noun, "match"), infoFiltered = "(from _MAX_)",
+      zeroRecords = paste("No", noun, "match these filters. Remove a filter or clear them all."),
+      lengthMenu = "Rows per page _MENU_"
+    ),
+    columnDefs = defs
   )
 }
 
@@ -106,6 +118,17 @@ github_url <- "https://github.com/KyleMorrison99/synthesis_item_bank"
 github_raw <- paste0(github_url, "/raw/main/data/")
 page_url   <- "https://kylemorrison99.github.io/synthesis_item_bank/"
 osf_url    <- "https://doi.org/10.17605/OSF.IO/ZWCN2"
+
+# ---- colours: the same as in the figures of the paper ----------------------
+pal_type <- c("Original" = "#54478c", "Extension" = "#048ba8", "Translation" = "#f29e4c", "Update" = "#16db93")
+pal_discipline <- c("Medicine" = "#f29e4c", "Psychology" = "#efea5a", "Environmental science" = "#83e377")
+pal_discipline_other <- "#0db39e"
+pal_methodology <- c("Systematic reviews and meta-analyses" = "#54478c", "Qualitative review" = "#048ba8",
+                     "Meta-ethnography" = "#048ba8", "Meta-epidemiology" = "#048ba8", "Rapid review" = "#54478c",
+                     "Systematic reviews and meta-analyses; scoping reviews" = "#efea5a", "Search strategies" = "#b9e769", "Scoping reviews" = "#efea5a",
+                     "Bibliometrics" = "#f29e4c")
+pal_methodology_other <- "#54478c"
+colour_of <- function(x, pal, other) unname(coalesce(pal[as.character(x)], other))
 ```
 
 ```{r load}
@@ -257,226 +280,511 @@ this_year <- format(Sys.Date(), "%Y")
 
 ```{=html}
 <style>
+/* colours are those of the figures in the paper */
 :root {
-  --ink: #1f2335;
-  --muted: #5f6577;
-  --line: #e6e8ef;
-  --panel: #f6f7fb;
-  --purple: #54478c;
-  --purple-soft: #cfc8e8;
-  --teal: #048ba8;
-  --green: #16db93;
-  --orange: #f29e4c;
-  --yellow: #efea5a;
+  --purple: #54478c; --lilac: #cfc8e8; --teal: #048ba8; --green: #16db93;
+  --orange: #f29e4c; --yellow: #efea5a;
+  --purple-dark: #3b3168; --wash: #f5f3fa;
+  --ink: #1d1a2b; --muted: #5d596e; --line: #e4e1ee;
+  color-scheme: light;
 }
-body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 15px; color: var(--ink); }
-#quarto-content > main { max-width: 1320px; margin: 0 auto; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 16px; line-height: 1.55; color: var(--ink); background: #fff; overflow-x: hidden; }
+#quarto-content { display: block; padding: 0; }
+main.content, #quarto-document-content { display: block; width: 100%; max-width: none; margin: 0; padding: 0; }
 #title-block-header { display: none; }
+a { color: var(--purple); text-underline-offset: 0.18em; }
+a:hover { color: var(--purple-dark); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+button { font: inherit; }
+.wrap, #main-tabs > .tab-content, footer.page-footer { max-width: 1280px; margin-inline: auto; padding-inline: clamp(1rem, 3vw, 2rem); }
 
-.hero {
-  background: linear-gradient(120deg, var(--purple) 0%, var(--teal) 100%);
-  color: #fff;
-  border-radius: 1rem;
-  padding: 2.2rem 2.4rem 2rem;
-  margin: 0.5rem 0 1.5rem;
-}
-.hero h1 { color: #fff; font-weight: 700; font-size: 2rem; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
-.hero h1 + .hero-links { margin-top: 1rem; }
-.hero p { color: rgba(255,255,255,0.9); max-width: 60rem; margin: 0 0 1.1rem; font-size: 1.02rem; }
-.hero-links { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.hero-links a {
-  color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.55);
-  border-radius: 2rem; padding: 0.35rem 0.95rem; font-size: 0.86rem; font-weight: 600;
-  background: rgba(255,255,255,0.08); cursor: pointer;
-}
-.hero-links a:hover { background: var(--orange); border-color: var(--orange); }
+/* ---- header ---- */
+.hero { background: var(--purple); color: #fff; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.5rem 3.5rem; padding-block: 3.2rem 2.4rem; align-items: center; }
+.hero h1 { color: #fff; font-weight: 700; font-size: clamp(1.75rem, 1.2rem + 1.9vw, 2.65rem); line-height: 1.14; letter-spacing: -0.022em; margin: 0 0 1rem; text-wrap: balance; }
+.hero .intro { color: #ece9f6; font-size: 1.06rem; max-width: 36rem; margin: 0 0 1.6rem; }
+.hero-search { display: flex; background: #fff; border-radius: 10px; padding: 5px; max-width: 36rem; }
+.hero-search:focus-within { outline: 3px solid var(--orange); outline-offset: 2px; }
+.hero-search input { flex: 1 1 auto; min-width: 0; border: 0; padding: 0.6rem 0.8rem; font: inherit; color: var(--ink); background: none; outline: none; }
+.hero-search input::placeholder { color: #6c687c; }
+.hero-search select { border: 0; border-left: 1px solid var(--line); background: #fff; color: var(--ink); font: inherit; font-size: 0.9rem; padding: 0 0.5rem 0 0.7rem; outline-offset: -3px; }
+.hero-search button { flex: none; border: 0; border-radius: 7px; background: var(--purple-dark); color: #fff; font-weight: 600; padding: 0.55rem 1.15rem; }
+.hero-search button:hover { background: var(--ink); }
+.hero-links { display: flex; gap: 0.4rem 1.4rem; flex-wrap: wrap; margin-top: 1.2rem; font-size: 0.92rem; }
+.hero-links a { color: #fff; text-decoration-color: var(--lilac); }
+.hero-links a:hover { text-decoration-thickness: 2px; }
 
-h3 { font-weight: 600; font-size: 1.1rem; margin-top: 1.4rem; }
-.callout { border-radius: 0.7rem; }
-a { color: var(--teal); }
-.lead-text { color: var(--muted); max-width: 62rem; margin: 0 0 1.1rem; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); grid-column: 1 / -1; border-top: 1px solid rgba(207,200,232,0.4); }
+.stats button { text-align: left; background: none; border: 0; color: #fff; padding: 1.1rem 1rem 0.2rem 0; }
+.stats b { display: block; font-size: 1.9rem; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; }
+.stats span { color: var(--lilac); font-size: 0.93rem; }
+.stats button:hover span { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
 
-/* main tabs */
-#main-tabs > .nav-tabs { border-bottom: 2px solid var(--line); margin-bottom: 1.2rem; position: sticky; top: 0; z-index: 20; background: #fff; flex-wrap: wrap; }
-.panel-tabset .nav-link { font-weight: 600; color: var(--muted); border: none; padding: 0.7rem 1.15rem; }
-.panel-tabset .nav-link:hover { color: var(--purple); }
-.panel-tabset .nav-link.active { color: var(--purple); border-bottom: 3px solid var(--purple); background: transparent; }
+/* one item broken into its concepts, drawn with the stems and dots of the figures */
+.example { background: #fff; color: var(--ink); border-radius: 14px; padding: 1.35rem 1.5rem 1.4rem; }
+.example .k { font-size: 0.84rem; color: var(--muted); margin: 0; }
+.example .item { font-size: 1.02rem; font-weight: 600; line-height: 1.45; margin: 0.25rem 0 0.9rem; }
+.example ul { list-style: none; margin: 0.35rem 0 0 0.45rem; padding: 0; }
+.example li { position: relative; padding: 0.36rem 0 0.36rem 3.1rem; font-size: 0.94rem; line-height: 1.4; margin: 0; }
+.example li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 4px solid var(--lilac); }
+.example li:last-child::before { bottom: auto; height: calc(1.02rem + 2px); }
+.example li::after { content: ""; position: absolute; left: 0; top: 0.92rem; width: 1.9rem; height: 4px; background: var(--lilac); }
+.example li i { position: absolute; z-index: 1; left: 1.65rem; top: calc(0.92rem - 5px); }
 
-.filter-panel { background: var(--panel); border: 1px solid var(--line); border-radius: 0.8rem; padding: 1rem 1.15rem 0.6rem; margin-bottom: 1rem; }
-.filter-panel-title { font-weight: 700; font-size: 0.92rem; color: var(--ink); margin-bottom: 0.7rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+/* ---- tabs ---- */
+#main-tabs > .nav-tabs { position: sticky; top: 0; z-index: 30; background: #fff; border: 0; box-shadow: 0 1px 0 var(--line); margin: 0; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; padding-inline: max(clamp(1rem, 3vw, 2rem), calc((100% - 1280px) / 2 + 2rem)); gap: 1.8rem; }
+#main-tabs > .nav-tabs::-webkit-scrollbar { display: none; }
+#main-tabs > .nav-tabs .nav-link { white-space: nowrap; font-weight: 600; font-size: 0.96rem; color: var(--muted); border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 0.95rem 0 0.8rem; margin: 0; background: none; }
+#main-tabs > .nav-tabs .nav-link:hover { color: var(--purple); }
+#main-tabs > .nav-tabs .nav-link.active { color: var(--purple); border-bottom-color: var(--purple); }
+#main-tabs > .nav-tabs .nav-link:focus-visible { outline-offset: -3px; }
+#main-tabs > .tab-content { border: 0; padding-block: 2.2rem 1rem; min-height: 60vh; }
+.lead-text { color: var(--muted); max-width: 46rem; margin: 0 0 1.4rem; }
+.lead-text code { color: var(--ink); background: var(--wash); padding: 0.1em 0.35em; border-radius: 4px; }
+
+/* ---- charts ---- */
+.panels { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem; }
+.panel { grid-column: span 6; border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem 1.6rem 1.35rem; }
+.panel.half { grid-column: span 3; } 
+.panel h2 { font-size: 1.16rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 0.2rem; padding: 0; border: 0; }
+.panel .sub { font-size: 0.92rem; color: var(--muted); margin: 0 0 1.1rem; }
+.dot { display: inline-block; flex: none; width: 14px; height: 14px; border-radius: 50%; border: 1.6px solid var(--ink); background: var(--c, var(--purple)); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; font-size: 0.88rem; color: var(--ink); margin: 0 0 0.9rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.45rem; }
+
+/* lollipops: lilac stem, outlined dot, value at the tip */
+.lolly { display: grid; align-items: stretch; }
+.lolly .row-l { display: grid; grid-template-columns: var(--label, 8.6rem) minmax(0, 1fr); align-items: center; width: 100%; border: 0; background: none; text-align: left; color: inherit; padding: 0; font-size: 0.93rem; line-height: 1.35; }
+.lolly.long { --label: minmax(0, 27rem); }
+.lolly .lab { padding: 0.42rem 0.9rem 0.42rem 0; }
+.lolly .track { align-self: stretch; min-height: 2.15rem; position: relative; border-left: 1.6px solid var(--ink); margin-right: 3.6rem; }
+.lolly .stem { position: absolute; top: calc(50% - 3px); height: 6px; background: var(--lilac); left: 0; }
+.lolly .dot { position: absolute; top: calc(50% - 7px); margin-left: -7px; }
+.lolly .val { position: absolute; top: 50%; transform: translateY(-50%); margin-left: 14px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lolly button.row-l { cursor: pointer; }
+.lolly button.row-l:hover { background: var(--wash); }
+.lolly button.row-l:hover .lab { color: var(--purple); text-decoration: underline; text-underline-offset: 0.2em; }
+.lolly.pair .row-l { grid-template-columns: 8.6rem minmax(0, 1fr) 4.4rem 4.4rem; }
+.lolly.pair .track { margin-right: 0.9rem; }
+.lolly.pair .num { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.lolly.pair .head .dot { position: static; margin: 0; }
+.lolly.pair .head { font-size: 0.84rem; color: var(--ink); align-items: end; }
+.lolly.pair .head .num { font-weight: 500; line-height: 1.25; display: flex; flex-direction: column; align-items: flex-end; gap: 0.25rem; padding-bottom: 0.35rem; }
+
+.trio { display: grid; grid-template-columns: 0.85fr 1fr 1.25fr; gap: 1.6rem 2.6rem; }
+.trio h3 { font-size: 1rem; font-weight: 700; margin: 0 0 0.6rem; }
+.trio > div:last-child .lolly { --label: 13.5rem; }
+
+/* guidelines per year */
+.years { display: flex; align-items: flex-end; height: 190px; border-bottom: 1.6px solid var(--ink); }
+.years .yr { flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.years .yr:hover { background: var(--wash); }
+.years .n { font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; margin-bottom: 3px; }
+.years .seg { width: min(24px, 76%); margin-top: 2px; background: var(--c); }
+.years .n + .seg { border-radius: 4px 4px 0 0; margin-top: 0; }
+.year-axis { display: flex; font-size: 0.8rem; color: var(--muted); margin-top: 0.35rem; }
+.year-axis span { flex: 1 1 0; min-width: 0; display: flex; justify-content: center; white-space: nowrap; }
+
+#tip { position: fixed; z-index: 99; pointer-events: none; max-width: 21rem; background: var(--ink); color: #fff; font-size: 0.84rem; line-height: 1.4; padding: 0.5rem 0.7rem; border-radius: 8px; opacity: 0; transition: opacity 0.1s; }
+#tip.on { opacity: 1; }
+
+.howto { margin: 2.6rem 0 1rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 2.2rem; }
+.howto h2 { grid-column: 1 / -1; font-size: 1.16rem; font-weight: 700; margin: 0; padding: 0; border: 0; }
+.howto h3 { font-size: 0.98rem; font-weight: 700; margin: 0 0 0.25rem; }
+.howto p { font-size: 0.93rem; color: var(--muted); margin: 0; }
+.howto code { color: var(--ink); background: var(--wash); padding: 0.05em 0.3em; border-radius: 4px; }
+
+/* ---- filters ---- */
+.filter-panel { background: var(--wash); border-radius: 14px; padding: 1.1rem 1.25rem 1.2rem; margin-bottom: 1rem; }
+.filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 0.8rem 1rem; }
 .filter-grid > .cell, .filter-grid > .cell > .cell-output-display { display: contents; }
-.filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.6rem 1.1rem; }
-.filter-grid label, .filter-grid .control-label { font-weight: 600; font-size: 0.82rem; color: var(--muted); margin-bottom: 0.2rem; }
-.reset-btn { font-size: 0.76rem; padding: 0.15rem 0.7rem; border-radius: 1rem; border-color: var(--purple); color: var(--purple); }
-.reset-btn:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
-.table-note { font-size: 0.86rem; color: var(--muted); margin: 0.4rem 0 1.2rem; }
+.filter-grid .form-group { margin: 0; min-width: 0; width: auto !important; }
+.filter-grid label, .filter-grid .control-label { font-weight: 600; font-size: 0.87rem; color: var(--ink); margin-bottom: 0.25rem; }
+.selectize-control { margin: 0; }
+.selectize-input, .selectize-input.full, .selectize-control.multi .selectize-input.has-items { border-radius: 8px; border: 1px solid #c9c4da; font-size: 0.9rem; padding: 0.5rem 0.65rem; min-height: 2.45rem; box-shadow: none; background: #fff; }
+.selectize-input input { font-size: 0.9rem; }
+.selectize-input input::placeholder { color: #6c687c; }
+.selectize-input.focus { border-color: var(--purple); box-shadow: 0 0 0 3px var(--lilac); }
+.selectize-control.multi .selectize-input > div, .selectize-control.multi .selectize-input > div.active { background: var(--lilac); color: var(--ink); border: 0; border-radius: 5px; padding: 0.08rem 0.45rem; }
+.selectize-dropdown { border-radius: 8px; border: 1px solid #c9c4da; font-size: 0.9rem; box-shadow: 0 8px 24px rgba(29,26,43,0.14); z-index: 40; }
+.selectize-dropdown .active { background: var(--wash); color: var(--purple); }
+.irs--shiny .irs-bar { background: var(--purple); border-color: var(--purple); }
+.irs--shiny .irs-from, .irs--shiny .irs-to, .irs--shiny .irs-single { background: var(--purple); }
+.irs--shiny .irs-handle { background: #fff; border: 2px solid var(--purple); }
 
-.selectize-input { border-radius: 0.5rem; border-color: #d4d7e2; font-size: 0.88rem; }
-.crosstalk-input.crosstalk-input-select .selectize-control.multi .selectize-input .item { background: var(--purple-soft); color: var(--purple); border: none; border-radius: 0.3rem; }
+.status-line { display: none; align-items: center; flex-wrap: wrap; gap: 0.45rem; font-size: 0.9rem; margin: 0 0 1rem; }
+.status-line.on { display: flex; }
+.status-line .f { background: var(--lilac); border-radius: 6px; padding: 0.15rem 0.6rem; max-width: 100%; }
+.status-line button { border: 0; background: none; color: var(--purple); font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; padding: 0.15rem 0.35rem; }
 
-table.dataTable { font-size: 0.86rem; }
-table.dataTable thead th { background-color: var(--purple); color: #fff; font-weight: 600; white-space: nowrap; }
-table.dataTable thead input { font-size: 0.8rem; border-radius: 0.3rem; border: 1px solid #d4d7e2; padding: 0.15rem 0.35rem; width: 100%; }
-table.dataTable tbody tr:hover { background: #f1eef8; }
-table.dataTable td.wrap-cell { white-space: normal; min-width: 22rem; line-height: 1.35; }
-table.dataTable td ul.refs { margin: 0; padding-left: 1rem; }
-table.dataTable td ul.refs li { margin-bottom: 0.25rem; }
-.dataTables_wrapper .dt-buttons { margin-bottom: 0.6rem; }
-.dataTables_wrapper .dt-button { border-radius: 0.45rem; font-size: 0.82rem; background: #fff; border: 1px solid #d4d7e2; }
-.dataTables_wrapper .dataTables_filter input { border-radius: 0.5rem; border: 1px solid #d4d7e2; padding: 0.3rem 0.6rem; }
+/* ---- tables ---- */
+.dataTables_wrapper { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1rem; font-size: 0.92rem; }
+.dataTables_wrapper::after { display: none !important; }
+.dataTables_wrapper .dt-search { order: 1; flex: 1 1 18rem; max-width: 26rem; }
+.dataTables_wrapper .dt-buttons { order: 2; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 0 auto; float: none; }
+.dataTables_wrapper .dataTables_info { order: 3; flex: 1 0 100%; padding: 0; color: var(--muted); float: none; clear: none; }
+.dataTables_wrapper .dt-scroll { order: 4; flex: 1 0 100%; width: 100%; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.dataTables_wrapper .dt-foot { order: 5; flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.dataTables_wrapper .dataTables_filter { float: none; text-align: left; margin: 0; }
+.dataTables_wrapper .dataTables_filter label { display: block; margin: 0; }
+.dataTables_wrapper .dataTables_filter input { width: 100%; margin: 0; border-radius: 8px; border: 1px solid #c9c4da; padding: 0.55rem 0.8rem; background: #fff; }
+.dataTables_wrapper .dataTables_filter input::placeholder { color: #6c687c; }
+.dataTables_wrapper .dataTables_length { float: none; color: var(--muted); }
+.dataTables_wrapper .dataTables_length select { border: 1px solid #c9c4da; border-radius: 6px; padding: 0.2rem 0.4rem; background: #fff; }
+.dataTables_wrapper .dataTables_paginate { float: none; padding: 0; }
+.dataTables_wrapper .dataTables_paginate .paginate_button { border: 0 !important; border-radius: 7px; padding: 0.35rem 0.75rem; color: var(--ink) !important; background: none !important; box-shadow: none !important; }
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover { background: var(--wash) !important; color: var(--purple) !important; }
+.dataTables_wrapper .dataTables_paginate .paginate_button.current, .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover { background: var(--purple) !important; color: #fff !important; }
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled { color: #8d899c !important; }
+.dataTables_wrapper button.dt-button, div.dt-button-collection button.dt-button { margin: 0; border-radius: 8px; border: 1px solid #c9c4da; background: #fff; color: var(--ink); font-size: 0.9rem; font-weight: 500; padding: 0.5rem 0.85rem; }
+.dataTables_wrapper button.dt-button:hover:not(.disabled), div.dt-button-collection button.dt-button:hover:not(.disabled) { background: var(--wash); border-color: var(--purple); }
+.dataTables_wrapper button.dt-button.on { background: var(--lilac); border-color: var(--purple); }
+div.dt-button-collection { border-radius: 10px; border: 1px solid #c9c4da; padding: 0.4rem; box-shadow: 0 8px 24px rgba(29,26,43,0.16); }
+div.dt-button-collection button.dt-button { border: 0; margin: 0; padding: 0.4rem 0.7rem; border-radius: 6px; }
+div.dt-button-collection button.dt-button.active:not(.disabled) { background: none; box-shadow: none; }
+div.dt-button-background { background: transparent !important; }
 
-.download-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.6rem 0 1.4rem; }
-.download-row a { text-decoration: none; font-size: 0.84rem; font-weight: 600; color: var(--purple); border: 1px solid var(--purple); border-radius: 2rem; padding: 0.3rem 0.9rem; }
-.download-row a:hover { background: var(--teal); border-color: var(--teal); color: #fff; }
+table.dataTable { width: 100% !important; margin: 0 !important; border-collapse: collapse !important; border: 0 !important; font-size: 0.92rem; }
+table.dataTable thead th { background-color: var(--wash); color: var(--ink); font-weight: 700; text-align: left; white-space: nowrap; border-bottom: 1.6px solid var(--ink) !important; padding: 0.75rem 1.5rem 0.7rem 0.85rem !important; }
+table.dataTable thead td { background: var(--wash); padding: 0.5rem 0.85rem !important; border-bottom: 1px solid var(--line); }
+.datatables:not(.show-colf) table.dataTable thead tr:nth-child(2) { display: none; }
+table.dataTable thead input { font-size: 0.86rem; border-radius: 6px; border: 1px solid #c9c4da; padding: 0.3rem 0.5rem; width: 100%; }
+table.dataTable tbody tr, table.dataTable.stripe tbody tr.odd { background: #fff; }
+table.dataTable tbody td, table.dataTable.display tbody td { vertical-align: top; padding: 0.8rem 0.85rem; border-top: 1px solid var(--line) !important; line-height: 1.45; box-shadow: none !important; background: none; }
+table.dataTable tbody tr:first-child td { border-top: 0 !important; }
+table.dataTable tbody tr:hover > td { background: #faf9fd; }
+td.c-name { min-width: 9.5rem; max-width: 16rem; font-weight: 600; }
+td.c-name .id { display: block; font-weight: 400; font-size: 0.82rem; color: var(--muted); overflow-wrap: anywhere; }
+td.c-title { min-width: 12rem; } td.c-item { min-width: 18rem; } td.c-concept { min-width: 14rem; font-weight: 600; } td.c-refs { min-width: 10rem; }
+td.c-num, th.c-num { text-align: right !important; font-variant-numeric: tabular-nums; }
+td.c-no { white-space: nowrap; }
+td .type { display: inline-flex; align-items: center; gap: 0.5rem; }
+.count-link { border: 0; background: var(--lilac); color: var(--ink); font-weight: 600; border-radius: 6px; padding: 0.08rem 0.6rem; min-width: 2.3rem; font-variant-numeric: tabular-nums; }
+.count-link:hover { background: var(--purple); color: #fff; }
+details.refs summary, details.more summary { cursor: pointer; color: var(--purple); font-weight: 600; }
+details.refs ul { margin: 0.5rem 0 0; padding-left: 1.1rem; } details.refs li { margin-bottom: 0.4rem; }
+td.c-refs a { overflow-wrap: anywhere; }
 
-/* overview: explore cards */
-.explore-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; margin: 0 0 1.6rem; }
-.explore-card { display: block; text-align: left; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--purple); border-radius: 0.8rem; padding: 0.95rem 1.1rem; cursor: pointer; transition: box-shadow .15s, transform .15s; font: inherit; color: inherit; width: 100%; }
-.explore-card:hover, .explore-card:focus-visible { box-shadow: 0 6px 18px rgba(31,35,53,0.10); transform: translateY(-2px); outline: none; }
-.explore-card.teal { border-left-color: var(--teal); }
-.explore-card.orange { border-left-color: var(--orange); }
-.explore-card.green { border-left-color: var(--green); }
-.explore-card .t { font-weight: 700; font-size: 1rem; margin-bottom: 0.25rem; }
-.explore-card .d { font-size: 0.85rem; color: var(--muted); line-height: 1.35; }
-.explore-card .go { font-size: 0.8rem; font-weight: 600; color: var(--purple); margin-top: 0.5rem; }
+/* menus may open upwards, out of the table's own box */
+#main-tabs .cell-output-display:has(.datatables) { overflow: visible !important; }
+div.dt-button-collection { max-height: min(28rem, 62vh); overflow-y: auto; }
+.show-colf thead td[data-type="integer"], .show-colf thead td[data-type="number"] { min-width: 8.5rem; position: relative; }
+.show-colf thead td:last-child > div:last-child { left: auto !important; right: 0.85rem; }
+.noUi-connect { background: var(--purple); box-shadow: none; }
+.dataTables_info:focus { outline: none; }
 
-/* overview: charts */
-.summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 1.2rem; }
-@media (max-width: 760px) { .summary-grid { grid-template-columns: 1fr; } }
-.summary-card { background: #fff; border: 1px solid var(--line); border-radius: 0.8rem; padding: 1.1rem 1.3rem 0.9rem; }
-.summary-card.wide { grid-column: 1 / -1; }
-.summary-card h3 { margin: 0 0 0.2rem; font-size: 1rem; font-weight: 700; }
-.summary-card .sub { font-size: 0.82rem; color: var(--muted); margin: 0 0 0.9rem; }
-.bar-row { display: grid; grid-template-columns: minmax(7rem, 1.1fr) 3fr auto; align-items: center; gap: 0.7rem; padding: 0.3rem 0.3rem; border-bottom: 1px solid #f0f1f6; font-size: 0.9rem; border-radius: 0.4rem; }
-.bar-row:last-child { border-bottom: none; }
-.bar-row.wide-label { grid-template-columns: minmax(16rem, 2.2fr) 2fr auto; }
-.bar-row.clickable { cursor: pointer; }
-.bar-row.clickable:hover, .bar-row.clickable:focus-visible { background: #f1eef8; outline: none; }
-.bar-row.clickable:hover .bar-label { color: var(--purple); text-decoration: underline; }
-.bar-label { color: var(--ink); line-height: 1.3; }
-.bar-track { position: relative; height: 0.7rem; background: #f0f1f6; border-radius: 0.35rem; overflow: hidden; }
-.bar-fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--purple); border-radius: 0.35rem; }
-.bar-fill.teal { background: var(--teal); }
-.bar-fill.orange { background: var(--orange); }
-.bar-fill.green { background: var(--green); }
-.bar-track.stacked { background: transparent; height: auto; display: grid; gap: 0.2rem; }
-.bar-track.stacked .lane { position: relative; height: 0.55rem; background: #f0f1f6; border-radius: 0.3rem; overflow: hidden; }
-.bar-val { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; color: var(--ink); font-weight: 600; }
-.bar-val small { color: var(--muted); font-weight: 400; margin-left: 0.3rem; }
-.legend { display: flex; gap: 1rem; font-size: 0.8rem; color: var(--muted); margin: 0.2rem 0 0.7rem; }
-.legend span::before { content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 0.2rem; margin-right: 0.35rem; vertical-align: -0.05rem; background: var(--purple); }
-.legend span.teal::before { background: var(--teal); }
-.click-hint { font-size: 0.78rem; color: var(--muted); margin: -0.4rem 0 0.6rem; font-style: italic; }
+.table-note { font-size: 0.92rem; color: var(--muted); max-width: 52rem; margin: 1.4rem 0 1rem; }
+.download-row { display: flex; gap: 0.5rem 1.6rem; flex-wrap: wrap; margin: 0 0 1.6rem; font-size: 0.93rem; font-weight: 600; }
+.download-row p { display: contents; }
 
-.col-chart { display: flex; align-items: flex-end; gap: 3px; height: 150px; padding: 0 0 0.2rem; border-bottom: 1px solid var(--line); }
-.col-chart .col { flex: 1 1 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; min-width: 0; }
-.col-chart .col .n { font-size: 0.68rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-bottom: 2px; }
-.col-chart .col .b { width: 100%; background: var(--teal); border-radius: 3px 3px 0 0; min-height: 0; }
-.col-chart .col.empty .b { background: transparent; }
-.col-axis { display: flex; gap: 3px; margin-top: 0.25rem; }
-.col-axis span { flex: 1 1 0; font-size: 0.66rem; color: var(--muted); text-align: center; min-width: 0; overflow: visible; white-space: nowrap; }
+/* ---- variables ---- */
+#variables-tables h3, .cite h3 { font-weight: 700; font-size: 1.16rem; }
+.var-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; margin: 0.8rem 0 2.2rem; }
+.var-wrap > table.var-table { margin: 0 !important; }
+.var-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; table-layout: fixed; min-width: 46rem; }
+.var-table th { text-align: left; background: var(--wash); font-weight: 700; padding: 0.7rem 1rem; border-bottom: 1.6px solid var(--ink); }
+.var-table th:nth-child(1) { width: 24%; } .var-table th:nth-child(2) { width: 32%; }
+.var-table > tbody > tr > * { background: #fff !important; --bs-table-bg-type: transparent; box-shadow: none; }
+.var-table td { padding: 0.75rem 1rem; border-top: 1px solid var(--line); vertical-align: top; }
+.var-table td.v { font-weight: 600; }
+.var-table td.v code { display: block; font-weight: 400; font-size: 0.8rem; color: var(--muted); background: none; padding: 0; margin-top: 0.1rem; overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+details.more .chips { margin-top: 0.6rem; }
+.chip { background: var(--wash); border-radius: 6px; padding: 0.1rem 0.55rem; font-size: 0.86rem; }
+.chip small, .chip .small { color: var(--muted); margin-left: 0.4rem; font-variant-numeric: tabular-nums; }
+.free-text { color: var(--muted); }
 
-@media (max-width: 600px) {
-  .hero { padding: 1.4rem 1.2rem 1.2rem; }
-  .hero h1 { font-size: 1.5rem; }
-  .summary-card { padding: 0.9rem 0.9rem 0.7rem; }
-  .bar-row, .bar-row.wide-label { grid-template-columns: minmax(0, 1fr) auto; row-gap: 0.25rem; }
-  .bar-row .bar-label { grid-column: 1 / -1; }
-  .var-table td.v { white-space: normal; }
+/* ---- cite ---- */
+.cite { max-width: 54rem; }
+.cite-box { position: relative; background: var(--wash); border-radius: 14px; padding: 1.2rem 1.4rem 1.25rem; margin: 0 0 1.1rem; }
+.cite-box h3 { margin: 0 0 0.4rem; padding-right: 5rem; }
+.cite-box p { margin: 0; overflow-wrap: anywhere; }
+.cite-box pre { margin: 0; padding: 0; border: 0; background: none; font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); }
+.copy-btn { position: absolute; top: 1rem; right: 1.1rem; border: 1px solid #c9c4da; background: #fff; border-radius: 7px; font-size: 0.86rem; font-weight: 600; color: var(--purple); padding: 0.25rem 0.75rem; }
+.copy-btn:hover { border-color: var(--purple); }
+.cite h3.after { margin: 2rem 0 0.4rem; }
+
+footer.page-footer { margin-top: 2.5rem; margin-bottom: 2rem; color: var(--muted); font-size: 0.9rem; }
+footer.page-footer p { border-top: 1px solid var(--line); padding-top: 1.2rem; margin: 0; }
+
+@media (max-width: 1000px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 2.4rem 1.8rem; gap: 1.8rem; }
+  .panel.half { grid-column: span 6; }
+  .trio { grid-template-columns: minmax(0, 1fr); }
+  .howto { grid-template-columns: minmax(0, 1fr); }
 }
-.bar-row > * { min-width: 0; }
-
-/* variables and values */
-.var-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 0.3rem 0 1.6rem; }
-.var-table th { text-align: left; background: var(--panel); color: var(--ink); font-weight: 700; padding: 0.5rem 0.7rem; border-bottom: 2px solid var(--line); }
-.var-table td { padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-.var-table td.v { white-space: nowrap; font-weight: 600; }
-.var-table td.v code { display: block; font-weight: 400; font-size: 0.78rem; color: var(--muted); background: none; padding: 0; margin-top: 0.15rem; }
-.chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-.chip { display: inline-block; background: #f1eef8; color: var(--purple); border-radius: 1rem; padding: 0.1rem 0.6rem; font-size: 0.8rem; line-height: 1.5; }
-.chip small { color: var(--muted); margin-left: 0.25rem; }
-.free-text { color: var(--muted); font-style: italic; font-size: 0.84rem; }
-
-/* citation */
-.cite-box > :last-child { margin-bottom: 0; }
-.cite-box { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--purple); border-radius: 0.6rem; padding: 0.9rem 1.1rem; margin: 0.5rem 0 1.2rem; }
-
-footer.page-footer { margin: 3rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.86rem; }
+@media (max-width: 640px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .hero-search { flex-wrap: wrap; } .hero-search input { flex-basis: 100%; } .hero-search select { flex: 1; border-left: 0; }
+  .panel { padding: 1.2rem 1.05rem 1.1rem; }
+  .lolly.long .row-l { grid-template-columns: minmax(0, 1fr); padding: 0.3rem 0; }
+  .lolly.long .lab { padding: 0.2rem 0 0.1rem; } .lolly.long .track { min-height: 1.7rem; }
+  .lolly { --label: 7.4rem; } .lolly.pair .row-l { grid-template-columns: 6.6rem minmax(0, 1fr) 3.6rem 3.4rem; }
+  .years .n { font-size: 0.7rem; } .year-axis { font-size: 0.72rem; }
+  .dataTables_wrapper .dt-buttons { margin-left: 0; }
+  td.c-item { min-width: 17rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style>
 
 <script>
-// ---- tab navigation helpers ------------------------------------------------
 window.esib = (function () {
-  const hashToTab = {
+  const tabs = {
     overview: "Overview", guidelines: "Guideline key", items: "Reporting items",
     concepts: "Concepts", variables: "Variables and values", cite: "Cite and reuse"
   };
-  function tabLinks() { return Array.from(document.querySelectorAll("#main-tabs > .nav-tabs .nav-link")); }
+  const waiting = {};
+  const exactFilter = {};                      // one "show exactly this" filter per table
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const tabLinks = () => Array.from(document.querySelectorAll("#main-tabs > .nav-tabs .nav-link"));
+  const linkFor = key => tabLinks().find(a => a.textContent.trim() === tabs[key]);
+  const paneOf = key => { const a = linkFor(key); return a ? document.querySelector(a.getAttribute("data-bs-target")) : null; };
+  function tableOf(key) {
+    const el = paneOf(key) && paneOf(key).querySelector("table.dataTable");
+    return el && jQuery.fn.dataTable.isDataTable(el) ? jQuery(el).DataTable() : null;
+  }
+
   function show(key) {
-    const label = hashToTab[key] || key;
-    const link = tabLinks().find(a => a.textContent.trim() === label);
-    if (!link) return null;
+    const link = linkFor(key);
+    if (!link) return;
     bootstrap.Tab.getOrCreateInstance(link).show();
-    const pane = document.querySelector(link.getAttribute("data-bs-target"));
-    const top = document.getElementById("main-tabs");
-    if (top) top.scrollIntoView({ behavior: "smooth", block: "start" });
-    return pane;
+    document.getElementById("main-tabs").scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
   }
-  function setSelect(inputId, value) {
-    const sel = document.querySelector("#" + inputId + " select");
-    if (sel && sel.selectize) { sel.selectize.setValue(value === null ? [] : [value]); return true; }
-    return false;
+
+  // the filter box under every column heading, including columns that are hidden now
+  function columnBoxes(table) {
+    const row = table.settings()[0].aoHeader[1] || [];
+    return row.map((c, i) => ({ td: c.cell, name: table.column(i).header().textContent.trim(), input: c.cell.querySelector("input[type=search]") }))
+      .filter(b => b.input);
   }
-  function filter(key, inputId, value) {
+  // after a table opens, continue from it with the keyboard
+  function focusTable(key) {
+    const info = paneOf(key) && paneOf(key).querySelector(".dataTables_info");
+    if (info) { info.tabIndex = -1; info.focus({ preventScroll: true }); }
+  }
+
+  // clear every filter of a table: drop-downs, year slider, search box and column boxes
+  function reset(key) {
+    const pane = paneOf(key), table = tableOf(key);
+    if (!pane || !table) return;
+    delete exactFilter[key];
+    pane.querySelectorAll(".crosstalk-input-select select").forEach(s => { if (s.selectize && s.selectize.items.length) s.selectize.clear(); });
+    jQuery(pane).find(".crosstalk-input-slider input").each(function () {
+      const s = jQuery(this).data("ionRangeSlider");
+      if (s && (s.result.from !== s.result.min || s.result.to !== s.result.max)) s.update({ from: s.result.min, to: s.result.max });
+    });
+    columnBoxes(table).forEach(b => {
+      const s = b.td.querySelector("select");
+      if (s && s.selectize && s.selectize.items.length) s.selectize.clear();
+      if (b.input.value) jQuery(b.input).val("").trigger("input").trigger("change");
+    });
+    // each search("") redoes the filtering, so touch only what is in use
+    table.columns().every(function () { if (this.search()) this.search(""); });
+    if (table.search()) table.search("");
+    table.draw();
+  }
+
+  // open a table with drop-down values chosen, e.g. {section_items: "Title"}
+  function filter(key, values) {
     show(key);
-    setTimeout(() => setSelect(inputId, value), 80);
+    setTimeout(() => {
+      reset(key);
+      Object.keys(values).forEach(id => {
+        const s = document.querySelector("#" + id + " select");
+        if (s && s.selectize) s.selectize.setValue([values[id]]);
+      });
+      focusTable(key);
+    }, 60);
+  }
+  // open a table showing only the rows where one column equals a value
+  function exact(key, column, value) {
+    show(key);
+    setTimeout(() => {
+      reset(key);
+      const table = tableOf(key);
+      if (!table) return;
+      const at = table.columns().header().toArray().findIndex(h => h.textContent.trim() === column);
+      const pattern = "^" + jQuery.fn.dataTable.util.escapeRegex(value) + "$";
+      exactFilter[key] = { at, pattern, label: column + ": " + value };
+      table.column(at).search(pattern, true, false).draw();
+      focusTable(key);
+    }, 60);
   }
   function search(key, text) {
-    const pane = show(key);
-    if (!pane || !window.jQuery) return;
-    setTimeout(() => {
-      jQuery(pane).find("table").each(function () {
-        if (jQuery.fn.dataTable.isDataTable(this)) jQuery(this).DataTable().search(text).draw();
-      });
-      jQuery(pane).find(".dataTables_filter input").val(text);
-    }, 80);
+    show(key);
+    setTimeout(() => { reset(key); const t = tableOf(key); if (t) t.search(text).draw(); focusTable(key); }, 60);
   }
-  function reset(key) {
-    history.replaceState(null, "", "#" + key);
-    location.reload();
-  }
-  function onKey(ev, fn) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); fn(); } }
-  document.addEventListener("DOMContentLoaded", function () {
-    // keep the address bar in step with the open tab so links and reloads land on it
-    tabLinks().forEach(a => a.addEventListener("shown.bs.tab", function () {
-      const key = Object.keys(hashToTab).find(k => hashToTab[k] === a.textContent.trim());
-      if (key) history.replaceState(null, "", "#" + key);
-      if (window.jQuery && jQuery.fn.dataTable) {
-        jQuery(jQuery.fn.dataTable.tables(true)).DataTable().columns.adjust();
+
+  // say which filters are on, with one button to clear them
+  function status(key) {
+    const pane = paneOf(key), table = tableOf(key), line = document.getElementById("status-" + key);
+    if (!pane || !table || !line) return;
+    const on = [];
+    const ex = exactFilter[key];               // typing in the same column's box replaces it
+    if (ex && table.column(ex.at).search() === ex.pattern) on.push(ex.label);
+    pane.querySelectorAll(".crosstalk-input-select").forEach(box => {
+      const s = box.querySelector("select");
+      if (s && s.selectize && s.selectize.items.length) {
+        on.push(box.querySelector("label").textContent.trim() + ": " + s.selectize.items.map(v => s.selectize.getItem(v).text()).join(" or "));
       }
+    });
+    jQuery(pane).find(".crosstalk-input-slider input").each(function () {
+      const s = jQuery(this).data("ionRangeSlider");
+      if (s && (s.result.from !== s.result.min || s.result.to !== s.result.max)) on.push("Year: " + s.result.from + " to " + s.result.to);
+    });
+    if (table.search()) on.push("Search: " + table.search());
+    columnBoxes(table).forEach(b => {
+      let v = b.input.value;
+      if (!v) return;
+      if (v.startsWith("[")) { try { v = JSON.parse(v).join(" or "); } catch (e) { /* typed text */ } }
+      on.push(b.name + ": " + v.replace(" ... ", " to "));
+    });
+    line.classList.toggle("on", on.length > 0);
+    line.replaceChildren(...on.map(t => { const s = document.createElement("span"); s.className = "f"; s.textContent = t; return s; }));
+    if (on.length) {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = "Clear all filters"; b.onclick = () => { reset(key); focusTable(key); };
+      line.append(b);
+    }
+  }
+
+  function columnFilters(table, button) {
+    const box = jQuery(table.table().container()).closest(".datatables");
+    box.toggleClass("show-colf");
+    jQuery(button).toggleClass("on", box.hasClass("show-colf")).attr("aria-pressed", box.hasClass("show-colf"));
+  }
+
+  function copy(button) {
+    const text = button.parentElement.querySelector("[data-copy]").innerText.trim();
+    navigator.clipboard.writeText(text).then(
+      () => { button.textContent = "Copied"; setTimeout(() => { button.textContent = "Copy"; }, 1800); },
+      () => { button.textContent = "Select and copy"; });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    // keep the address in step with the open tab, so links and reloads land on it
+    tabLinks().forEach(a => a.addEventListener("shown.bs.tab", function () {
+      const key = Object.keys(tabs).find(k => tabs[k] === a.textContent.trim());
+      if (key) history.replaceState(null, "", "#" + key);
+      a.scrollIntoView({ block: "nearest", inline: "center" });
     }));
-    const key = location.hash.replace("#", "");
-    if (hashToTab[key]) setTimeout(() => show(key), 0);
+    const open = () => {
+      const key = location.hash.slice(1), link = linkFor(key);
+      if (!link) return;
+      bootstrap.Tab.getOrCreateInstance(link).show();
+      if (key !== "overview") document.getElementById("main-tabs").scrollIntoView({ block: "start" });
+    };
+    window.addEventListener("hashchange", open);
+    setTimeout(open, 0);
+    setTimeout(() => document.querySelectorAll(".crosstalk-input-select select").forEach(s => {
+      if (s.selectize) { s.selectize.settings.placeholder = "All"; s.selectize.updatePlaceholder(); }
+    }), 0);
+    // the slider library's own keyboard support does not work, so handle the arrow keys here:
+    // arrows move the first year, Shift and arrows the last year
+    setTimeout(() => jQuery(".crosstalk-input-slider input").each(function () {
+      const s = jQuery(this).data("ionRangeSlider"), box = this.parentElement;
+      if (!s) return;
+      const click = s.pointerClick;
+      s.pointerClick = function (target, e) { if (e.stopPropagation) click.call(s, target, e); };
+      box.title = "Arrow keys change the first year; hold Shift to change the last year";
+      box.addEventListener("keydown", function (e) {
+        const step = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1 }[e.key];
+        if (!step) return;
+        e.preventDefault(); e.stopPropagation();
+        const r = s.result;
+        s.update(e.shiftKey ? { to: Math.min(r.max, Math.max(r.from, r.to + step)) } : { from: Math.max(r.min, Math.min(r.to, r.from + step)) });
+        box.querySelector(".irs-line").focus({ preventScroll: true });
+      }, true);
+    }), 0);
+
+    document.addEventListener("click", function (ev) {
+      const b = ev.target.closest("[data-go]");
+      if (!b) return;
+      ev.preventDefault();
+      const d = b.dataset;
+      if (d.filter) filter(d.go, JSON.parse(d.filter));
+      else if (d.col) exact(d.go, d.col, d.value);
+      else { show(d.go); reset(d.go); }
+    });
+    const form = document.getElementById("hero-search");
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      search(form.elements.where.value, form.elements.q.value.trim());
+    });
+
+    // tooltips on the charts, for mouse and keyboard
+    const tip = document.createElement("div");
+    tip.id = "tip"; tip.setAttribute("role", "tooltip"); document.body.append(tip);
+    const place = (x, y) => {
+      tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - tip.offsetWidth - 8)) + "px";
+      tip.style.top = (y + 18 + tip.offsetHeight > innerHeight ? y - tip.offsetHeight - 12 : y + 18) + "px";
+    };
+    const over = ev => {
+      const el = ev.target.closest && ev.target.closest("[data-tip]");
+      tip.classList.toggle("on", !!el);
+      if (el) { tip.textContent = el.dataset.tip; if (ev.type === "focusin") { const r = el.getBoundingClientRect(); place(r.left + r.width / 2, r.bottom - 14); } else place(ev.clientX, ev.clientY); }
+    };
+    ["mouseover", "mousemove", "focusin"].forEach(e => document.addEventListener(e, over));
+    ["mouseout", "focusout", "scroll"].forEach(e => document.addEventListener(e, () => tip.classList.remove("on"), true));
+
+    jQuery(document).on("draw.dt", function (ev) {
+      const pane = ev.target.closest("#main-tabs > .tab-content > .tab-pane");
+      const key = Object.keys(tabs).find(k => paneOf(k) === pane);
+      if (!key || waiting[key]) return;
+      waiting[key] = true;                     // several redraws in a row need one update
+      queueMicrotask(() => { waiting[key] = false; status(key); });
+    });
   });
-  return { show, filter, search, reset, onKey };
+  return { show, filter, exact, search, reset, columnFilters, copy };
 })();
 </script>
 ```
 
 ```{r hero}
-hero_link <- function(label, key) {
-  a(href = paste0("#", key), onclick = sprintf("esib.show('%s'); return false;", key), label)
-}
-div(
+go <- function(tag_fun, key, ...) tag_fun(`data-go` = key, ...)
+
+# a real item and the concepts extracted from it, to show what the item bank does
+example_id <- "page_2021_item7"
+example_item <- items_real |> filter(checklist_item_id == example_id)
+example_concepts <- concept_real |> filter(checklist_item_id == example_id) |>
+  distinct(e = standardised_reporting_item_elements) |> pull(e)
+stopifnot("the example item is not in the data" = nrow(example_item) == 1 && length(example_concepts) > 0)
+
+dot <- function(colour) tags$i(class = "dot", style = paste0("--c:", colour))
+stat <- function(n, label, key) go(tags$button, key, type = "button", tags$b(format(n, big.mark = ",")), span(label))
+
+tags$header(
   class = "hero",
-  h1("An item bank of reporting items and concepts in evidence synthesis reporting guidelines"),
   div(
-    class = "hero-links",
-    a(href = github_url, target = "_blank", "GitHub repository"),
-    a(href = osf_url, target = "_blank", "Study registration (OSF)"),
-    hero_link("Guideline key", "guidelines"),
-    hero_link("Browse the data", "items"),
-    hero_link("How to cite", "cite")
+    class = "wrap",
+    div(
+      h1("An item bank of reporting items and concepts in evidence synthesis reporting guidelines"),
+      p(class = "intro", "Search, compare and download what reporting guidelines ask authors of evidence syntheses to report, item by item and in standard wording."),
+      tags$form(
+        id = "hero-search", class = "hero-search", role = "search",
+        tags$input(type = "search", name = "q", placeholder = "Try risk of bias", `aria-label` = "Search the item bank", autocomplete = "off"),
+        tags$select(name = "where", `aria-label` = "Where to search",
+                    tags$option(value = "items", "Reporting items"), tags$option(value = "concepts", "Concepts")),
+        tags$button(type = "submit", "Search")
+      ),
+      div(class = "hero-links",
+          a(href = github_url, target = "_blank", rel = "noopener", "GitHub repository"),
+          a(href = osf_url, target = "_blank", rel = "noopener", "Study registration"),
+          go(a, "cite", href = "#cite", "How to cite"))
+    ),
+    div(
+      class = "example",
+      p(class = "k", sprintf("Reporting item %s, PRISMA 2020", example_item$reporting_item_number)),
+      p(class = "item", example_item$reporting_item),
+      p(class = "k", sprintf("asks for %d concepts", length(example_concepts))),
+      tags$ul(lapply(example_concepts, function(e) tags$li(dot("var(--teal)"), e)))
+    ),
+    div(class = "stats",
+        stat(n_guidelines, "reporting guidelines", "guidelines"),
+        stat(n_checklists, "checklists", "guidelines"),
+        stat(n_items, "reporting items", "items"),
+        stat(n_concept_uniq, "distinct concepts", "concepts"))
   )
 )
 ```
@@ -490,10 +798,12 @@ section_levels <- c("Title", "Abstract", "Introduction", "Methodology", "Results
 
 # ---- chart data -------------------------------------------------------------
 per_year <- guideline_attrs |>
-  count(year, name = "n") |>
-  right_join(tibble(year = seq(year_min, year_max)), by = "year") |>
-  mutate(n = coalesce(n, 0L)) |>
-  arrange(year)
+  count(year, guideline_type, name = "n") |>
+  complete(year = seq(year_min, year_max), guideline_type = names(pal_type), fill = list(n = 0L))
+names_per_year <- guideline_attrs |>
+  arrange(guideline_name) |>
+  group_by(year) |>
+  summarise(names = paste(guideline_name, collapse = "; "), .groups = "drop")
 
 count_guidelines <- function(var) {
   guideline_attrs |>
@@ -526,138 +836,146 @@ top_concepts <- guideline_sets |>
   slice_head(n = 15)
 
 # ---- building blocks --------------------------------------------------------
-js_str <- function(x) gsub("'", "\\\\'", x)
+to_json <- function(x) as.character(jsonlite::toJSON(as.list(x), auto_unbox = TRUE))
 
-bar_row <- function(label, value, vmax, cls = "", wide = FALSE, suffix = NULL, action = NULL, hint = NULL) {
-  div(class = paste("bar-row", if (wide) "wide-label", if (!is.null(action)) "clickable"),
-      onclick = action,
-      onkeydown = if (!is.null(action)) sprintf("esib.onKey(event, function(){ %s })", action),
-      tabindex = if (!is.null(action)) "0",
-      role = if (!is.null(action)) "button",
-      title = hint,
-      span(class = "bar-label", label),
-      span(class = "bar-track", span(class = paste("bar-fill", cls), style = sprintf("width:%.1f%%", 100 * value / vmax))),
-      span(class = "bar-val", format(value, big.mark = ","), if (!is.null(suffix)) tags$small(suffix)))
+# one lollipop, as in Figures 2 and 3 of the paper; clicking it opens the matching rows
+lolly_row <- function(label, value, vmax, shown = format(value, big.mark = ","), colour = "var(--purple)", tip = NULL, ...) {
+  at <- sprintf("%.2f%%", 100 * value / vmax)
+  tags$button(type = "button", class = "row-l", `data-tip` = tip, ...,
+              span(class = "lab", label),
+              span(class = "track",
+                   span(class = "stem", style = paste0("width:", at)),
+                   span(class = "dot", style = sprintf("left:%s;--c:%s", at, colour)),
+                   span(class = "val", style = paste0("left:", at), shown)))
 }
 
-bar_row_stacked <- function(label, v1, v2, vmax, action = NULL, hint = NULL) {
-  div(class = paste("bar-row", if (!is.null(action)) "clickable"),
-      onclick = action,
-      onkeydown = if (!is.null(action)) sprintf("esib.onKey(event, function(){ %s })", action),
-      tabindex = if (!is.null(action)) "0",
-      role = if (!is.null(action)) "button",
-      title = hint,
-      span(class = "bar-label", label),
-      span(class = "bar-track stacked",
-           span(class = "lane", span(class = "bar-fill", style = sprintf("width:%.1f%%", 100 * v1 / vmax))),
-           span(class = "lane", span(class = "bar-fill teal", style = sprintf("width:%.1f%%", 100 * v2 / vmax)))),
-      span(class = "bar-val", format(v1, big.mark = ","), tags$small(paste0("/ ", v2))))
-}
-
-guideline_bar_card <- function(title, df, input_id, cls) {
-  div(
-    class = "summary-card",
-    h3(title),
-    p(class = "sub", sprintf("Number of the %d guidelines", n_guidelines)),
-    lapply(seq_len(nrow(df)), function(i)
-      bar_row(df$value[i], df$n[i], max(df$n), cls = cls,
-              action = sprintf("esib.filter('guidelines', '%s', '%s')", input_id, js_str(df$value[i])),
-              hint = "Show these guidelines in the guideline key"))
-  )
-}
-
-explore_card <- function(title, desc, key, cls = "") {
-  tags$button(type = "button", class = paste("explore-card", cls), onclick = sprintf("esib.show('%s')", key),
-              div(class = "t", title), div(class = "d", desc), div(class = "go", HTML("Open &rarr;")))
+guideline_chart <- function(title, df, input_id, colours) {
+  div(h3(title),
+      div(class = "lolly", lapply(seq_len(nrow(df)), function(i)
+        lolly_row(df$value[i], df$n[i], max(df$n), colour = colours[i],
+                  tip = "Show these guidelines",
+                  `data-go` = "guidelines", `data-filter` = to_json(setNames(df$value[i], input_id))))))
 }
 
 # ---- page -------------------------------------------------------------------
 tagList(
-  p(class = "lead-text",
-    "The charts below summarise the item bank. Click any bar to open the matching rows in the data tables, or use the cards to go straight to a table."),
+  p(class = "lead-text", "Select any row in the charts to open the matching guidelines, items or concepts."),
   div(
-    class = "explore-grid",
-    explore_card("Guideline key", "Look up what each guideline ID refers to: name, references, type, methodology and discipline.", "guidelines"),
-    explore_card("Reporting items", sprintf("All %s items, reproduced verbatim from each checklist.", format(n_items, big.mark = ",")), "items", "teal"),
-    explore_card("Concepts", "The standardised reporting concepts that each item asks for.", "concepts", "orange"),
-    explore_card("Variables and values", "What each column means and the values you can filter on.", "variables", "green")
+    class = "panels",
+    div(
+      class = "panel",
+      h2("Most widely requested concepts"),
+      p(class = "sub", sprintf("Percentage of the %d English-language guidelines that ask for each concept; the top %d of %d concepts",
+                               n_sets, nrow(top_concepts), n_distinct(guideline_sets$e))),
+      div(class = "lolly long", lapply(seq_len(nrow(top_concepts)), function(i)
+        lolly_row(top_concepts$e[i], top_concepts$pct[i], 100, shown = sprintf("%.0f%%", top_concepts$pct[i]),
+                  tip = sprintf("%d of %d guidelines. Show every item that asks for this.", top_concepts$n_guidelines[i], n_sets),
+                  `data-go` = "concepts", `data-col` = "Concept", `data-value` = top_concepts$e[i])))
+    ),
+    div(
+      class = "panel half",
+      h2("Reporting items by manuscript section"),
+      p(class = "sub", sprintf("%s English-language items from %d guidelines", format(sum(items_by_section$items), big.mark = ","), n_sets)),
+      div(class = "lolly", lapply(seq_len(nrow(items_by_section)), function(i)
+        lolly_row(as.character(items_by_section$section[i]), items_by_section$items[i], max(items_by_section$items),
+                  tip = "Show these reporting items",
+                  `data-go` = "items",
+                  `data-filter` = to_json(c(section_items = as.character(items_by_section$section[i]), language_items = "English")))))
+    ),
+    div(
+      class = "panel half",
+      h2("Concepts by manuscript section"),
+      p(class = "sub", "All concept requests, and how many of them are different"),
+      div(class = "lolly pair",
+          div(class = "row-l head", span(), span(),
+              span(class = "num", span(class = "dot"), "Total"),
+              span(class = "num", span(class = "dot", style = "--c:var(--teal)"), "Unique")),
+          lapply(seq_len(nrow(concepts_by_section)), function(i) {
+            r <- concepts_by_section[i, ]
+            x <- 96 * c(r$unique, r$instances) / max(concepts_by_section$instances)
+            tags$button(type = "button", class = "row-l", `data-tip` = "Show these concepts",
+                        `data-go` = "concepts", `data-filter` = to_json(c(section_concepts = as.character(r$section))),
+                        span(class = "lab", as.character(r$section)),
+                        span(class = "track",
+                             span(class = "stem", style = sprintf("left:%.2f%%;width:%.2f%%", x[1], x[2] - x[1])),
+                             span(class = "dot", style = sprintf("left:%.2f%%", x[2])),
+                             span(class = "dot", style = sprintf("left:%.2f%%;--c:var(--teal)", x[1]))),
+                        span(class = "num", format(r$instances, big.mark = ",")),
+                        span(class = "num", r$unique))
+          }))
+    ),
+    div(
+      class = "panel",
+      h2("Guidelines by year of first publication"),
+      p(class = "sub", sprintf("%d guidelines, %d to %d", n_guidelines, year_min, year_max)),
+      div(class = "legend", lapply(names(pal_type), function(k) span(dot(pal_type[[k]]), k))),
+      div(class = "years", lapply(year_min:year_max, function(y) {
+        d <- per_year |> filter(year == y, n > 0) |> arrange(desc(match(guideline_type, names(pal_type))))
+        total <- sum(d$n)
+        top <- max(tapply(per_year$n, per_year$year, sum))
+        div(class = "yr",
+            `data-tip` = if (total > 0) sprintf("%d: %s", y, names_per_year$names[names_per_year$year == y]),
+            if (total > 0) span(class = "n", total),
+            lapply(seq_len(nrow(d)), function(i)
+              div(class = "seg", style = sprintf("height:%.2f%%;--c:%s", 84 * d$n[i] / top, pal_type[[d$guideline_type[i]]]))))
+      })),
+      div(class = "year-axis", `aria-hidden` = "true",
+          lapply(year_min:year_max, function(y) span(if (y %% 5 == 0) y)))
+    ),
+    div(
+      class = "panel",
+      h2("What the guidelines cover"),
+      p(class = "sub", sprintf("Number of guidelines, out of %d", n_guidelines)),
+      div(class = "trio",
+          guideline_chart("Type", by_type, "type_guidelines", colour_of(by_type$value, pal_type, "#54478c")),
+          guideline_chart("Discipline", by_discipline, "discipline_guidelines", colour_of(by_discipline$value, pal_discipline, pal_discipline_other)),
+          guideline_chart("Methodology", by_methodology, "methodology_guidelines", colour_of(by_methodology$value, pal_methodology, pal_methodology_other)))
+    )
   ),
   div(
-    class = "summary-grid",
-    div(
-      class = "summary-card wide",
-      h3("Guidelines by year of first publication"),
-      p(class = "sub", sprintf("%d guidelines, %d to %d", n_guidelines, year_min, year_max)),
-      div(class = "col-chart",
-          lapply(seq_len(nrow(per_year)), function(i) {
-            div(class = paste("col", if (per_year$n[i] == 0) "empty"),
-                title = sprintf("%d: %d guideline%s", per_year$year[i], per_year$n[i], if (per_year$n[i] == 1) "" else "s"),
-                span(class = "n", if (per_year$n[i] > 0) per_year$n[i]),
-                div(class = "b", style = sprintf("height:%.1f%%", 85 * per_year$n[i] / max(per_year$n))))
-          })),
-      div(class = "col-axis",
-          lapply(per_year$year, function(y) span(if (y %% 5 == 0 || y == year_min || y == year_max) y else "")))
-    ),
-    guideline_bar_card("Guideline type", by_type, "type_guidelines", ""),
-    guideline_bar_card("Discipline", by_discipline, "discipline_guidelines", "teal"),
-    div(class = "summary-card wide",
-        h3("Methodology"),
-        p(class = "sub", sprintf("Number of the %d guidelines", n_guidelines)),
-        lapply(seq_len(nrow(by_methodology)), function(i)
-          bar_row(by_methodology$value[i], by_methodology$n[i], max(by_methodology$n), cls = "green", wide = TRUE,
-                  action = sprintf("esib.filter('guidelines', 'methodology_guidelines', '%s')", js_str(by_methodology$value[i])),
-                  hint = "Show these guidelines in the guideline key"))),
-    div(
-      class = "summary-card",
-      h3("Reporting items by manuscript section"),
-      p(class = "sub", sprintf("%s English-language items across %d guidelines", format(sum(items_by_section$items), big.mark = ","), n_sets)),
-      lapply(seq_len(nrow(items_by_section)), function(i)
-        bar_row(as.character(items_by_section$section[i]), items_by_section$items[i], max(items_by_section$items),
-                action = sprintf("esib.filter('items', 'section_items', '%s')", items_by_section$section[i]),
-                hint = "Show these reporting items"))
-    ),
-    div(
-      class = "summary-card",
-      h3("Concepts by manuscript section"),
-      p(class = "sub", sprintf("%s concept instances, %d unique concepts within sections", format(sum(concepts_by_section$instances), big.mark = ","), sum(concepts_by_section$unique))),
-      div(class = "legend", span("Concept instances"), span(class = "teal", "Unique concepts")),
-      lapply(seq_len(nrow(concepts_by_section)), function(i)
-        bar_row_stacked(as.character(concepts_by_section$section[i]), concepts_by_section$instances[i],
-                        concepts_by_section$unique[i], max(concepts_by_section$instances),
-                        action = sprintf("esib.filter('concepts', 'section_concepts', '%s')", concepts_by_section$section[i]),
-                        hint = "Show these concepts"))
-    ),
-    div(
-      class = "summary-card wide",
-      h3("Most widely requested concepts"),
-      p(class = "sub", sprintf("Share of the %d guidelines with extracted concepts that request each concept (top 15 of %s)", n_sets, format(n_distinct(guideline_sets$e), big.mark = ","))),
-      lapply(seq_len(nrow(top_concepts)), function(i)
-        bar_row(top_concepts$e[i], top_concepts$n_guidelines[i], n_sets, cls = "orange", wide = TRUE,
-                suffix = sprintf("of %d (%.0f%%)", n_sets, top_concepts$pct[i]),
-                action = sprintf("esib.search('concepts', '%s')", js_str(top_concepts$e[i])),
-                hint = "Show every item that asks for this concept"))
-    )
+    class = "howto",
+    h2("Using the tables"),
+    div(h3("Find"), p("Choose from the filters above a table, search every column at once, or turn on Filter by column. Filters add up: each one narrows the rows further.")),
+    div(h3("Download"), p("Download these rows saves the rows that match your filters, with every column, including hidden ones. The complete files are linked under each table.")),
+    div(h3("Combine"), p("In the complete files, join items to concepts with ", tags$code("checklist_item_id", .noWS = "outside"), " and add guideline details with ", tags$code("study_id", .noWS = "outside"), ". The guideline file has one row per publication, so keep one row per guideline first."))
   )
 )
 ```
 
-::: {.callout-note title="How to use the data tables"}
-
-- **Guideline key** links each guideline ID to the guideline's name and references. **Reporting items** holds every item verbatim. **Concepts** holds the standardised reporting concepts extracted from each item. **Variables and values** explains each column and lists the values available for filtering.
-- Drop-down filters above each table combine with AND logic. The boxes under each column heading filter that column; the search box searches all columns.
-- **Download filtered** exports the rows currently matched by your filters and searches. The links under each table give the full CSV files.
-- The reporting item and concept tables can be joined on `checklist_item_id`; all three tables can be joined on `study_id` (shown as *Guideline ID*).
-:::
+```{r table-helpers}
+#| include: false
+# JavaScript column renderers. They change only what is displayed: sorting,
+# searching and downloads use the plain value.
+js_at <- function(df, col) match(col, names(df)) - 1L
+render_name <- function(df, id_col) JS(sprintf(
+  "function(d, type, row){ return type === 'display' && row ? d + '<span class=\"id\">' + row[%d] + '</span>' : d; }", js_at(df, id_col)))
+render_count <- function(df, target, id_col, hint) JS(sprintf(
+  "function(d, type, row){ return type === 'display' && row && +d > 0 ? '<button type=\"button\" class=\"count-link\" data-go=\"%s\" data-col=\"%s\" data-value=\"' + row[%d] + '\" title=\"%s\">' + d + '</button>' : d; }",
+  target, id_col, js_at(df, id_col), hint))
+render_type <- JS(sprintf(
+  "function(d, type){ var c = %s; return type === 'display' ? '<span class=\"type\"><i class=\"dot\" style=\"--c:' + c[d] + '\"></i>' + d + '</span>' : d; }",
+  jsonlite::toJSON(as.list(pal_type), auto_unbox = TRUE)))
+# in downloads, list several publications one after another
+render_refs <- JS("function(d, type){ return type === 'export' ? String(d).replace(/<summary>.*?<\\/summary>/, '').replace(/<\\/li><li>/g, '; ') : d; }")
+status_line <- function(key) div(class = "status-line", id = paste0("status-", key), `aria-live` = "polite")
+```
 
 ## Guideline key
 
 ```{r guidelines-data}
+# a single publication shows journal and DOI (its title has its own column);
+# several publications fold away behind "n publications"
+fmt_refs <- function(ref, ref_short) {
+  if (length(ref) == 1) return(ref_short)
+  sprintf('<details class="refs"><summary>%d publications</summary><ul>%s</ul></details>',
+          length(ref), paste0("<li>", ref, "</li>", collapse = ""))
+}
 fmt_ref <- function(title, journal, doi) {
   doi <- str_squish(doi)
   doi_html <- if_else(is.na(doi) | doi == "", "",
-                      sprintf(' <a href="https://doi.org/%s" target="_blank">doi:%s</a>', doi, doi))
+                      sprintf(' <a href="https://doi.org/%s" target="_blank" rel="noopener">doi:%s</a>', doi, doi))
   journal <- if_else(is.na(journal) | str_squish(journal) %in% c("", "NA"), "", paste0(" <em>", str_squish(journal), "</em>."))
-  sprintf("%s.%s%s", str_remove(str_squish(title), "[.]$"), journal, doi_html)
+  str_squish(paste0(if_else(title == "", "", paste0(str_remove(str_squish(title), "[.]$"), ".")), journal, doi_html))
 }
 
 checklists_per_guideline <- data |>
@@ -666,22 +984,22 @@ checklists_per_guideline <- data |>
 items_per_guideline <- items_real |> count(study_id, name = "n_items")
 
 guideline_key <- study |>
-  mutate(ref = fmt_ref(title, journal, DOI)) |>
+  mutate(ref = fmt_ref(title, journal, DOI), ref_short = fmt_ref(rep("", n()), journal, DOI)) |>
   group_by(study_id) |>
   summarise(
     title = first(str_squish(title)),
     n_publications = n(),
-    references = paste0('<ul class="refs">', paste0("<li>", ref, "</li>", collapse = ""), "</ul>"),
+    references = fmt_refs(ref, ref_short),
     .groups = "drop"
   ) |>
   left_join(guideline_attrs, by = "study_id") |>
   left_join(checklists_per_guideline, by = "study_id") |>
   left_join(items_per_guideline, by = "study_id") |>
   mutate(across(c(guideline_type, methodology, discipline), as.factor)) |>
-  arrange(year, study_id) |>
+  arrange(desc(year), guideline_name) |>
   select(
-    `Guideline ID` = study_id,
     Guideline = guideline_name,
+    `Guideline ID` = study_id,
     Title = title,
     Year = year,
     Type = guideline_type,
@@ -696,31 +1014,40 @@ guideline_key <- study |>
 sd_guidelines <- SharedData$new(guideline_key, key = ~`Guideline ID`, group = "guidelines")
 ```
 
-<p class="lead-text">Each guideline ID (`study_id` in the data files) is usually the first author's surname (or organisation) and the year of the guideline's first publication. Use this key to see which guideline an ID refers to. Guidelines published in several journals list every publication under References.</p>
+<p class="lead-text">Find out which guideline an ID such as `page_2021` refers to. An ID is usually the first author's surname (or organisation) and the year of first publication, and it is the `study_id` column in the data files. Select an item count to see that guideline's items.</p>
 
 ::: {.filter-panel}
-::: {.filter-panel-title}
-Filter the guidelines
-<button class="btn btn-outline-secondary btn-sm reset-btn" onclick="esib.reset('guidelines')">Reset all filters</button>
-:::
 ::: {.filter-grid}
 ```{r guidelines-filters}
 filter_select("type_guidelines", "Guideline type", sd_guidelines, ~Type, multiple = TRUE)
 filter_select("methodology_guidelines", "Methodology", sd_guidelines, ~Methodology, multiple = TRUE)
 filter_select("discipline_guidelines", "Discipline", sd_guidelines, ~Discipline, multiple = TRUE)
-filter_slider("year_guidelines", "Publication year", sd_guidelines, ~Year, step = 1, round = 0)  # round = 0 prints 1999, not 1,999
+filter_slider("year_guidelines", "Publication year", sd_guidelines, ~Year, step = 1, round = 0, ticks = FALSE)  # round = 0 prints 1999, not 1,999
 ```
 :::
 :::
+
+```{r guidelines-status}
+status_line("guidelines")
+```
 
 ```{r guidelines-table}
 datatable(
   sd_guidelines,
   filter = "top",
   extensions = "Buttons",
+  selection = "none",
   rownames = FALSE,
   escape = FALSE,
-  options = dt_options("guideline_key_filtered", wide_cols = c(2, 10))
+  options = dt_options(
+    guideline_key, "guideline_key_filtered", "guidelines",
+    show = c("Guideline", "Title", "Year", "Type", "Methodology", "Discipline", "Items", "References"),
+    classes = list("c-name" = "Guideline", "c-title" = "Title", "c-refs" = "References", "c-num" = c("Year", "Items")),
+    render = list(Guideline = render_name(guideline_key, "Guideline ID"),
+                  Type = render_type,
+                  References = render_refs,
+                  Items = render_count(guideline_key, "items", "Guideline ID", "Show the items of this guideline"))
+  )
 )
 ```
 
@@ -734,16 +1061,23 @@ datatable(
 ## Reporting items
 
 ```{r items-data}
+concepts_per_item <- concept_real |> count(checklist_item_id, name = "n_concepts")
+
 items_display <- items_real |>
   left_join(guideline_attrs, by = "study_id") |>
+  left_join(concepts_per_item, by = "checklist_item_id") |>
+  mutate(n_concepts = coalesce(n_concepts, 0L),
+         across(c(reporting_item_number, section, topic), \(x) coalesce(as.character(x), ""))) |>
+  arrange(desc(year), guideline_name, checklist, str_rank(checklist_item_id, numeric = TRUE)) |>
   mutate(across(c(study_id, guideline_name, checklist, methodology, discipline, standardised_section, language), as.factor)) |>
   select(
-    `Guideline ID` = study_id,
     Guideline = guideline_name,
+    `Guideline ID` = study_id,
     Checklist = checklist,
     `Item ID` = checklist_item_id,
     `Item no.` = reporting_item_number,
     `Reporting item` = reporting_item,
+    Concepts = n_concepts,
     Section = standardised_section,
     `Section in guideline` = section,
     Topic = topic,
@@ -756,11 +1090,9 @@ items_display <- items_real |>
 sd_items <- SharedData$new(items_display, key = ~`Item ID`, group = "items")
 ```
 
+<p class="lead-text">Every item exactly as it is worded in its checklist. Select a concept count to see what that item was broken down into.</p>
+
 ::: {.filter-panel}
-::: {.filter-panel-title}
-Filter the reporting items
-<button class="btn btn-outline-secondary btn-sm reset-btn" onclick="esib.reset('items')">Reset all filters</button>
-:::
 ::: {.filter-grid}
 ```{r items-filters}
 filter_select("guideline_items", "Guideline", sd_items, ~Guideline, multiple = TRUE)
@@ -773,17 +1105,28 @@ filter_select("language_items", "Language", sd_items, ~Language, multiple = TRUE
 :::
 :::
 
+```{r items-status}
+status_line("items")
+```
+
 ```{r items-table}
 datatable(
   sd_items,
   filter = "top",
   extensions = "Buttons",
+  selection = "none",
   rownames = FALSE,
-  options = dt_options("item_bank_filtered", wide_cols = 5)
+  options = dt_options(
+    items_display, "item_bank_filtered", "reporting items",
+    show = c("Guideline", "Item no.", "Reporting item", "Concepts", "Section", "Year"),
+    classes = list("c-name" = "Guideline", "c-item" = "Reporting item", "c-num" = c("Concepts", "Year"), "c-no" = "Item no."),
+    render = list(Guideline = render_name(items_display, "Checklist"),
+                  Concepts = render_count(items_display, "concepts", "Item ID", "Show the concepts in this item"))
+  )
 )
 ```
 
-<div class="table-note">Items are reproduced verbatim from each checklist. "Section" is the standardised manuscript section used in the analyses; "Section in guideline" and "Topic" are the headings used by the guideline itself (capitalised consistently, otherwise unchanged).</div>
+<div class="table-note">Items are reproduced verbatim from each checklist. "Section" is the standardised manuscript section used in the analyses; "Section in guideline" and "Topic" are the headings used by the guideline itself (capitalised consistently, otherwise unchanged). Concepts were extracted from English-language items only, so the `r sum(items_real$language != "English")` Portuguese and Spanish items show 0.</div>
 
 <div class="download-row">
 <a href="`r paste0(github_raw, "datapage/reporting_items.csv")`">Reporting items as shown here (CSV)</a>
@@ -797,14 +1140,15 @@ datatable(
 concept_display <- concept_real |>
   left_join(items_real |> select(checklist_item_id, reporting_item), by = "checklist_item_id") |>
   left_join(guideline_attrs, by = "study_id") |>
+  arrange(desc(year), guideline_name, checklist, str_rank(checklist_item_id, numeric = TRUE)) |>
   mutate(across(c(study_id, guideline_name, checklist, methodology, discipline, standardised_section, standardised_subsection), as.factor)) |>
   select(
-    `Guideline ID` = study_id,
+    Concept = standardised_reporting_item_elements,
+    `Reporting item` = reporting_item,
     Guideline = guideline_name,
+    `Guideline ID` = study_id,
     Checklist = checklist,
     `Item ID` = checklist_item_id,
-    `Reporting item` = reporting_item,
-    Concept = standardised_reporting_item_elements,
     Section = standardised_section,
     Subsection = standardised_subsection,
     Methodology = methodology,
@@ -815,11 +1159,9 @@ concept_display <- concept_real |>
 sd_concepts <- SharedData$new(concept_display, group = "concepts")
 ```
 
+<p class="lead-text">What each item asks for, in standard wording, so the same request can be compared across guidelines that phrase it differently.</p>
+
 ::: {.filter-panel}
-::: {.filter-panel-title}
-Filter the concepts
-<button class="btn btn-outline-secondary btn-sm reset-btn" onclick="esib.reset('concepts')">Reset all filters</button>
-:::
 ::: {.filter-grid}
 ```{r concepts-filters}
 filter_select("guideline_concepts", "Guideline", sd_concepts, ~Guideline, multiple = TRUE)
@@ -831,17 +1173,27 @@ filter_select("discipline_concepts", "Discipline", sd_concepts, ~Discipline, mul
 :::
 :::
 
+```{r concepts-status}
+status_line("concepts")
+```
+
 ```{r concepts-table}
 datatable(
   sd_concepts,
   filter = "top",
   extensions = "Buttons",
+  selection = "none",
   rownames = FALSE,
-  options = dt_options("concepts_filtered", wide_cols = c(4, 5))
+  options = dt_options(
+    concept_display, "concepts_filtered", "concept requests",
+    show = c("Concept", "Reporting item", "Guideline", "Section", "Subsection"),
+    classes = list("c-concept" = "Concept", "c-item" = "Reporting item", "c-name" = "Guideline"),
+    render = list(Guideline = render_name(concept_display, "Checklist"))
+  )
 )
 ```
 
-<div class="table-note">One row per concept per item. An item that asks for several things has several rows; the same concept recurs across items and guidelines. Concepts are worded generically so they can be compared across methodologies ("Report the methodology used to conduct the evidence synthesis" rather than "Identify the report as a systematic review").</div>
+<div class="table-note">One row per concept per item, for the `r n_sets` English-language guidelines. An item that asks for several things has several rows; the same concept recurs across items and guidelines. Concepts are worded generically so they can be compared across methodologies ("Report the methodology used to conduct the evidence synthesis" rather than "Identify the report as a systematic review").</div>
 
 <div class="download-row">
 <a href="`r paste0(github_raw, "datapage/concepts.csv")`">Concepts as shown here (CSV)</a>
@@ -851,14 +1203,15 @@ datatable(
 
 ## Variables and values
 
-<p class="lead-text">Every column in the three tables, the column name it has in the CSV files, and, for categorical variables, every value it can take (with the number of rows that have it). Use these values in the drop-down filters and the column filter boxes.</p>
+<p class="lead-text">Every column in the three tables, the column name it has in the CSV files, and, for categorical variables, every value it can take (with the number of rows that have it). These are the values the filters use.</p>
 
 ```{r variables}
 value_chips <- function(x, order = NULL) {
   x <- x[!is.na(x)]
   tb <- table(x)
   lv <- if (is.null(order)) names(sort(tb, decreasing = TRUE)) else intersect(order, names(tb))
-  div(class = "chips", lapply(lv, function(v) span(class = "chip", v, tags$small(format(tb[[v]], big.mark = ",")))))
+  chips <- div(class = "chips", lapply(lv, function(v) span(class = "chip", v, tags$small(format(tb[[v]], big.mark = ",")))))
+  if (length(lv) <= 12) chips else tags$details(class = "more", tags$summary(sprintf("Show all %d values", length(lv))), chips)
 }
 free_text <- function(x, what = "values") {
   span(class = "free-text", sprintf("Free text: %s distinct %s.", format(n_distinct(x[!is.na(x)]), big.mark = ","), what))
@@ -869,19 +1222,20 @@ var_row <- function(label, column, description, values) {
   tags$tr(tags$td(class = "v", label, tags$code(column)), tags$td(description), tags$td(values))
 }
 var_table <- function(...) {
-  tags$table(class = "var-table",
+  div(class = "var-wrap", tags$table(class = "var-table",
              tags$thead(tags$tr(tags$th("Variable"), tags$th("Description"), tags$th("Values"))),
-             tags$tbody(...))
+             tags$tbody(...)))
 }
 
-tagList(
+div(
+  id = "variables-tables",
   h3("Guideline key"),
   var_table(
     var_row("Guideline ID", "study_id", "Identifier for the guideline: usually the first author's surname (or organisation) and the year of first publication.",
             span(class = "free-text", sprintf("%d IDs; see the Guideline key tab.", n_guidelines))),
     var_row("Guideline", "guideline_name", "Short name of the guideline (its acronym where it has one).",
             span(class = "free-text", sprintf("%d names; see the Guideline key tab.", n_distinct(guideline_attrs$guideline_name)))),
-    var_row("Title", "title", "Title of the guideline's first publication.", free_text(study$title, "titles")),
+    var_row("Title", "title", "Title of the guideline's first publication.", free_text(guideline_key$Title, "titles")),
     var_row("Year", "year", "Year of the guideline's first publication.", range_text(guideline_attrs$year)),
     var_row("Type", "guideline_extension", "Whether the guideline is new (original) or builds on another guideline.", value_chips(guideline_attrs$guideline_type)),
     var_row("Methodology", "methodology_category", "Type of evidence synthesis the guideline covers.", value_chips(guideline_attrs$methodology)),
@@ -899,23 +1253,24 @@ tagList(
     var_row("Item ID", "checklist_item_id", "Unique identifier for the item; joins items to concepts.", free_text(items_real$checklist_item_id, "IDs")),
     var_row("Item no.", "reporting_item_number", "Item number as printed in the checklist.", free_text(items_real$reporting_item_number)),
     var_row("Reporting item", "reporting_item", "Item text, verbatim.", free_text(items_real$reporting_item, "items")),
+    var_row("Concepts", "-", "Number of concepts extracted from the item (English-language items only).", range_text(items_display$Concepts)),
     var_row("Section", "standardised_section", "Standardised manuscript section.", value_chips(items_real$standardised_section, order = section_levels)),
     var_row("Section in guideline", "section", "Section heading used by the guideline.", free_text(items_real$section, "headings")),
     var_row("Topic", "topic", "Topic heading used by the guideline.", free_text(items_real$topic, "headings")),
     var_row("Language", "language", "Language of the checklist.", value_chips(items_real$language)),
-    var_row("Methodology", "methodology_category", "Taken from the guideline (see Guideline key).", value_chips(guideline_attrs$methodology)),
-    var_row("Discipline", "discipline", "Taken from the guideline (see Guideline key).", value_chips(guideline_attrs$discipline)),
-    var_row("Year", "year", "Year of the guideline's first publication.", range_text(guideline_attrs$year))
+    var_row("Methodology", "methodology_category", "Taken from the guideline. In the CSV files it is in the guideline file.", value_chips(items_display$Methodology)),
+    var_row("Discipline", "discipline", "Taken from the guideline. In the CSV files it is in the guideline file.", value_chips(items_display$Discipline)),
+    var_row("Year", "year", "Year of the guideline's first publication. In the CSV files it is in the guideline file.", range_text(guideline_attrs$year))
   ),
   h3("Concepts"),
   var_table(
     var_row("Guideline ID, Guideline, Checklist, Item ID, Reporting item", "study_id, guideline_name, checklist, checklist_item_id, reporting_item",
-            "As in the reporting items table.", span(class = "free-text", "See above.")),
+            "As in the reporting items table. In the CSV files the item text is in the reporting items file.", span(class = "free-text", "See above.")),
     var_row("Concept", "standardised_reporting_item_elements", "Standardised reporting concept requested by the item.",
             span(class = "free-text", sprintf("%s distinct concepts; the most common are shown on the Overview tab.", format(n_concept_uniq, big.mark = ",")))),
     var_row("Section", "standardised_section", "Standardised manuscript section of the concept.", value_chips(concept_real$standardised_section, order = section_levels)),
     var_row("Subsection", "standardised_subsection", "Standardised subsection within the manuscript section.", value_chips(concept_real$standardised_subsection, order = sort(unique(concept_real$standardised_subsection)))),
-    var_row("Methodology, Discipline, Year", "methodology_category, discipline, year", "Taken from the guideline (see above).", span(class = "free-text", "See above."))
+    var_row("Methodology, Discipline, Year", "methodology_category, discipline, year", "Taken from the guideline. In the CSV files they are in the guideline file.", span(class = "free-text", "See above."))
   )
 )
 ```
@@ -924,23 +1279,11 @@ tagList(
 
 ## Cite and reuse
 
-If you use these data, please cite the accompanying paper (the full reference will be added on publication) and the data page:
+```{r cite}
+authors <- "Morrison K, Ivimey-Cook ER, Lagisz M, Mizuno A, Santana MS, Santos ESA, S&aacute;nchez-T&oacute;jar A, Simpson ZP, Grainger M, Macura B, Nakagawa S"
+link <- function(url, text = url) a(href = url, target = "_blank", rel = "noopener", text, .noWS = "outside")
+copy_button <- tags$button(type = "button", class = "copy-btn", onclick = "esib.copy(this)", "Copy")
 
-::: {.cite-box}
-**Paper**<br>
-Morrison K, Ivimey-Cook ER, Lagisz M, Mizuno A, Santana MS, Santos ESA, Sánchez-Tójar A, Simpson ZP, Grainger M, Macura B, Nakagawa S. An item bank of reporting items and concepts in evidence synthesis reporting guidelines. *In preparation.* Study registration: <`r osf_url`>.
-:::
-
-::: {.cite-box}
-**Data page and data**<br>
-Morrison K, Ivimey-Cook ER, Lagisz M, Mizuno A, Santana MS, Santos ESA, Sánchez-Tójar A, Simpson ZP, Grainger M, Macura B, Nakagawa S (`r this_year`). Evidence synthesis reporting item bank [data set and interactive data page]. <`r page_url`>. Data and code: <`r github_url`>. Accessed `r last_updated`.
-:::
-
-BibTeX:
-
-```{r bibtex}
-#| results: asis
-fence <- strrep("`", 3)
 bib <- c(
   paste0("@misc{morrison_item_bank_", this_year, ","),
   "  author       = {Morrison, K. and Ivimey-Cook, E. R. and Lagisz, M. and Mizuno, A. and Santana, M. S. and Santos, E. S. A. and S{\\'a}nchez-T{\\'o}jar, A. and Simpson, Z. P. and Grainger, M. and Macura, B. and Nakagawa, S.},",
@@ -951,16 +1294,28 @@ bib <- c(
   paste0("  note         = {Data and code: ", github_url, "}"),
   "}"
 )
-cat(paste0(fence, "bibtex"), bib, fence, sep = "\n")
-```
 
-**Reuse.** The data and code are released under the [MIT licence](`r paste0(github_url, "/blob/main/LICENSE")`). You are welcome to fork or clone the [repository](`r github_url`), [open an issue](`r paste0(github_url, "/issues")`) to suggest corrections or additional guidelines, and build on the item bank for new reporting guidance.
+div(
+  class = "cite",
+  p(class = "lead-text", "If you use the item bank, please cite the paper and the data. The full reference to the paper will be added when it is published."),
+  div(class = "cite-box", h3("Paper"), copy_button,
+      p(`data-copy` = NA, HTML(paste0(authors, ". An item bank of reporting items and concepts in evidence synthesis reporting guidelines. <em>Research Synthesis Methods</em>. Accepted.")))),
+  div(class = "cite-box", h3("Data"), copy_button,
+      p(`data-copy` = NA, HTML(sprintf("%s (%s). Evidence synthesis reporting item bank [data set and interactive data page]. ", authors, this_year)),
+        link(page_url), ". Data and code: ", link(github_url), paste0(". Accessed ", last_updated, "."))),
+  div(class = "cite-box", h3("BibTeX for the data"), copy_button, tags$pre(`data-copy` = NA, paste(bib, collapse = "\n"))),
+  h3(class = "after", "Reuse"),
+  p("The data and code are released under the ", link(paste0(github_url, "/blob/main/LICENSE"), "MIT licence"),
+    ". You are welcome to copy the ", link(github_url, "repository"), " and build on the item bank for new reporting guidance. To suggest a correction or a guideline we have missed, ",
+    link(paste0(github_url, "/issues"), "open an issue on GitHub"), ".")
+)
+```
 
 :::
 
 ```{r footer}
 tags$footer(
   class = "page-footer",
-  sprintf("Data page generated on %s from the current data files in the repository.", last_updated)
+  p(sprintf("Generated on %s from the data files in the ", last_updated), a(href = github_url, "GitHub repository", .noWS = "after"), ". Study registration: ", a(href = osf_url, osf_url, .noWS = "after"), ".")
 )
 ```
