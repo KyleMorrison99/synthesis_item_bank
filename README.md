@@ -31,8 +31,8 @@ synthesis_item_bank/
 │   ├── Supplementary_File_*.xlsx                    # Supplementary Files 2 and 3
 │   └── session_info.txt                             # R and package versions
 ├── index.html                    # Rendered data page (GitHub Pages)
-├── literature_search/            # Search strategy files
-├── literature_screen/            # Screening decision records
+├── literature_search/            # Records from each search (abstracts removed)
+├── literature_screen/            # Screening records (abstracts removed)
 │
 ├── synthesis_item_bank.Rproj          # RStudio project file
 ├── .gitignore
@@ -63,6 +63,8 @@ All datasets cover synthesis-relevant reporting guidelines and are the primary (
 | `concept_tables_by_section.xlsx` | Concept | Concepts tabulated by standardised section |
 
 
+
+Abstracts have been removed from the files in `literature_search/` and `literature_screen/` because publishers and databases may hold rights to them. All other fields are unchanged.
 
 ## Citation
 
